@@ -1,0 +1,9 @@
+[submodule "skills/think-in-ai"]
+	path = skills/think-in-ai
+	url = ../think-in-ai.git
+[submodule "skills/think-in-urban"]
+	path = skills/think-in-urban
+	url = ../think-in-urban.git
+[submodule "skills/think-in-geoai"]
+	path = skills/think-in-geoai
+	url = ../think-in-geoai.git
