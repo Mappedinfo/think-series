@@ -56,6 +56,20 @@ curl -s https://mappedinfo.github.io/think-series/llms.txt
 git clone --recurse-submodules https://github.com/Mappedinfo/think-series
 ```
 
+## 📖 知识底座：GIStudioNote
+
+Think 给**方法论与判断**（操作风格）；[**GIStudioNote**](https://notes.gistudio.xyz/) 给**更深的讲解**（概念、推导、案例）。
+每个 `SKILL.md` 的「知识底座：GIStudioNote」一节链到对应笔记；GIStudioNote 的 [Think 专区](https://notes.gistudio.xyz/Think/index) 再链回来。
+
+| Skill | GIStudioNote 的对应入口 |
+|---|---|
+| Think in AI | [AI](https://notes.gistudio.xyz/AI/index) · [LLM](https://notes.gistudio.xyz/AI/LLM/index) · [DL](https://notes.gistudio.xyz/DL/index) · [RL](https://notes.gistudio.xyz/RL/index) |
+| Think in Urban | [哲学与城市科学](https://notes.gistudio.xyz/Philosophy/index) · [《城市，地域，星球》导读](https://notes.gistudio.xyz/Reading/city-territory-planet-critical-urban-theory) |
+| Think in GeoAI | [GeoAI 与自主地理智能](https://notes.gistudio.xyz/AI/GeoAI/index) · [Awesome Autonomous GeoAI](https://notes.gistudio.xyz/awesome-autonomous-geoai/index) · [Graph](https://notes.gistudio.xyz/Graph/index) |
+| Think in Researcher | [写作与科研表达](https://notes.gistudio.xyz/Writing/index) · [NSFC](https://notes.gistudio.xyz/nsfc/index) |
+| Think in Complexity | [复杂性](https://notes.gistudio.xyz/Philosophy/complexity) · [涌现](https://notes.gistudio.xyz/Philosophy/emergence) |
+| Think in Differently | [哲学与城市科学：20 个概念](https://notes.gistudio.xyz/Philosophy/index) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) |
+
 ## 🔬 为什么可信
 
 - **文献表不手写。** 每条文献的 DOI、作者、年份、卷期页取自 Crossref / DataCite 的注册记录，按「第一作者 · 年份 · 题目」三道闸核验——记忆里写错的 DOI、同名高仿都会被拦下；没有 DOI 的书与网页必须给出 ISBN 或可访问的 URL。
