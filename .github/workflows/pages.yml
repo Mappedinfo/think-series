@@ -24,9 +24,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           submodules: recursive
+          fetch-depth: 0
 
       - name: Pull the latest skill docs (submodules)
-        run: git submodule update --remote --merge
+        run: git submodule update --remote
 
       - uses: actions/setup-python@v5
         with:
