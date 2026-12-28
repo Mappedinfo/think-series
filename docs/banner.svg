@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Think in X — 把一门学科的判断力装进模型">
+  <rect width="1200" height="300" fill="#f5f1e6"/>
+  <g>
+    <rect x="0" y="0" width="200" height="10" fill="#2e4d6b"/>
+    <rect x="200" y="0" width="200" height="10" fill="#8a4a1c"/>
+    <rect x="400" y="0" width="200" height="10" fill="#2d5c44"/>
+    <rect x="600" y="0" width="200" height="10" fill="#5a3b6e"/>
+    <rect x="800" y="0" width="200" height="10" fill="#1a5a63"/>
+    <rect x="1000" y="0" width="200" height="10" fill="#6b5a1a"/>
+  </g>
+  <text x="64" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#8c2f1b">DISCIPLINE JUDGEMENT SKILLS</text>
+  <text x="60" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#1b1a16" letter-spacing="-2">Think in <tspan font-style="italic" fill="#8c2f1b">X</tspan></text>
+  <text x="66" y="198" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="26" fill="#3a372f">把一门学科的判断力装进模型</text>
+  <text x="66" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#6b6455">mappedinfo.github.io/think-series</text>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#1b1a16">
+    <rect x="800" y="62" width="12" height="12" fill="#2e4d6b"/>
+    <text x="822" y="75">Think in AI</text>
+    <rect x="800" y="96" width="12" height="12" fill="#8a4a1c"/>
+    <text x="822" y="109">Think in Urban</text>
+    <rect x="800" y="130" width="12" height="12" fill="#2d5c44"/>
+    <text x="822" y="143">Think in GeoAI</text>
+    <rect x="800" y="164" width="12" height="12" fill="#5a3b6e"/>
+    <text x="822" y="177">Think in Researcher</text>
+    <rect x="800" y="198" width="12" height="12" fill="#1a5a63"/>
+    <text x="822" y="211">Think in Complexity</text>
+    <rect x="800" y="232" width="12" height="12" fill="#6b5a1a"/>
+    <text x="822" y="245">Think in Differently</text>
+  </g>
+
+  <line x1="64" y1="272" x2="1136" y2="272" stroke="#d6ceba" stroke-width="1"/>
+  <text x="64" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8a8474">six skills · one anthology of judgement · APA 7th · plain Markdown for models</text>
+</svg>
