@@ -7,12 +7,12 @@
 
 | skill | 主题数 | 文献 | 文件 |
 |---|---|---|---|
-| `think-in-ai` | 8 | 103 | SKILL.md 217 行 + 8 个主题文件 |
-| `think-in-urban` | 11 | 107 | SKILL.md 277 行 + 11 个主题文件 |
-| `think-in-geoai` | 10 | 116 | SKILL.md 237 行 + 10 个主题文件 |
-| `think-in-researcher` | 10 | 50 | SKILL.md 258 行 + 10 个主题文件（科研通用方法；来源是书/博客/演讲，口径较宽） |
-| `think-in-complexity` | 11 | 106 | SKILL.md 244 行 + 11 个主题文件 |
-| `think-differently` | 9 | 67 | SKILL.md 243 行 + 9 个主题文件（跨学科 · 跨领域 · 跨角色；来源是书/论文/随笔） |
+| `think-in-ai` | 8 | 103 | SKILL.md 219 行 + 8 个主题文件 |
+| `think-in-urban` | 11 | 107 | SKILL.md 281 行 + 11 个主题文件 |
+| `think-in-geoai` | 10 | 116 | SKILL.md 239 行 + 10 个主题文件 |
+| `think-in-researcher` | 10 | 50 | SKILL.md 260 行 + 10 个主题文件（科研通用方法；来源是书/博客/演讲，口径较宽） |
+| `think-in-complexity` | 11 | 107 | SKILL.md 244 行 + 11 个主题文件 |
+| `think-differently` | 9 | 68 | SKILL.md 244 行 + 9 个主题文件（跨学科 · 跨领域 · 跨角色；来源是书/论文/随笔） |
 
 ## 目录约定
 
