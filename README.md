@@ -8,8 +8,8 @@
 
 [![Pages](https://img.shields.io/badge/pages-mappedinfo.github.io%2Fthink--series-8c2f1b?style=flat-square)](https://mappedinfo.github.io/think-series/)
 [![llms.txt](https://img.shields.io/badge/llms.txt-for%20models-2e4d6b?style=flat-square)](https://mappedinfo.github.io/think-series/llms.txt)
-[![skills](https://img.shields.io/badge/skills-6%20live-5a3b6e?style=flat-square)](https://mappedinfo.github.io/think-series/)
-![references](https://img.shields.io/badge/verified%20references-554-1a5a63?style=flat-square)
+[![skills](https://img.shields.io/badge/skills-7%20live-5a3b6e?style=flat-square)](https://mappedinfo.github.io/think-series/)
+![references](https://img.shields.io/badge/verified%20references-676-1a5a63?style=flat-square)
 [![license](https://img.shields.io/badge/license-MIT-2d5c44?style=flat-square)](LICENSE)
 
 </div>
@@ -38,6 +38,7 @@
 | 04 | **Think in Researcher** | 读文献 · 选题 · 设计实验 · 写论文 · 作报告 · 审稿 | 10 | 50 | [预览](https://mappedinfo.github.io/think-series/think-in-researcher/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-researcher/SKILL.md) |
 | 05 | **Think in Complexity** | 复杂网络 · 涌现 · 临界 · 网络动力学 · 集体行为 | 11 | 107 | [预览](https://mappedinfo.github.io/think-series/think-in-complexity/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-complexity/SKILL.md) |
 | 06 | **Think Differently** | 跨学科类比 · 研究者 vs 工程师 · 板凳世界观 | 9 | 68 | [预览](https://mappedinfo.github.io/think-series/think-differently/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-differently/SKILL.md) |
+| 07 | **Think in Data** | 数据集构建 · 评价 · 使用 · 数据越多越好吗 · 数据保护与使用规则 | 12 | 122 | [预览](https://mappedinfo.github.io/think-series/think-in-data/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-data/SKILL.md) |
 
 ## 🚀 怎么用
 
@@ -50,7 +51,7 @@ curl -s https://mappedinfo.github.io/think-series/llms.txt
 **给人** —— 打开 [站点首页](https://mappedinfo.github.io/think-series/)，点开任意一个 skill 就是三栏文档（左：目录，中：正文，右：本页目录）；
 想装进本机，把 `think-in-ai/` 这类目录放进 ZCode 的 skills 目录（如 `~/.zcode/skills/`）即可自动发现。
 
-**给开发者** —— 六个 skill 都是子模块，一次拉全：
+**给开发者** —— 七个 skill 都是子模块，一次拉全：
 
 ```bash
 git clone --recurse-submodules https://github.com/Mappedinfo/think-series
@@ -69,6 +70,7 @@ Think 给**方法论与判断**（操作风格）；[**GIStudioNote**](https://n
 | Think in Researcher | [写作与科研表达](https://notes.gistudio.xyz/writing/index) · [NSFC](https://notes.gistudio.xyz/nsfc/index) |
 | Think in Complexity | [复杂性](https://notes.gistudio.xyz/philosophy/complexity) · [涌现](https://notes.gistudio.xyz/philosophy/emergence) |
 | Think in Differently | [哲学与城市科学：20 个概念](https://notes.gistudio.xyz/philosophy/index) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) |
+| Think in Data | [数据与空间分析](https://notes.gistudio.xyz/data/index) · [Think in Data 专区](https://notes.gistudio.xyz/think/think-in-data) |
 
 > 注意：GIStudioNote 为个人维护的笔记，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
 

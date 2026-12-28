@@ -1,0 +1,287 @@
+[
+  {
+    "manual": {
+      "type": "edited-book",
+      "editors": "Gitelman, Lisa",
+      "year": 2013,
+      "title": "Raw data is an oxymoron",
+      "publisher": "MIT Press",
+      "isbn": "9780262518284",
+      "url": "https://doi.org/10.7551/mitpress/9302.001.0001"
+    },
+    "theme": "数据思维的理论基础",
+    "note": "“原始数据”不是天然存在的中性事实，而是在特定制度、技术与惯例中被制造出来的：采集、整理、标注与呈现的每一步都包含选择与解释，因此必须追问数据从何而来、为谁而造。",
+    "caveat": "以科学史、信息史与档案史的案例为主的概念性文集，不提供量化方法或可操作的评估指标。"
+  },
+  {
+    "doi": "10.4135/9781473909472",
+    "author": "Kitchin",
+    "year": 2014,
+    "expect": "data revolution",
+    "theme": "数据思维的理论基础",
+    "note": "数据革命由大数据、开放数据与数据基础设施三股力量构成；数据不是中立的资源，而是被平台、机构与政策塑造的产物，需要从认识论、政治经济学与伦理角度重新审视。",
+    "caveat": "概念性专著，非实证研究；写作于 2014 年，对生成式 AI 训练数据的问题需补充后续文献。"
+  },
+  {
+    "doi": "10.7551/mitpress/9963.001.0001",
+    "author": "Borgman",
+    "year": 2015,
+    "expect": "big data, little data, no data",
+    "theme": "数据思维的理论基础",
+    "note": "通过考察科学实践指出，“大数据”“小数据”与“没有数据”是同一知识基础的不同面向：数据的价值取决于可持续的数据管理与社群实践，而不是规模本身；主张把研究数据当作基础设施来治理。",
+    "caveat": "基于 2010 年代中期的科研数据实践，偏信息学与科学社会学；不涉及生成式模型训练数据。"
+  },
+  {
+    "manual": {
+      "type": "journal-article",
+      "authors": "Drucker, Johanna",
+      "year": 2011,
+      "title": "Humanities approaches to graphical display",
+      "container": "Digital Humanities Quarterly",
+      "volume": "5",
+      "issue": "1",
+      "url": "https://dhq.digitalhumanities.org/vol/5/1/000091/000091.html"
+    },
+    "theme": "数据思维的理论基础",
+    "note": "批评“数据可视化就是把数据忠实地翻译成图形”的朴素观，提出“capta”等概念：图表是对数据的解释性再表达而非镜像，比例、分层与时间性等设计选择会构造读者对数据的理解。",
+    "caveat": "理论性/方法性论文，不提供实证评估或具体统计规范；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.1126/science.103.2684.677",
+    "author": "Stevens",
+    "year": 1946,
+    "expect": "theory of scales of measurement",
+    "theme": "数据思维的理论基础",
+    "note": "把测量分为定类、定序、定距、定比四种标度，并指出不同标度允许的运算与统计量不同：先问测量尺度，才能判断什么统计有意义。",
+    "caveat": "四种标度的划分后来受到批评（如心理物理学与统计教育中的争议），不能机械套用；短文，不涉及现代测量模型。"
+  },
+  {
+    "doi": "10.1037/h0040957",
+    "author": "Cronbach",
+    "year": 1955,
+    "expect": "construct validity in psychological tests",
+    "theme": "数据思维的理论基础",
+    "note": "提出构念效度：一个测量是否有效，要看它在“名义网络”中与理论构念及其预测关系是否一致；信度高不等于有效，变量名相同也不等于测量了同一个东西。",
+    "caveat": "针对心理测验的经典框架，不涉及机器学习基准或大规模数据集；可作为概念依据而非操作手册。"
+  },
+  {
+    "doi": "10.1080/10618600.2017.1384734",
+    "author": "Donoho",
+    "year": 2017,
+    "expect": "50 years of data science",
+    "theme": "数据思维的理论基础",
+    "note": "把“数据科学”追溯为统计学、计算与数据分析的结合：区分大数据科学的若干“学派”与传统统计学的严谨推断，核心主张是数据科学要成为科学，需要可复现、可检验的方法论而不只是工具。",
+    "caveat": "立场性综述，不是技术方法论文；不评估具体统计方法的优劣。"
+  },
+  {
+    "doi": "10.7208/chicago/9780226416502.001.0001",
+    "author": "Leonelli",
+    "year": 2016,
+    "expect": "data-centric biology",
+    "theme": "数据思维的理论基础",
+    "note": "以生物学为例论证“以数据为中心”的科学中，数据是开放、可重用的对象：数据的意义不能脱离采集、标注、打包与流通的基础设施及使用社群；哲学上应把数据视为可操作的资源而非孤立事实。",
+    "caveat": "案例集中在生物学与模式生物数据库；不涉及商业数据或中文语境。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Mayer-Schönberger, Viktor | Cukier, Kenneth",
+      "year": 2013,
+      "title": "Big data: A revolution that will transform how we live, work, and think",
+      "publisher": "Houghton Mifflin Harcourt",
+      "isbn": "9780544002692"
+    },
+    "theme": "数据思维的理论基础",
+    "note": "大众化地提出大数据带来的三个转变：从样本到全量（N=all）、从追求精确到接受混杂、从寻找因果到寻找相关；主张数据化（datafication）与相关性足以指导决策。",
+    "caveat": "面向商业与公众的论点式著作，其中“N=all”与“相关即够”后来被大量统计与社会科学文献批评，不可当作方法论依据。"
+  },
+  {
+    "doi": "10.1214/aoms/1177704711",
+    "author": "Tukey",
+    "year": 1962,
+    "expect": "future of data analysis",
+    "theme": "数据思维的理论基础",
+    "note": "主张“数据分析”应被当作一门独立科学：它关心的是从数据中提取结论的整个过程（探索、绘图、检验与迭代），而不只是把统计当作正式概率推断；为后来的探索性数据分析（EDA）与数据科学铺路。",
+    "caveat": "展望性/方法论文，未提供可操作的数据质量评估框架。"
+  },
+  {
+    "doi": "10.1145/3458723",
+    "author": "Gebru",
+    "year": 2021,
+    "expect": "datasheets for datasets",
+    "theme": "数据集的构建",
+    "note": "借鉴软件工程的“数据说明书”（datasheets），为数据集记录动机、构成、采集过程、清洗与标注、用途、分发与维护；主张数据集文档应随数据集一起发布，成为数据产品的一部分。",
+    "caveat": "提出的是文档模板与流程主张，不保证所填内容真实完整；CACM 版与 arXiv 2018 版细节略有差异。"
+  },
+  {
+    "doi": "10.1162/tacl_a_00041",
+    "author": "Bender",
+    "year": 2018,
+    "expect": "data statements for natural language processing",
+    "theme": "数据集的构建",
+    "note": "面向 NLP 提出“数据声明”（data statements）：记录语言变体、说话人与标注者特征、采集与标注方法、用途限制等，让数据集偏差可追溯、可比较，并让使用者知道数据能代表谁。",
+    "caveat": "主要是规范性提案，未提供质量评分方法；实施效果取决于作者是否如实填写。"
+  },
+  {
+    "doi": "10.1145/3287560.3287596",
+    "author": "Mitchell",
+    "year": 2019,
+    "expect": "model cards for model reporting",
+    "theme": "数据集的构建",
+    "note": "提出“模型卡”（model cards）：为模型记录用途、按子群分层的性能、适用与不适用场景、局限与伦理考量；主张模型报告应像产品说明一样标准化、透明。",
+    "caveat": "针对模型而非数据集本身；性能指标依赖报告者选择的评测集与划分。"
+  },
+  {
+    "doi": "10.3115/1613715.1613751",
+    "author": "Snow",
+    "year": 2008,
+    "expect": "cheap and fast but is it good",
+    "theme": "数据集的构建",
+    "note": "用 Mechanical Turk 做非专家标注的实验：在若干大规模自然语言任务上，非专家多数投票的标注质量可接近专家，但需要合理的冗余与质量控制，且成本远低于专家标注。",
+    "caveat": "任务以分类、情感等为主；结论依赖众包平台与当时的任务设计，不能推广到需要专业判断的标注。"
+  },
+  {
+    "doi": "10.1177/001316446002000104",
+    "author": "Cohen",
+    "year": 1960,
+    "expect": "coefficient of agreement for nominal scales",
+    "theme": "数据集的构建",
+    "note": "提出 Cohen's kappa：在扣除随机一致之后衡量两名评定者在名义类别上的一致程度，使“标注一致性”有了可比较的基准。",
+    "caveat": "仅适用于两名评定者与名义尺度；对类别不平衡敏感，且高 kappa 只说明一致，不等于标注正确或有效。"
+  },
+  {
+    "doi": "10.1080/19312450709336664",
+    "author": "Hayes",
+    "year": 2007,
+    "expect": "answering the call for a standard reliability measure for coding data",
+    "theme": "数据集的构建",
+    "note": "介绍并用示例说明 Krippendorff's alpha 作为标准化信度指标：可处理多名编码者、多种测量尺度与缺失值，并报告置信区间；主张研究报告编码信度应交代指标与抽样设计。",
+    "caveat": "指标选择与抽样方式会影响结果；高信度只说明一致性，不说明内容效度。"
+  },
+  {
+    "doi": "10.1145/3411764.3445518",
+    "author": "Sambasivan",
+    "year": 2021,
+    "expect": "data cascades in high-stakes AI",
+    "theme": "数据集的构建",
+    "note": "基于对高风险 AI 项目（如印度、非洲的健康与农业应用）的访谈提出“数据级联”：上游的数据采集、标注与本地情境缺失会在下游复合放大，损害模型性能与信任；根源常是数据工作被系统性低估。",
+    "caveat": "质性研究、样本有限，不能量化某类系统的失败率；结论针对高收入与低收入地区的高风险 AI 团队。"
+  },
+  {
+    "doi": "10.48550/arXiv.2403.19546",
+    "author": "Akhtar",
+    "year": 2024,
+    "expect": "croissant a metadata format for ML-ready datasets",
+    "theme": "数据集的构建",
+    "note": "提出 Croissant 元数据格式：用统一的、可被工具读取的 schema 描述机器学习数据集的结构、文件、特征、划分、许可与来源，使数据集可发现、可验证、可复用，并与数据卡/数据说明书互补。",
+    "caveat": "arXiv 预印本（对应 NeurIPS 2024 Datasets & Benchmarks 版）；格式普及与工具生态仍在发展中。"
+  },
+  {
+    "doi": "10.1145/2641190.2641198",
+    "author": "Vanschoren",
+    "year": 2014,
+    "expect": "openml networked science in machine learning",
+    "theme": "数据集的构建",
+    "note": "介绍 OpenML：一个开放、联网的机器学习实验平台，把数据集、任务、算法与实验结果标准化并共享，使数据集的元数据（特征、来源、任务）可被机器读取与复用。",
+    "caveat": "平台覆盖面以经典机器学习任务为主，不等于所有领域数据集的治理方案；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.1016/j.patter.2021.100336",
+    "author": "Paullada",
+    "year": 2021,
+    "expect": "data and its discontents survey of dataset development",
+    "theme": "数据集的构建",
+    "note": "综述机器学习数据集从构想到使用的生命周期：采集、标注、文档化中的价值判断会进入模型，评估数据与基准也存在代表性、污染与“有用即真理”的循环；呼吁把数据集当作有政治与认识论后果的基础设施来审视。",
+    "caveat": "综述性文章，覆盖以计算机视觉与 NLP 为主，不提供统一的量化评估指标。"
+  },
+  {
+    "doi": "10.1080/07421222.1996.11518099",
+    "author": "Wang",
+    "year": 1996,
+    "expect": "beyond accuracy what data quality means to data consumers",
+    "theme": "数据集的评价",
+    "note": "从数据消费者视角提出数据质量的多维框架：除准确性外还包括完整性、一致性、时效性、可解释性与可访问性等，并归纳为内在、情境、表征、可及四类；质量是“适合使用”（fitness for use），取决于使用者与任务。",
+    "caveat": "基于信息系统用户问卷，维度权重随任务而变；不是自动化的质量度量方法。"
+  },
+  {
+    "doi": "10.1145/1541880.1541883",
+    "author": "Batini",
+    "year": 2009,
+    "expect": "methodologies for data quality assessment and improvement",
+    "theme": "数据集的评价",
+    "note": "系统梳理数据质量评估与改进的方法论：从质量维度、度量指标、评估流程到改进策略，比较以数据、流程与元数据为中心的多种方法；主张数据质量需要组织层面的治理而不只是清洗。",
+    "caveat": "综述偏信息系统与数据库领域、止于 2010 年前；不涉及机器学习数据的标签质量与基准评估。"
+  },
+  {
+    "doi": "10.48550/arXiv.2103.14749",
+    "author": "Northcutt",
+    "year": 2021,
+    "expect": "pervasive label errors in test sets destabilize machine learning benchmarks",
+    "theme": "数据集的评价",
+    "note": "用模型辅助的置信学习估计测试集标签错误，发现常用基准（如 ImageNet、CIFAR-10）的测试集存在显著比例的标注错误；修正测试集后，许多模型的排名与精度会明显变化，说明基准分数部分反映的是标签噪声。",
+    "caveat": "错误率是统计估计而非人工逐一核验；主要针对分类基准，不直接外推到生成式模型评测。"
+  },
+  {
+    "doi": "10.1145/3442188.3445901",
+    "author": "Jacobs",
+    "year": 2021,
+    "expect": "measurement and fairness",
+    "theme": "数据集的评价",
+    "note": "从测量理论看“公平性”：公平性指标是对构念（如“公平”）的操作化，选择哪个指标本身包含价值判断；主张用效度（构念效度、收敛效度、内容效度）评估公平性测量，而不是把某个指标当作公平本身。",
+    "caveat": "概念与方法论论文，不提供新的公平性算法；对效度检验的具体操作仍需研究者自行设计。"
+  },
+  {
+    "doi": "10.18653/v1/2023.findings-emnlp.722",
+    "author": "Sainz",
+    "year": 2023,
+    "expect": "NLP evaluation in trouble need to measure LLM data contamination",
+    "theme": "数据集的评价",
+    "note": "指出 LLM 评测面临“数据污染”危机：训练语料可能已包含基准测试样本，使分数失真；主张对每个基准建立可复现的污染检测流程并报告污染水平。",
+    "caveat": "聚焦基准污染，不讨论模型能力本身或评测饱和；检测依赖基准与训练语料的可获得性。"
+  },
+  {
+    "doi": "10.18653/v1/2021.naacl-main.324",
+    "author": "Kiela",
+    "year": 2021,
+    "expect": "dynabench rethinking benchmarking in NLP",
+    "theme": "数据集的评价",
+    "note": "提出 Dynabench：用“人在回路”的动态数据收集与模型对抗来评测 NLP，让模型与数据共同演化，以缓解静态基准的饱和、过拟合与刷榜问题；主张评测是持续过程而非一次性榜单。",
+    "caveat": "平台依赖人工标注与持续投入；对抗数据会随时间被模型再次适应。"
+  },
+  {
+    "doi": "10.1145/3531146.3533231",
+    "author": "Pushkarna",
+    "year": 2022,
+    "expect": "data cards purposeful and transparent dataset documentation",
+    "theme": "数据集的评价",
+    "note": "提出 Data Cards：在数据集文档中记录来源、意图、构成、代表性、公平性与使用边界，并用可视化与结构化模板降低书写成本，把数据集透明性嵌入负责式 AI 的产品流程。",
+    "caveat": "偏产品与组织实践的规范性框架；卡片内容与格式由团队自选，不是强制审计标准。"
+  },
+  {
+    "doi": "10.18653/v1/2022.emnlp-main.731",
+    "author": "Plank",
+    "year": 2022,
+    "expect": "problem of human label variation ground truth in data modeling and evaluation",
+    "theme": "数据集的评价",
+    "note": "指出“人工标注分歧”不是噪声而是数据固有属性：同一文本可有多种合理标注，唯一金标准与一致性指标会抹平这种多解性；主张在数据、模型与评估中显式建模标注分布与解释多样性。",
+    "caveat": "立场性/综述性论文，不提供统一的多标注建模方法。"
+  },
+  {
+    "doi": "10.1109/CVPR.2011.5995347",
+    "author": "Torralba",
+    "year": 2011,
+    "expect": "unbiased look at dataset bias",
+    "theme": "数据集的评价",
+    "note": "用跨数据集的“数据集偏差实验”揭示常用视觉数据集的样本选择与命名偏差：在一个数据集上训练的模型换到另一个数据集时性能显著下降，数据集名称会把隐含的拍摄与采样偏差带入模型。",
+    "caveat": "基于 2010 年前后的数个视觉数据集，不能直接量化今天大规模数据集的偏差。"
+  },
+  {
+    "doi": "10.48550/arXiv.1711.08536",
+    "author": "Shankar",
+    "year": 2017,
+    "expect": "no classification without representation geodiversity open data sets",
+    "theme": "数据集的评价",
+    "note": "审计图像分类数据集的国别分布，指出开放数据集中“全球南方”国家的样本严重不足，导致模型在这些地区的精度下降；主张报告数据集的代表性与地理多样性。",
+    "caveat": "分析的是 ImageNet、Open Images 等视觉数据集与特定标签（如消费品），结论不能直接外推到其他模态。"
+  }
+]

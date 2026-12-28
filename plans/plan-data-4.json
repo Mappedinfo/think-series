@@ -1,0 +1,339 @@
+[
+  {
+    "doi": "10.1093/acprof:oso/9780199206650.001.0001",
+    "author": "Newman",
+    "year": 2010,
+    "expect": "networks",
+    "theme": "复杂系统与网络数据",
+    "note": "网络科学的系统教材：从图论与网络度量、随机图与配置模型、社区结构到网络上的动力学与传播，给出网络数据采集、统计分析与建模的统一框架。",
+    "caveat": "教材（2010 年版）；不涉及后来的图神经网络与大模型。"
+  },
+  {
+    "doi": "10.1126/science.286.5439.509",
+    "author": "Barabási",
+    "year": 1999,
+    "expect": "emergence of scaling in random networks",
+    "theme": "复杂系统与网络数据",
+    "note": "提出增长与优先连接（preferential attachment）机制，解释为什么许多真实网络呈幂律度分布（无标度网络）：新节点更倾向于连接度数高的节点，产生“富者愈富”的枢纽。",
+    "caveat": "给出的是理想化的生成机制；真实网络是否符合幂律需要统计检验，不能仅凭双对数图判断（见 Clauset et al., 2009）。"
+  },
+  {
+    "doi": "10.1145/1150402.1150479",
+    "author": "Leskovec",
+    "year": 2006,
+    "expect": "sampling from large graphs",
+    "theme": "复杂系统与网络数据",
+    "note": "系统比较大规模图的各种抽样方法（随机节点、随机边、随机游走、森林火灾等），发现随机游走与森林火灾抽样能较好保留度分布与路径等结构性质；为网络数据的抽样偏差与可扩展分析提供依据。",
+    "caveat": "比较基于特定大型真实网络；抽样效果依赖图类型与目标统计量。"
+  },
+  {
+    "doi": "10.1038/nature06830",
+    "author": "Clauset",
+    "year": 2008,
+    "expect": "hierarchical structure and the prediction of missing links in networks",
+    "theme": "复杂系统与网络数据",
+    "note": "提出用层次随机图模型（HRG）预测网络中的缺失边：真实网络（如蛋白质网络、社交网络）常呈层次模块结构，HRG 能较好拟合网络结构并预测未观测到的连接。",
+    "caveat": "模型假设网络具有层次模块性；对不存在层次结构的网络效果有限。"
+  },
+  {
+    "doi": "10.1073/pnas.0501179102",
+    "author": "Stumpf",
+    "year": 2005,
+    "expect": "subnets of scale-free networks are not scale-free",
+    "theme": "复杂系统与网络数据",
+    "note": "证明对无标度网络抽样得到的子网通常不再是标度无关的：有限的点或边抽样会截断尾部，并在小样本下产生近似指数型的度分布；提醒研究者区分“网络本身无标度”与“抽样导致的表象”。",
+    "caveat": "理论/模拟分析，针对随机节点抽样；不同抽样机制（如按边抽样）结论不同。"
+  },
+  {
+    "doi": "10.1177/0049124111404820",
+    "author": "Shalizi",
+    "year": 2011,
+    "expect": "homophily and contagion are generically confounded in observational social network studies",
+    "theme": "复杂系统与网络数据",
+    "note": "论证在观测性社会网络研究中，同质性（homophily，相似的人相连）与传染/影响（contagion）在横截面数据上一般不可区分：两者都会产生相同的网络—行为相关性；需要纵向数据、工具变量或实验设计才能识别因果影响。",
+    "caveat": "理论性论文；不否认影响的存在，而是指出识别条件。"
+  },
+  {
+    "doi": "10.1137/070710111",
+    "author": "Clauset",
+    "year": 2009,
+    "expect": "power-law distributions in empirical data",
+    "theme": "复杂系统与网络数据",
+    "note": "给出幂律分布的经验数据检验与参数估计方法：用最大似然估计指数、KS 距离检验，并与对数正态、指数等备择分布做似然比比较；批评仅用直方图与双对数线性的做法。",
+    "caveat": "方法依赖样本量与尾部选择；不能证明生成机制。"
+  },
+  {
+    "doi": "10.1038/s41467-019-08746-5",
+    "author": "Broido",
+    "year": 2019,
+    "expect": "scale-free networks are rare",
+    "theme": "复杂系统与网络数据",
+    "note": "用严格统计检验重新分析近 1000 个真实网络，发现只有少数（约 4%）的度分布符合幂律，且多数也只在有限尾部成立；“无标度网络”在经验上远比想象中罕见。",
+    "caveat": "结论依赖数据集选择与检验标准；不是否定度异质性或枢纽的存在。"
+  },
+  {
+    "doi": "10.1038/s42254-018-0002-6",
+    "author": "Cimini",
+    "year": 2019,
+    "expect": "the statistical physics of real-world networks",
+    "theme": "复杂系统与网络数据",
+    "note": "综述真实网络的统计物理：从最大熵与指数随机图模型到配置模型与零模型，讨论度关联、社区、富人俱乐部等结构的统计检验，强调需要与零模型比较而不是只看描述性指标。",
+    "caveat": "综述性文章；方法偏网络结构与零模型，不涉及深度学习。"
+  },
+  {
+    "doi": "10.1007/978-1-4939-0983-4",
+    "author": "Kolaczyk",
+    "year": 2014,
+    "expect": "statistical analysis of network data with R",
+    "theme": "复杂系统与网络数据",
+    "note": "网络数据分析的 R 实践教材：涵盖网络数据的导入与表示、描述性统计、图模型、社区发现、网络抽样与推断，并配套 igraph 等工具；把网络数据当作有依赖结构的统计数据来处理。",
+    "caveat": "教材，侧重静态网络与 R 工具；不涉及时空网络或图神经网络。"
+  },
+  {
+    "doi": "10.1038/srep01376",
+    "author": "de Montjoye",
+    "year": 2013,
+    "expect": "unique in the crowd the privacy bounds of human mobility",
+    "theme": "数据伦理与治理",
+    "note": "分析 150 万匿名手机用户的移动元数据，发现人类轨迹高度独特：仅需 4 个时空点（小时级精度）即可唯一识别 95% 的个体；常规匿名化（粗化、哈希）难以有效防止重识别，移动数据需要新的隐私框架。",
+    "caveat": "单一国家手机数据；“4 个点”的结论依赖数据的时空分辨率。"
+  },
+  {
+    "doi": "10.1561/0400000042",
+    "author": "Dwork",
+    "year": 2014,
+    "expect": "the algorithmic foundations of differential privacy",
+    "theme": "数据伦理与治理",
+    "note": "差分隐私的权威入门：通过在输出上加噪，使数据集中任何个体的存在与否几乎不改变输出分布，从而提供可证明、可组合的隐私保证；系统介绍 Laplace/指数机制、组合定理与差分隐私机器学习。",
+    "caveat": "理论教材；隐私预算 ε 与效用之间的权衡需结合具体应用，不给出位置数据特有的处理方法。"
+  },
+  {
+    "doi": "10.7551/mitpress/11805.001.0001",
+    "author": "D'Ignazio",
+    "year": 2020,
+    "expect": "data feminism",
+    "theme": "数据伦理与治理",
+    "note": "提出数据女性主义：数据不是中立的，权力结构决定谁被计数、如何分类、为谁服务；主张用交叉性视角与参与式方法重新审视数据收集、可视化与算法，把数据实践与正义目标联系起来。",
+    "caveat": "理论性/规范性著作，案例以欧美为主；不提供统一的技术方案。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Zuboff, Shoshana",
+      "year": 2019,
+      "title": "The age of surveillance capitalism: The fight for a human future at the new frontier of power",
+      "publisher": "PublicAffairs",
+      "isbn": "9781610395694"
+    },
+    "theme": "数据伦理与治理",
+    "note": "提出“监控资本主义”：平台把人类经验转化为可预测的行为数据，用于行为修正与商业变现；数据不是副产品而是核心资产，主张这种逻辑侵蚀个体自主与民主制度。",
+    "caveat": "观点性/理论性著作，案例以大型科技公司为主；不是实证评估，也不代表所有数据商业模式的结论。"
+  },
+  {
+    "doi": "10.1098/rsta.2016.0360",
+    "author": "Floridi",
+    "year": 2016,
+    "expect": "what is data ethics",
+    "theme": "数据伦理与治理",
+    "note": "界定“数据伦理”的三大议题：信息与数据本身的价值与隐私、数据处理的伦理（如算法决策与责任）以及数据治理与政策；主张数据伦理是应对数字社会伦理问题的新框架，而非隐私法的附属。",
+    "caveat": "纲领性文章，未给出具体规则或合规标准。"
+  },
+  {
+    "doi": "10.5334/dsj-2020-043",
+    "author": "Carroll",
+    "year": 2020,
+    "expect": "the CARE principles for indigenous data governance",
+    "theme": "数据伦理与治理",
+    "note": "提出 CARE 原则（Collective Benefit, Authority to Control, Responsibility, Ethics）：原住民数据治理应兼顾集体利益、原住民对数据的控制权、责任与伦理；与 FAIR 原则互补，强调数据主权。",
+    "caveat": "面向原住民数据治理的规范性框架；不适用于一般商业数据集。"
+  },
+  {
+    "doi": "10.1145/1629175.1629210",
+    "author": "Khatri",
+    "year": 2010,
+    "expect": "designing data governance",
+    "theme": "数据伦理与治理",
+    "note": "提出数据治理的决策框架：明确决策权与问责制（谁决定、谁负责），围绕数据原则、数据质量、元数据、数据访问与数据生命周期五类决策领域；主张数据治理是组织层面的设计与协商，不只是 IT 项目。",
+    "caveat": "面向企业数据治理，2010 年的框架；不涉及个人数据保护法的合规义务。"
+  },
+  {
+    "doi": "10.2966/scrip.170220.389",
+    "author": "Birhane",
+    "year": 2020,
+    "expect": "algorithmic colonization of africa",
+    "theme": "数据伦理与治理",
+    "note": "讨论算法与 AI 在非洲的“殖民”问题：技术转移常以西方数据、概念与基础设施为中心，忽视非洲本地情境与知识；主张去殖民化的 AI 研究与实践，包括本地数据主权与参与。",
+    "caveat": "评论性文章（SCRIPTed 2020，按 Crossref 注册年份为 2020；种子常写 2021）；非实证研究。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "全国人民代表大会常务委员会",
+      "year": 2021,
+      "date": "2021-08-20",
+      "title": "中华人民共和国个人信息保护法",
+      "container": "中国人大网",
+      "url": "http://npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html"
+    },
+    "theme": "数据伦理与治理",
+    "note": "规定个人信息处理的基本原则与合法性基础、告知同意、敏感个人信息、跨境提供、个人权利与处理者义务、监管与法律责任；适用于在中国境内处理自然人个人信息的活动。",
+    "caveat": "2021-11-01 施行；具体适用以中国人大网官方文本与配套规定为准，本条为概览性转述。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "全国人民代表大会常务委员会",
+      "year": 2021,
+      "date": "2021-06-10",
+      "title": "中华人民共和国数据安全法",
+      "container": "中国人大网",
+      "url": "http://www.npc.gov.cn/c2/c30834/202106/t20210610_311888.html"
+    },
+    "theme": "数据伦理与治理",
+    "note": "确立数据分类分级保护、数据安全审查、数据出口管制与跨境提供等制度，界定数据处理者的安全义务与法律责任；适用于在中国境内开展的数据处理活动。",
+    "caveat": "2021-09-01 施行；条文以中国人大网官方文本为准，本条为概览性转述。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "European Union",
+      "year": 2016,
+      "date": "2016-04-27",
+      "title": "Regulation (EU) 2016/679 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation)",
+      "container": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "cite_as": "GDPR"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "欧盟数据保护的基线规则：规定处理个人数据的合法性基础（同意、合同、法定义务等）、数据主体权利（访问、更正、删除、可携带等）、控制者与处理者义务、数据保护官与影响评估、跨境传输规则及监管机构；适用于在欧盟设立的处理者，以及向欧盟居民提供商品服务或监控其行为的境外处理者。",
+    "caveat": "以 EUR-Lex 官方最新版本（含更正）为准；本条为概览性转述，不构成法律意见，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "UK Parliament",
+      "year": 2018,
+      "date": "2018-05-23",
+      "title": "Data Protection Act 2018",
+      "container": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "英国落实 GDPR 并建立“英国 GDPR”的主要立法（2018 c. 12）：规定个人数据处理规则、执法与情报用途的特殊处理、信息专员办公室（ICO）的职责与处罚，以及数据主体权利与豁免。",
+    "caveat": "以 legislation.gov.uk 最新版本为准；本条为概览性转述，不构成法律意见，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "The National Archives (UK)",
+      "year": 2014,
+      "date": "2014-10-31",
+      "title": "Open Government Licence for public sector information (Version 3.0)",
+      "container": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "cite_as": "OGL 3.0"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "允许复制、发布、分发、改编并以商业或非商业方式利用公共部门信息，免版税、全球、永久、非排他；使用须署名（注明来源并提供许可链接）、不得暗示官方背书、不得歪曲信息，且不授予个人信息或第三方权利。",
+    "caveat": "以英国国家档案馆最新版本为准；只适用于标注该许可的信息，不覆盖个人数据或第三方内容；本条为概览性转述。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "California Office of the Attorney General",
+      "year": 2018,
+      "date": "2018-06-28",
+      "title": "California Consumer Privacy Act (CCPA) (Cal. Civ. Code § 1798.100 et seq., as amended by the California Privacy Rights Act of 2020)",
+      "container": "California Office of the Attorney General",
+      "url": "https://oag.ca.gov/privacy/ccpa",
+      "cite_as": "CCPA"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "赋予加州消费者知情、删除、更正、退出“出售或共享”、限制敏感个人信息使用等权利，要求企业提供隐私通知并履行服务商与合同管理义务；2020 年 CPRA 修正（2023-01-01 生效）强化了敏感信息、数据最小化，并设立加州隐私保护局。",
+    "caveat": "以加州总检察长与 CPRA 官方文本为准；本条为概览性转述，不构成法律意见，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "U.S. Department of Health and Human Services",
+      "year": 1996,
+      "date": "1996-08-21",
+      "title": "Health Insurance Portability and Accountability Act of 1996 (HIPAA), Public Law 104-191",
+      "container": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-104publ191/html/PLAW-104publ191.htm",
+      "cite_as": "HIPAA"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "美国联邦健康信息隐私与安全框架：HIPAA 授权制订隐私规则（使用与披露、最小必要、患者权利）与安全规则（电子健康信息的行政、物理与技术保障），适用于医疗提供者、健康计划、清算所及其业务伙伴。",
+    "caveat": "细则见 45 CFR Parts 160/164 与 HHS 官方页面；本条为概览性转述，不构成法律意见，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "Personal Information Protection Commission (Japan)",
+      "year": 2003,
+      "date": "2003-05-30",
+      "title": "Act on the Protection of Personal Information (Act No. 57 of 2003)",
+      "container": "Personal Information Protection Commission (Japan)",
+      "url": "https://www.ppc.go.jp/en/legal/",
+      "cite_as": "APPI"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "日本个人信息保护的基本法：规定个人信息处理者的义务、要配慮個人情報（敏感信息）的保护、第三方提供与跨境提供规则、匿名加工信息与假名加工信息的处理，以及个人信息保护委员会（PPC）的监督。",
+    "caveat": "仅日文原文具法律效力，英文译本仅供参考；条文以 PPC 最新版本为准，本条为概览性转述。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "Digital Agency of Japan",
+      "year": 2024,
+      "date": "2024-07-05",
+      "title": "Public Data License (Version 1.0)",
+      "container": "Digital Agency of Japan",
+      "url": "https://www.digital.go.jp/en/resources/open_data/public_data_license_v1.0",
+      "cite_as": "PDL 1.0"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "日本公共数据利用规约第 1.0 版（2024-07-05 制定，取代政府标准利用规约 2.0）：与 CC BY 4.0 兼容，允许商业与非商业利用、复制、改编与再分发，但须标明出处、不得歪曲或冒用官方身份、须遵守法令与公序良俗，且不保证数据的准确性。",
+    "caveat": "英文页面为非正式参考译本，以日文原文为准；本条为概览性转述，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "Hong Kong Special Administrative Region",
+      "year": 1995,
+      "date": "1995-08-03",
+      "title": "Personal Data (Privacy) Ordinance (Cap. 486)",
+      "container": "Hong Kong e-Legislation",
+      "url": "https://www.elegislation.gov.hk/hk/cap486",
+      "cite_as": "PDPO"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "香港个人资料私隐的核心法例（1995 年制定，2012 年重大修订）：通过六项保护资料原则（DPP1–6）规范个人资料的收集（合法、公平、目的限定）、准确性、保存期限、安全、开放政策与查阅更正权利，适用于公私机构，并规定直接促销与资料披露等义务。",
+    "caveat": "条文以香港电子版法例最新版本为准；本条为概览性转述，不构成法律意见，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "Government of the Hong Kong Special Administrative Region",
+      "year": 2025,
+      "date": "2025-05-26",
+      "title": "Terms and Conditions of Use of DATA.GOV.HK",
+      "container": "DATA.GOV.HK",
+      "url": "https://data.gov.hk/en/terms-and-conditions",
+      "cite_as": "DATA.GOV.HK Terms"
+    },
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "允许免费浏览、下载、分发、复制、链接与打印数据，商业与非商业用途均可，但须遵守使用条款、明确标示数据来源并确认政府及相关机构的知识产权、就相关索赔作出弥偿，且不得暗示官方认可；页面标注 Version 1.2（2025-05-26 更新）。",
+    "caveat": "以 data.gov.hk 最新版条款为准；本条为概览性转述，未逐条核对全文。"
+  },
+  {
+    "doi": "10.2139/ssrn.3836348",
+    "author": "Greenleaf",
+    "year": 2021,
+    "expect": "global data privacy laws 2021 despite covid delays 145 laws show GDPR dominance",
+    "theme": "数据保护与使用规则（主要国家与地区）",
+    "note": "统计全球已有 145 个司法辖区制定数据保护或隐私法，GDPR 已成为事实上的全球模板与“充分性”参照；同时指出各国在执法、豁免与跨境规则上仍有显著差异。",
+    "caveat": "SSRN 工作论文/预印本，统计截至 2021 年；需与更新版本及各法域官方文本对照。"
+  }
+]

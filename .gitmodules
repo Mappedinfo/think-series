@@ -16,3 +16,6 @@
 [submodule "skills/think-differently"]
 	path = skills/think-differently
 	url = ../think-differently.git
+[submodule "skills/think-in-data"]
+	path = skills/think-in-data
+	url = ../think-in-data.git

@@ -1,0 +1,272 @@
+[
+  {
+    "doi": "10.48550/arXiv.2001.08361",
+    "author": "Kaplan",
+    "year": 2020,
+    "expect": "scaling laws for neural language models",
+    "theme": "数据越多越好吗",
+    "note": "在语言模型上系统拟合缩放律：测试损失随模型参数量、数据量与计算量呈平滑的幂律下降，且三者需要协调扩展；为“继续加大规模”提供了经验规律。",
+    "caveat": "arXiv 预印本；基于 2020 年前后、以网络文本训练的模型，不保证对指令微调或多模态模型同样成立。"
+  },
+  {
+    "doi": "10.48550/arXiv.2203.15556",
+    "author": "Hoffmann",
+    "year": 2022,
+    "expect": "training compute-optimal large language models",
+    "theme": "数据越多越好吗",
+    "note": "重新拟合计算最优训练：在固定计算预算下，模型参数与训练 token 应大致等比例扩展（约每个参数 20 个 token），当时的主流大模型普遍训练不足；同等计算量下 Chinchilla 优于更大的模型。",
+    "caveat": "arXiv 预印本；结论依赖其拟合公式与实验设置，对数据质量、架构和训练方法的变化敏感。"
+  },
+  {
+    "doi": "10.48550/arXiv.2206.14486",
+    "author": "Sorscher",
+    "year": 2022,
+    "expect": "beyond neural scaling laws beating power law scaling via data pruning",
+    "theme": "数据越多越好吗",
+    "note": "通过理论分析与实验提出“数据剪枝”可以改变化石般的数据缩放律：保留信息量大或难例样本、剪掉冗余后，相同数据量下测试损失可低于幂律外推，甚至提高缩放指数；说明数据的选择性比数量更关键。",
+    "caveat": "arXiv 预印本（对应 NeurIPS 2022 版）；依赖参考模型与置信度估计，剪枝效果随任务与模型而变。"
+  },
+  {
+    "doi": "10.1145/3357713.3384290",
+    "author": "Feldman",
+    "year": 2020,
+    "expect": "does learning require memorization a short tale about a long tail",
+    "theme": "数据越多越好吗",
+    "note": "理论证明在长尾分布下，若想在不看测试分布的情况下达到高精度，模型必须“记住”稀有类样本；小类样本的记忆是泛化的必要条件，不能简单把记住样本视为过拟合。",
+    "caveat": "理论论文（STOC 2020），模型与数据分布假设较理想化，不直接给出工程配方。"
+  },
+  {
+    "doi": "10.48550/arXiv.2305.16264",
+    "author": "Muennighoff",
+    "year": 2023,
+    "expect": "scaling data-constrained language models",
+    "theme": "数据越多越好吗",
+    "note": "研究“数据受限”下的缩放：当可用数据少于计算最优所需时，重复训练数据仍有收益但边际递减，过度重复（超过约 4 个 epoch）几乎无益，可用小幅增加参数量来补偿；数据受限时应优先考虑质量与去重。",
+    "caveat": "arXiv 预印本（对应 NeurIPS 2023 版）；基于特定语料与训练配方，重复训练的收益随数据与模型规模变化。"
+  },
+  {
+    "doi": "10.48550/arXiv.2303.10158",
+    "author": "Zha",
+    "year": 2023,
+    "expect": "data-centric artificial intelligence a survey",
+    "theme": "数据越多越好吗",
+    "note": "综述 data-centric AI：把重心从模型架构转向数据（训练数据、标签与评估数据）的开发、评估与维护，梳理数据获取、标注、增强、质量控制与数据管理中的方法与挑战。",
+    "caveat": "arXiv 预印本综述；覆盖面广但缺乏统一实验基准，所引性能数字不可直接比较。"
+  },
+  {
+    "doi": "10.48550/arXiv.2107.07075",
+    "author": "Paul",
+    "year": 2021,
+    "expect": "deep learning on a data diet finding important examples early in training",
+    "theme": "数据越多越好吗",
+    "note": "提出“data diet”视角：在训练早期根据样本对损失的贡献（如梯度范数等指标）就能识别重要样本，剪掉大量“易学”样本后仍能保持精度，说明并非所有数据都同等有价值。",
+    "caveat": "arXiv 预印本（对应 NeurIPS 2021 版）；指标与剪枝比例依赖模型与数据集，未给出通用最优策略。"
+  },
+  {
+    "doi": "10.1145/3442188.3445922",
+    "author": "Bender",
+    "year": 2021,
+    "expect": "on the dangers of stochastic parrots",
+    "theme": "数据越多越好吗",
+    "note": "从环境成本、偏见与不可审计性等角度批评无边界扩张的语言模型：训练与推理消耗大量资源，网络文本的规模并不保证多样性或代表性，模型可能固化并放大社会偏见；主张在构建前先问“值不值得”。",
+    "caveat": "立场性论文（FAccT 2021）；不是对所有大模型用途的否定，也不提供替代方案的效果证据。"
+  },
+  {
+    "doi": "10.48550/arXiv.2304.14108",
+    "author": "Gadre",
+    "year": 2023,
+    "expect": "datacomp in search of the next generation of multimodal datasets",
+    "theme": "数据越多越好吗",
+    "note": "提出 DataComp：以“固定计算预算下的下游性能”为标准的受控数据筛选基准，比较过滤、去重、CLIP 分数等不同策展方法在 12.8B 图像-文本对上的效果；表明数据质量与筛选策略对模型性能影响巨大。",
+    "caveat": "arXiv 预印本（对应 NeurIPS 2023 版）；结论针对图像-文本对比学习，不自动适用于语言模型数据。"
+  },
+  {
+    "doi": "10.1109/MIS.2009.36",
+    "author": "Halevy",
+    "year": 2009,
+    "expect": "the unreasonable effectiveness of data",
+    "theme": "数据越多越好吗",
+    "note": "反驳“复杂模型或语义网能解决一切”的路线，主张简单模型配上海量数据往往更有效；数据的规模与覆盖可以弥补算法的朴素，促使业界把注意力转向数据获取与清洗。",
+    "caveat": "观点性文章（IEEE Intelligent Systems），写于 2009 年；不讨论数据偏差、隐私与标注质量。"
+  },
+  {
+    "doi": "10.1093/poq/nfq065",
+    "author": "Groves",
+    "year": 2010,
+    "expect": "total survey error past present and future",
+    "theme": "数据的局限与偏差",
+    "note": "总结“总调查误差”框架：调查估计的误差来自代表性（抽样、覆盖、无响应、调整）与测量（问卷、受访者、访谈员、处理）两大部分，各误差源相互权衡；评估调查数据应报告整体误差结构而非只看抽样误差。",
+    "caveat": "框架以传统抽样调查为主，不直接处理大数据与非概率样本的误差；用于概念性评估而非数值校正。"
+  },
+  {
+    "doi": "10.1093/biomet/63.3.581",
+    "author": "Rubin",
+    "year": 1976,
+    "expect": "inference and missing data",
+    "theme": "数据的局限与偏差",
+    "note": "提出缺失数据的三种机制（MCAR、MAR、MNAR）与基于似然的推断框架：在 MAR 下忽略缺失机制的似然推断仍可得到有效估计，而简单删除或完整案例分析可能产生偏倚。",
+    "caveat": "经典统计框架，依赖模型正确设定；对不可检验的 MNAR 需做敏感性分析。"
+  },
+  {
+    "doi": "10.1002/9781119482260",
+    "author": "Little",
+    "year": 2019,
+    "expect": "statistical analysis with missing data",
+    "theme": "数据的局限与偏差",
+    "note": "缺失数据分析的系统教材：从缺失机制、完整案例分析、加权、多重插补到似然与贝叶斯方法，说明不同机制下哪些方法有效，并强调缺失机制假设必须显式说明。",
+    "caveat": "教材，偏统计方法；不涉及机器学习中缺失值处理的工程细节。"
+  },
+  {
+    "doi": "10.1145/2382577.2382579",
+    "author": "Kaufman",
+    "year": 2012,
+    "expect": "leakage in data mining formulation detection and avoidance",
+    "theme": "数据的局限与偏差",
+    "note": "形式化数据挖掘中的“泄漏”（leakage）：训练与评估过程中混入了真实预测时不可获得的信息（如未来信息、与目标相关的特征）；给出泄漏的成因、检测与避免方法，强调泄漏会让离线评估严重高估模型。",
+    "caveat": "面向表格与商业数据挖掘；不覆盖深度学习中的预训练数据污染等问题。"
+  },
+  {
+    "doi": "10.1016/j.patter.2023.100804",
+    "author": "Kapoor",
+    "year": 2023,
+    "expect": "leakage and the reproducibility crisis in machine-learning-based science",
+    "theme": "数据的局限与偏差",
+    "note": "系统审查基于机器学习的科学论文中的泄漏问题：常见模式包括用整个数据集做预处理或特征选择、划分不当、时间/空间/个体层面的信息泄漏等；调查发现大量论文存在可复现性风险，并给出检测清单。",
+    "caveat": "覆盖 2010 年代后的 ML 科学应用文献，不代表所有领域；清单是诊断性的，不保证消除泄漏。"
+  },
+  {
+    "doi": "10.1145/3457607",
+    "author": "Mehrabi",
+    "year": 2021,
+    "expect": "a survey on bias and fairness in machine learning",
+    "theme": "数据的局限与偏差",
+    "note": "综述机器学习中的偏差与公平性：从数据偏差（历史偏差、代表性不足、测量偏差、标签偏差）到算法偏差与评估偏差，梳理定义、指标与缓解方法（预处理、处理中、后处理），并指出公平性定义之间的冲突。",
+    "caveat": "综述性文章，覆盖到 2020 年左右；本条年份按 Crossref 注册记录为 2022（ACM CSUR 54(6)），引用时以 source-notes 的短引用为准。"
+  },
+  {
+    "doi": "10.1093/actrade/9780199233564.001.0001",
+    "author": "Hand",
+    "year": 2008,
+    "expect": "statistics a very short introduction",
+    "theme": "数据的局限与偏差",
+    "note": "以“变化与不确定性”为主线介绍统计学：从数据收集、描述、抽样、推断到模型，强调统计是对不确定性的测量与沟通，而不是产生确定性结论的机器。",
+    "caveat": "入门教材，不提供技术细节；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.1126/science.aax2342",
+    "author": "Obermeyer",
+    "year": 2019,
+    "expect": "dissecting racial bias in an algorithm used to manage the health of populations",
+    "theme": "数据的局限与偏差",
+    "note": "分析美国医疗系统中用于分配健康管理资源的风险预测算法：算法用医疗费用作为“健康需求”的代理，因不同群体在医疗可及性上的差异，黑人患者在同等疾病负担下被系统性低估并得到更少资源；说明标签（代理变量）本身携带结构性偏差。",
+    "caveat": "基于美国特定医疗系统与一个商业算法；说明的是代理标签问题，不是所有医疗算法的普遍结论。"
+  },
+  {
+    "doi": "10.3389/fdata.2019.00013",
+    "author": "Olteanu",
+    "year": 2019,
+    "expect": "social data biases methodological pitfalls and ethical boundaries",
+    "theme": "数据的局限与偏差",
+    "note": "系统梳理社交媒体“社会数据”的偏差与陷阱：数据生成、选择、过滤与解释各环节都会引入偏差（如平台用户不代表总体、算法推荐与内容审核），并讨论研究伦理边界；主张报告数据的产生过程与限制。",
+    "caveat": "综述性文章，以西方社交媒体平台为主；不提供具体的偏差校正公式。"
+  },
+  {
+    "doi": "10.1145/3465416.3483305",
+    "author": "Suresh",
+    "year": 2021,
+    "expect": "a framework for understanding sources of harm throughout the machine learning life cycle",
+    "theme": "数据的局限与偏差",
+    "note": "提出贯穿机器学习生命周期的“危害来源”框架：数据创建、问题设定、模型构建与部署各阶段都可能产生分配性、代表性、质量与测量层面的危害；主张在生命周期各环节识别与缓解。",
+    "caveat": "概念框架，不是实证评估；覆盖面广但不深入单一技术方案。"
+  },
+  {
+    "doi": "10.1109/CVPR.2009.5206848",
+    "author": "Deng",
+    "year": 2009,
+    "expect": "imagenet a large-scale hierarchical image database",
+    "theme": "AI 数据与基准",
+    "note": "介绍 ImageNet：按 WordNet 层级组织的大规模标注图像数据库（当时 120 万以上图像、1000 多个类别），推动视觉识别从手工特征走向大规模数据驱动，也确立了“众包标注 + 层级类别”的数据集构建范式。",
+    "caveat": "面向图像分类基准；类别体系与图片来源（搜索引擎、Flickr）带有当时的选择偏差。"
+  },
+  {
+    "doi": "10.1007/978-3-319-10602-1_48",
+    "author": "Lin",
+    "year": 2014,
+    "expect": "microsoft coco common objects in context",
+    "theme": "AI 数据与基准",
+    "note": "提出 Microsoft COCO：面向场景理解的数据集，包含 30 余万张图像、80 类常见物体，提供像素级分割、关键点与多条图像描述；强调非图标式（non-iconic）场景与多任务标注，成为检测、分割与图像描述的标准基准。",
+    "caveat": "类别以日常物体与场景为主，不覆盖医学、遥感等专业影像；标注与划分版本会更新（如 2017 划分）。"
+  },
+  {
+    "doi": "10.48550/arXiv.2101.00027",
+    "author": "Gao",
+    "year": 2021,
+    "expect": "the pile an 800gb dataset of diverse text for language modeling",
+    "theme": "AI 数据与基准",
+    "note": "发布 The Pile：约 800GB、22 个子集组成的英文文本语料（学术、代码、网页、对话等），并记录各来源的构成与去重方法，用于语言模型预训练研究；也引发对数据许可与污染的讨论。",
+    "caveat": "arXiv 预印本（年份按 arXiv 为 2021，种子常写 2020）；语料含大量网络内容，存在偏差与版权争议。"
+  },
+  {
+    "doi": "10.48550/arXiv.2210.08402",
+    "author": "Schuhmann",
+    "year": 2022,
+    "expect": "laion-5b an open large-scale dataset for training next generation image-text models",
+    "theme": "AI 数据与基准",
+    "note": "发布 LAION-5B：从 Common Crawl 抓取并用 CLIP 过滤的 58.5 亿图像-文本对，配有 LAION-2B 等子集与工具，使大规模图文对比学习成为可能，并公开了可复现的构建流程。",
+    "caveat": "arXiv 预印本（对应 NeurIPS 2022 版）；数据不含原图只含 URL，存在链接失效、安全过滤与版权问题，未逐条人工审核。"
+  },
+  {
+    "doi": "10.48550/arXiv.2009.03300",
+    "author": "Hendrycks",
+    "year": 2020,
+    "expect": "measuring massive multitask language understanding",
+    "theme": "AI 数据与基准",
+    "note": "提出 MMLU：覆盖 57 个学科、约 1.6 万道多项选择题的大规模多任务语言理解基准，用来评估模型的知识广度与推理能力；当时最大的 GPT-3 也远未达到人类专家水平。",
+    "caveat": "arXiv 预印本（年份按 arXiv 为 2020，ICLR 2021 版常被引作 2021）；题目来自考试与教材，存在数据污染与“知识记忆”混杂的问题。"
+  },
+  {
+    "doi": "10.48550/arXiv.2203.02155",
+    "author": "Ouyang",
+    "year": 2022,
+    "expect": "training language models to follow instructions with human feedback",
+    "theme": "AI 数据与基准",
+    "note": "用人类反馈强化学习（RLHF）对 GPT-3 做指令微调：先收集人工示范做监督微调，再用偏好排序训练奖励模型并做 PPO；13 亿参数的 InstructGPT 在人类偏好评估上优于 1750 亿参数的 GPT-3。",
+    "caveat": "arXiv 预印本（对应 NeurIPS 2022 版）；依赖大量人工标注与特定标注者群体，偏好评估的主观性与标注规范会影响结果。"
+  },
+  {
+    "doi": "10.48550/arXiv.2204.05862",
+    "author": "Bai",
+    "year": 2022,
+    "expect": "training a helpful and harmless assistant with reinforcement learning from human feedback",
+    "theme": "AI 数据与基准",
+    "note": "发布 Helpful and Harmless 助手的人类反馈训练方法：先做有用性与无害性的偏好标注，再训练奖励模型与策略模型；强调无害性评估需要红队测试与对齐，并公开了部分数据与模型。",
+    "caveat": "arXiv 预印本；无害性标注依赖标注者与准则，不能保证对所有文化与语境的适用性。"
+  },
+  {
+    "doi": "10.48550/arXiv.2402.00159",
+    "author": "Soldaini",
+    "year": 2024,
+    "expect": "dolma an open corpus of three trillion tokens for language model pretraining research",
+    "theme": "AI 数据与基准",
+    "note": "发布 Dolma：包含约 3 万亿 token 的开放英文预训练语料，并详细记录来源（Common Crawl、学术、代码、书籍、Reddit 等）、过滤与去重流程；同时发布 Dolma Toolkit 与数据文档，便于复现与审计。",
+    "caveat": "arXiv 预印本；以英文为主，过滤器与去重策略会改变语料构成，未逐一核对版权与许可。"
+  },
+  {
+    "doi": "10.18653/v1/D16-1264",
+    "author": "Rajpurkar",
+    "year": 2016,
+    "expect": "squad 100,000+ questions for machine comprehension of text",
+    "theme": "AI 数据与基准",
+    "note": "发布 SQuAD：10 万以上由众包工人基于维基百科段落提出的阅读理解问题，答案是从段落中抽取的片段；作为抽取式阅读理解的标准基准，推动了机器阅读理解研究。",
+    "caveat": "基于维基百科，领域与语言受限；评测用精确匹配与词重叠，存在标注与答案歧义。"
+  },
+  {
+    "doi": "10.48550/arXiv.1804.07461",
+    "author": "Wang",
+    "year": 2018,
+    "expect": "glue a multi-task benchmark and analysis platform for natural language understanding",
+    "theme": "AI 数据与基准",
+    "note": "提出 GLUE：包含 9 个自然语言理解任务的多任务基准与诊断集，统一评估模型在蕴含、相似度、情感等任务上的迁移能力，并为各任务设定指标与人类基线。",
+    "caveat": "arXiv 预印本（ICLR 2019 版常被引作 2019）；后续 GLUE 出现饱和与版本更新（SuperGLUE），基准的构念覆盖有限。"
+  }
+]

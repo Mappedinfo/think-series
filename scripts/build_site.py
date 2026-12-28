@@ -35,7 +35,7 @@ CSS = (Path(__file__).resolve().parent / "site.css").read_text(encoding="utf-8")
 SITE = "https://mappedinfo.github.io/think-series/"
 ORG = "https://github.com/Mappedinfo"
 
-SKILL_ORDER = ["think-in-ai", "think-in-urban", "think-in-geoai", "think-in-researcher", "think-in-complexity", "think-differently"]
+SKILL_ORDER = ["think-in-ai", "think-in-urban", "think-in-geoai", "think-in-researcher", "think-in-complexity", "think-differently", "think-in-data"]
 SKILL_META = {
     "think-in-ai": {
         "name": "Think in AI",
@@ -72,6 +72,12 @@ SKILL_META = {
         "zh": "跨学科思维",
         "tone": "--tone-differently",
         "desc": "跨学科类比、学科思维、研究者与工程师、板凳世界观：在什么领域，什么问题才算科学问题。",
+    },
+    "think-in-data": {
+        "name": "Think in Data",
+        "zh": "数据判断力",
+        "tone": "--tone-data",
+        "desc": "数据集怎么建、怎么评、怎么用；数据越多越好吗；采集、处理与制度造成的局限；中国地理数据与标准版图、主要国家与地区的数据保护与使用规则。",
     },
 }
 
@@ -396,7 +402,7 @@ def build_landing(skills):
 <section class="hero">
   <p class="kicker">学科判断力 skill 系列 · ZCode / Claude</p>
   <h1>把一门学科的判断力<br>装进模型</h1>
-  <p class="lede">六个开源 skill：像 AI、城市科学、地理人工智能、复杂科学的研究者一样回答问题，外加通用科研方法与跨学科思维——
+  <p class="lede">七个开源 skill：像 AI、城市科学、地理人工智能、数据、复杂科学的研究者一样回答问题，外加通用科研方法与跨学科思维——
   先给观点，再给依据；每条有依据的判断都带 APA 第 7 版引用。</p>
   <div class="hero-actions">
     <a class="btn btn-solid" href="#skills">看全部 skill</a>
@@ -405,7 +411,7 @@ def build_landing(skills):
 </section>
 
 <section class="section" id="skills">
-  <header class="sec-head"><span class="sec-num">01</span><h2>六个 skill</h2></header>
+  <header class="sec-head"><span class="sec-num">01</span><h2>七个 skill</h2></header>
   <ol class="skill-list">
 {skills_html}
   </ol>
@@ -426,7 +432,7 @@ def build_landing(skills):
     </div>
     <div class="use-col">
       <h3>给开发者</h3>
-      <p>六个 skill 是 <a href="{ORG}/think-series">think-series</a> 的子模块，一次拉全。</p>
+      <p>七个 skill 是 <a href="{ORG}/think-series">think-series</a> 的子模块，一次拉全。</p>
       <pre><code>git clone --recurse-submodules \\
   {ORG}/think-series</code></pre>
     </div>
@@ -457,7 +463,7 @@ def build_landing(skills):
 </footer>
 """
     return page("Think in X — 把一门学科的判断力装进模型", body,
-                "六个开源 skill：Think in AI、Think in Urban、Think in GeoAI、Think in Researcher、Think in Complexity、Think Differently——用学科的经典理论、共识与争议回答问题，带 APA 7 引用。",
+                "七个开源 skill：Think in AI、Think in Urban、Think in GeoAI、Think in Researcher、Think in Complexity、Think Differently、Think in Data——用学科的经典理论、共识与争议回答问题，带 APA 7 引用。",
                 "landing")
 
 
@@ -467,7 +473,7 @@ def build_llms_txt(skills):
     lines = [
         "# Think in X",
         "",
-        "> 六个开源 skill（Think in AI / Think in Urban / Think in GeoAI / Think in Researcher / Think in Complexity / Think Differently）：让模型像学科研究者一样回答问题——",
+        "> 七个开源 skill（Think in AI / Think in Urban / Think in GeoAI / Think in Researcher / Think in Complexity / Think Differently / Think in Data）：让模型像学科研究者一样回答问题——",
         "> 先给观点，再给依据；每条有文献依据的判断都带 APA 第 7 版引用。只转述文献，不放原文全文。",
         "",
         "## 怎么用（给模型）",

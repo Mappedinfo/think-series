@@ -1,0 +1,311 @@
+[
+  {
+    "doi": "10.1073/pnas.0610172104",
+    "author": "Bettencourt",
+    "year": 2007,
+    "expect": "growth innovation scaling and the pace of life in cities",
+    "theme": "城市数据",
+    "note": "用美国都市区数据发现城市规模与大量社会经济指标（GDP、专利、工资、犯罪等）呈超线性标度律（约 N^1.15），而与基础设施（道路长度、加油站等）呈亚线性（约 N^0.85）；提出城市标度源于社会互动密度，规模越大“生活节奏”越快。",
+    "caveat": "基于美国都市区截面数据；标度指数随国家、城市边界定义与指标而变，不是因果律。"
+  },
+  {
+    "doi": "10.1089/big.2014.0001",
+    "author": "Bettencourt",
+    "year": 2014,
+    "expect": "the uses of big data in cities",
+    "theme": "城市数据",
+    "note": "讨论大数据对城市科学的意义：把城市视为复杂的社会网络，强调数据应服务于对城市流动、互动与标度规律的理解；同时提醒数据获取的制度、隐私与认识论问题，主张从“传感器数据”转向可回答的理论问题。",
+    "caveat": "观点性/综述性文章，不提供具体数据集或实证模型。"
+  },
+  {
+    "doi": "10.1007/s10708-013-9516-8",
+    "author": "Kitchin",
+    "year": 2014,
+    "expect": "the real-time city big data and smart urbanism",
+    "theme": "城市数据",
+    "note": "讨论“实时城市”：大数据与城市传感器让城市治理趋向实时监测与预报；但数据是选择性的、算法与仪表盘并非中立，城市应由“数据驱动的实时治理”转向对数据政治与城市权力的反思。",
+    "caveat": "理论性评论，案例为西方智慧城市，不是实证评估。注意与 Kitchin (2014) 的专著同年，脚本会加 2014a/2014b 后缀，正文以 source-notes 的短引用为准。"
+  },
+  {
+    "doi": "10.7551/mitpress/9399.001.0001",
+    "author": "Batty",
+    "year": 2013,
+    "expect": "the new science of cities",
+    "theme": "城市数据",
+    "note": "提出“新城市科学”：城市是网络与流构成的复杂系统，形态、规模与标度源于个体互动与流动；应以流与关系（而非单纯位置）重新定义城市，连接复杂性科学、空间分析与城市计算。",
+    "caveat": "理论性专著，不涉及具体预测模型或数据采集规范；案例多来自西方城市。"
+  },
+  {
+    "doi": "10.1098/rsif.2014.0745",
+    "author": "Arcaute",
+    "year": 2015,
+    "expect": "constructing cities deconstructing scaling laws",
+    "theme": "城市数据",
+    "note": "用英国不同“城市”定义（行政边界、通勤流、聚类等）检验标度律：标度指数对不同边界定义与城市划分方式高度敏感，部分结论不再显著；“城市”本身的界定是标度研究的关键选择。",
+    "caveat": "基于英国数据；说明的是城市定义与标度估计的敏感性，不是否定城市标度现象。"
+  },
+  {
+    "doi": "10.1140/epjds/s13688-015-0046-0",
+    "author": "Blondel",
+    "year": 2015,
+    "expect": "a survey of results on mobile phone datasets analysis",
+    "theme": "城市数据",
+    "note": "综述手机数据集分析的统计结果与方法：手机数据可用于研究人口流动、社交网络、经济与公共服务，但存在覆盖率、抽样偏差（单运营商、用户群体）、隐私与数据获取等局限；强调跨学科方法与数据治理。",
+    "caveat": "2015 年前后的综述，覆盖运营商通话与位置数据；不涉及之后的手机定位精度与平台数据变化。"
+  },
+  {
+    "doi": "10.1145/2629592",
+    "author": "Zheng",
+    "year": 2014,
+    "expect": "urban computing concepts methodologies and applications",
+    "theme": "城市数据",
+    "note": "提出“城市计算”的概念、方法与框架：以城市大数据（交通、轨迹、POI、社交媒体、环境传感器等）为输入，结合数据挖掘、机器学习与可视化解决城市问题；综述城市感知、城市数据分析与城市服务设计。",
+    "caveat": "综述性文章，以 2014 年前的案例为主；不提供统一的数据质量标准。"
+  },
+  {
+    "doi": "10.1145/2743025",
+    "author": "Zheng",
+    "year": 2015,
+    "expect": "trajectory data mining an overview",
+    "theme": "城市数据",
+    "note": "综述轨迹数据挖掘：从轨迹预处理、停留点检测、异常与模式挖掘到交通预测与位置推荐，把轨迹数据视为城市计算的核心数据类型；强调数据质量、隐私与可解释性。",
+    "caveat": "综述性文章；方法以当时的 GPS、手机与出租车轨迹为主，未覆盖深度学习时代的新模型。"
+  },
+  {
+    "doi": "10.1038/ncomms9166",
+    "author": "Pappalardo",
+    "year": 2015,
+    "expect": "returners and explorers dichotomy in human mobility",
+    "theme": "城市数据",
+    "note": "用大规模手机与出行调查数据发现人类移动的“返回者/探索者”二分：个体在访问地点数量上高度异质，一部分人主要回到少数常去地点（返回者），另一部分人持续探索新地点（探索者）；个体可按移动熵可靠分类，并影响流行病等模型。",
+    "caveat": "基于欧美手机数据与调查样本；分类依赖数据的时间窗口与地点识别方法。"
+  },
+  {
+    "doi": "10.2747/1538-7216.46.4.272",
+    "author": "Zhou",
+    "year": 2005,
+    "expect": "china's urban population statistics a critical evaluation",
+    "theme": "城市数据",
+    "note": "系统评估中国城市人口统计口径：由于行政区划（市辖区、县级市、常住人口与户籍人口）定义变化，不同数据源给出的中国城市化率差异很大；使用中国城市人口数据必须先统一口径并说明数据来源。",
+    "caveat": "讨论的是 2000 年前后的统计口径与数据；不涉及之后的普查与常住人口制度变化。"
+  },
+  {
+    "doi": "10.1016/j.rse.2014.02.015",
+    "author": "Olofsson",
+    "year": 2014,
+    "expect": "good practices for estimating area and assessing accuracy of land change",
+    "theme": "地理数据与中国数据规范",
+    "note": "给出土地变化面积估计与精度评估的“良好实践”：用概率抽样（推荐分层随机抽样）获取参考数据，以混淆矩阵为基础、按各层地图面积加权估计用户精度、生产者精度与总体精度，并用误差调整得到无偏面积估计与置信区间。",
+    "caveat": "面向基于样本的精度评估；参考数据本身的质量与时空一致性是前提，不适用于便利样本。"
+  },
+  {
+    "doi": "10.1111/ecog.02881",
+    "author": "Roberts",
+    "year": 2017,
+    "expect": "cross-validation strategies for data with temporal spatial hierarchical or phylogenetic structure",
+    "theme": "地理数据与中国数据规范",
+    "note": "系统说明交叉验证在具有时间、空间、层级或系统发育结构的数据上会失效：随机划分会让训练与测试样本相关，导致过高的泛化估计；给出分块（block）、留一区域等划分策略与选择建议。",
+    "caveat": "方法学综述，不提供自动选择划分方案的算法；效果依赖块大小与数据的相关结构。"
+  },
+  {
+    "doi": "10.1038/s41467-020-18321-y",
+    "author": "Ploton",
+    "year": 2020,
+    "expect": "spatial validation reveals poor predictive performance of large-scale ecological mapping models",
+    "theme": "地理数据与中国数据规范",
+    "note": "比较随机交叉验证与空间交叉验证对大规模生态制图模型的评估：随机划分下的高精度在空间独立验证下大幅下降，说明空间自相关导致随机验证严重高估模型的外推能力。",
+    "caveat": "基于特定生态遥感制图案例；结论强调验证设计，而非否定具体模型。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Openshaw, Stan",
+      "year": 1984,
+      "title": "The modifiable areal unit problem",
+      "publisher": "Geo Books",
+      "isbn": "9780860941347",
+      "url": "https://books.google.com/books?id=oETj0AEACAAJ",
+      "number": "Concepts and Techniques in Modern Geography No. 38"
+    },
+    "theme": "地理数据与中国数据规范",
+    "note": "提出可塑性面积单元问题（MAUP）：普查区、网格、行政区等统计单元并非自然单元，聚合分析的结果同时依赖单元大小（尺度效应）与划分方式（分区效应）；分析者应检验结论对单元划分的敏感性。",
+    "caveat": "1984 年专著，偏统计敏感性分析；对个体层面数据不适用。出版记录标为 1983，通行引用为 1984。"
+  },
+  {
+    "doi": "10.4324/9780203016114",
+    "author": "Heuvelink",
+    "year": 1998,
+    "expect": "error propagation in environmental modelling with gis",
+    "theme": "地理数据与中国数据规范",
+    "note": "系统论述 GIS 与环境模型中的误差传播：输入不确定性可用随机场误差模型刻画，经空间操作与模型运算后传播到输出，可通过泰勒近似或蒙特卡洛模拟量化；结果对模型非线性与输入误差的空间相关结构敏感。",
+    "caveat": "1998 年专著，侧重连续型数值误差与确定性环境模型；不涉及分类误差、深度学习或现代时空误差方法。"
+  },
+  {
+    "doi": "10.4324/9780203471326",
+    "author": "Zhang",
+    "year": 2002,
+    "expect": "uncertainty in geographical information",
+    "theme": "地理数据与中国数据规范",
+    "note": "从地理信息科学角度系统讨论“不确定性”：区分位置、属性、时间与关系的不确定性，介绍概率、模糊与证据等表示与传播方法，主张把不确定性显式纳入 GIS 数据模型与分析流程。",
+    "caveat": "2002 年专著，偏经典空间数据模型；不涉及机器学习与遥感深度学习的预测不确定性。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "自然资源部",
+      "year": 2023,
+      "date": "2023-02-06",
+      "title": "公开地图内容表示规范",
+      "container": "中国政府网·国务院公报",
+      "url": "https://www.gov.cn/gongbao/content/2023/content_5752310.htm"
+    },
+    "theme": "地理数据与中国数据规范",
+    "note": "规定公开地图在表示中国版图、台湾、藏南、南海诸岛、钓鱼岛等时的内容要求与审图依据；编制和发布公开地图须按标准表示，不得漏绘、错绘（自然资规〔2023〕2号）。",
+    "caveat": "部门规范性文件，具体条款以中国政府网发布的官方文本为准；本条为概览性转述，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "国务院",
+      "year": 2015,
+      "date": "2015-11-26",
+      "title": "地图管理条例",
+      "container": "中国政府网·国务院公报",
+      "url": "https://www.gov.cn/gongbao/content/2016/content_2979707.htm"
+    },
+    "theme": "地理数据与中国数据规范",
+    "note": "确立地图编制、审核（审图号）、出版、展示与互联网地图服务的管理制度；公开地图须依法送审，地图内容须符合国家有关规定（国务院令第664号，2016-01-01 施行）。",
+    "caveat": "行政法规，具体适用以官方最新文本为准；本条为概览性转述，未逐条核对全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "orgs": "全国人民代表大会常务委员会",
+      "year": 2017,
+      "date": "2017-04-27",
+      "title": "中华人民共和国测绘法",
+      "container": "中国人大网",
+      "url": "http://www.npc.gov.cn/zgrdw/npc/xinwen/2017-04/27/content_2020927.htm"
+    },
+    "theme": "地理数据与中国数据规范",
+    "note": "规定测绘活动的基本制度：测绘资质、测绘基准与系统（含国家测绘基准与坐标系统）、基础测绘、地理信息成果管理与安全、地图管理及法律责任；为地理数据采集、生产与使用提供法律依据。",
+    "caveat": "2017 年修订，2017-07-01 施行；条文以中国人大网官方文本为准，本条为概览性转述。"
+  },
+  {
+    "doi": "10.1007/978-3-319-08180-9_14",
+    "author": "Zheng",
+    "year": 2014,
+    "expect": "assessing the completeness and positional accuracy of OpenStreetMap in China",
+    "theme": "地理数据与中国数据规范",
+    "note": "以百度地图为参照评估中国 OpenStreetMap 的完整性与位置精度：2011–2013 年全国超过 94% 的区域属于要素很少或没有的“不完整区域”，北京、上海最完整；约 71% 的 OSM 数据比百度简略，平均约 66% 的数据准确。",
+    "caveat": "数据为 2011–2013 年；参照是百度地图而非权威测绘数据；不能当作今天中国 OSM 的现状。"
+  },
+  {
+    "doi": "10.1016/j.jum.2015.10.001",
+    "author": "Zhang",
+    "year": 2015,
+    "expect": "density and diversity of OpenStreetMap road networks in China",
+    "theme": "地理数据与中国数据规范",
+    "note": "用 2014 年 5 月中国 OSM 路网分析 340 个地级市的道路密度与类型多样性：东部整体较高、中部差异明显、西部路网密度低；并讨论了 OSM 的信息采集机制。",
+    "caveat": "只反映 2014 年 5 月的 OSM 路网；分析的是密度与类型多样性，不是完整性或位置精度评估。"
+  },
+  {
+    "doi": "10.1080/10095020.2024.2356238",
+    "author": "Han",
+    "year": 2025,
+    "expect": "research on multiscale OpenStreetMap in China data quality assessment",
+    "theme": "地理数据与中国数据规范",
+    "note": "用 EWM-TOPSIS 与 GDP 建模评估 2014–2020 年中国多尺度 OSM 数据质量：全国尺度质量先升后降再趋稳，省、市尺度差异显著并受人口与地理环境影响；评价指标包括路网长度完整性、道路名称属性完整度、POI 名称属性完整度与 POI 更新频率等。",
+    "caveat": "评价指标与权重是作者构建的；数据截至 2020 年，不保证今天仍相同。"
+  },
+  {
+    "doi": "10.1038/sdata.2016.18",
+    "author": "Wilkinson",
+    "year": 2016,
+    "expect": "the FAIR guiding principles for scientific data management and stewardship",
+    "theme": "科研数据与可复现性",
+    "note": "提出 FAIR 原则：科学数据应可发现（Findable）、可访问（Accessible）、可互操作（Interoperable）、可复用（Reusable），并对每项给出具体要求（持久标识符、元数据、开放许可、溯源等）；主张数据管理要让机器也能发现和使用数据。",
+    "caveat": "原则性框架，不是合规标准或认证；实施需要领域元数据规范与基础设施。"
+  },
+  {
+    "doi": "10.1371/journal.pcbi.1004525",
+    "author": "Michener",
+    "year": 2015,
+    "expect": "ten simple rules for creating a good data management plan",
+    "theme": "科研数据与可复现性",
+    "note": "给出撰写数据管理计划的十条简单规则：说明数据的类型、格式、标准与元数据，明确存储、备份、安全、归档与共享安排，以及角色与预算；强调数据管理计划应贯穿项目全周期。",
+    "caveat": "面向科研项目的数据管理建议，不涉及具体法规合规；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.7717/peerj-cs.1",
+    "author": "Starr",
+    "year": 2015,
+    "expect": "achieving human and machine accessibility of cited data in scholarly publications",
+    "theme": "科研数据与可复现性",
+    "note": "提出实现“被引用数据”的人机可访问性的建议：用持久标识符（如 DOI）标识数据集，把数据引用与文献引用关联，提供机器可读的元数据与许可，让数据可被发现、引用与重用。",
+    "caveat": "立场性/建议性文章；实施依赖数据仓储与出版商的协作。"
+  },
+  {
+    "doi": "10.1126/science.aac4716",
+    "author": "Open Science Collaboration",
+    "year": 2015,
+    "expect": "estimating the reproducibility of psychological science",
+    "theme": "科研数据与可复现性",
+    "note": "对 100 项心理学研究进行大样本重复实验：仅约 36% 的重复研究达到统计显著，效应量平均约为原研究的一半；说明已发表心理学结果的可重复性被高估。",
+    "caveat": "针对 2008 年前后的心理学期刊论文，样本与领域有限；重复标准与选择性纳入会影响结果。"
+  },
+  {
+    "doi": "10.1177/0956797611417632",
+    "author": "Simmons",
+    "year": 2011,
+    "expect": "false-positive psychology undisclosed flexibility in data collection and analysis",
+    "theme": "科研数据与可复现性",
+    "note": "通过实验与模拟表明，研究者未披露的“分析自由度”（选择因变量、剔除被试、增加协变量、选择分组等）可以轻易把不显著结果变成显著；主张报告所有变量、样本与分析决策，或做预注册。",
+    "caveat": "模拟基于心理学常见做法；不意味着所有显著结果都不可信。"
+  },
+  {
+    "doi": "10.1511/2014.111.460",
+    "author": "Gelman",
+    "year": 2014,
+    "expect": "the statistical crisis in science",
+    "theme": "科研数据与可复现性",
+    "note": "提出“研究者自由度”与“分岔路径的花园”（garden of forking paths）：即使没有显式 p-hacking，数据依赖的分析选择也会导致假阳性；主张预先指定分析计划并报告不确定性。",
+    "caveat": "评论性文章，案例来自心理学；不提供如何纠正已发表结果的统一方法。"
+  },
+  {
+    "doi": "10.1371/journal.pmed.0020124",
+    "author": "Ioannidis",
+    "year": 2005,
+    "expect": "why most published research findings are false",
+    "theme": "科研数据与可复现性",
+    "note": "论证在多数研究设计下，已发表的研究发现为真的概率可能低于 50%：小样本、小效应、大量检验、研究者灵活性、利益冲突与热门领域都会降低正预测值；给出提高可靠性的原则。",
+    "caveat": "是概率论证与元研究，不是对某个具体领域的实证审计；“多数为假”的结论依赖假设参数。"
+  },
+  {
+    "doi": "10.1038/s41562-016-0021",
+    "author": "Munafò",
+    "year": 2017,
+    "expect": "a manifesto for reproducible science",
+    "theme": "科研数据与可复现性",
+    "note": "提出可复现科学的宣言：从研究设计、预注册、数据与代码开放、报告规范、同行评审到激励机制，系统性改革科研实践；把可复现性视为科学方法的核心而非事后补救。",
+    "caveat": "纲领性文章；具体改革措施的效果需逐项评估。"
+  },
+  {
+    "doi": "10.1073/pnas.1708274114",
+    "author": "Nosek",
+    "year": 2018,
+    "expect": "the preregistration revolution",
+    "theme": "科研数据与可复现性",
+    "note": "倡导预注册（preregistration）：在收集或分析数据前公开研究设计与分析计划，区分验证性研究与探索性研究，减少研究者自由度与报告偏倚；并讨论预注册的模板、平台与局限。",
+    "caveat": "预注册不能消除设计本身的缺陷；探索性研究需要以不同方式报告。"
+  },
+  {
+    "doi": "10.1126/scitranslmed.aaf5027",
+    "author": "Goodman",
+    "year": 2016,
+    "expect": "what does research reproducibility mean",
+    "theme": "科研数据与可复现性",
+    "note": "区分“可复现性”的多种含义：方法可复现（methods reproducibility）、结果可复现（results reproducibility）与推断可复现（inferential reproducibility），并讨论各层面对数据、代码与报告的要求。",
+    "caveat": "概念性文章；术语在不同学科仍有混用。"
+  }
+]
