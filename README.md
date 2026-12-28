@@ -70,6 +70,8 @@ Think 给**方法论与判断**（操作风格）；[**GIStudioNote**](https://n
 | Think in Complexity | [复杂性](https://notes.gistudio.xyz/philosophy/complexity) · [涌现](https://notes.gistudio.xyz/philosophy/emergence) |
 | Think in Differently | [哲学与城市科学：20 个概念](https://notes.gistudio.xyz/philosophy/index) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) |
 
+> 注意：GIStudioNote 为个人维护的笔记，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 🔬 为什么可信
 
 - **文献表不手写。** 每条文献的 DOI、作者、年份、卷期页取自 Crossref / DataCite 的注册记录，按「第一作者 · 年份 · 题目」三道闸核验——记忆里写错的 DOI、同名高仿都会被拦下；没有 DOI 的书与网页必须给出 ISBN 或可访问的 URL。

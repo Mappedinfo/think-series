@@ -171,6 +171,92 @@ def load_skill(slug):
 
 # ---------------------------------------------------------------- shell
 
+
+SEARCH_JS = r"""
+(function () {
+  var box = document.querySelector('.search');
+  if (!box) return;
+  var input = box.querySelector('input');
+  var pop = box.querySelector('.search-pop');
+  var idxUrl = box.getAttribute('data-index');
+  var root = box.getAttribute('data-root') || '';
+  var index = null, loading = null;
+
+  function load() {
+    if (index) return Promise.resolve(index);
+    if (!loading) loading = fetch(idxUrl).then(function (r) { return r.json(); }).then(function (d) { index = d; return d; }).catch(function () { loading = null; return []; });
+    return loading;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
+
+  function run() {
+    var q = input.value.trim();
+    if (!q) { pop.hidden = true; pop.innerHTML = ''; return; }
+    load().then(function (idx) {
+      var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+      var res = [];
+      for (var i = 0; i < idx.length; i++) {
+        var it = idx[i];
+        var hay = (it.t + ' ' + it.x).toLowerCase();
+        var ok = true, score = 0;
+        for (var j = 0; j < terms.length; j++) {
+          if (hay.indexOf(terms[j]) < 0) { ok = false; break; }
+          if (it.t.toLowerCase().indexOf(terms[j]) >= 0) score += 20;
+        }
+        if (!ok) continue;
+        var pos = hay.indexOf(terms[0]);
+        var start = Math.max(0, pos - 24);
+        var snippet = (start > 0 ? '…' : '') + it.x.substr(start, 96) + (start + 96 < it.x.length ? '…' : '');
+        res.push({it: it, score: score, snippet: snippet});
+      }
+      res.sort(function (a, b) { return b.score - a.score; });
+      if (!res.length) { pop.innerHTML = '<p class="search-empty">没有找到，换个词试试。</p>'; pop.hidden = false; return; }
+      var html = '';
+      for (var k = 0; k < Math.min(res.length, 12); k++) {
+        var r = res[k];
+        html += '<a class="search-hit" href="' + root + r.it.u + '"><span class="search-hit-t">' + esc(r.it.t) + '</span><span class="search-hit-s">' + esc(r.it.s) + '</span><span class="search-hit-x">' + esc(r.snippet) + '</span></a>';
+      }
+      pop.innerHTML = html; pop.hidden = false;
+    });
+  }
+
+  input.addEventListener('input', run);
+  input.addEventListener('focus', function () { load().then(run); });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { var a = pop.querySelector('.search-hit'); if (a) location.href = a.getAttribute('href'); }
+    if (e.key === 'Escape') { input.blur(); pop.hidden = true; }
+  });
+  document.addEventListener('click', function (e) { if (!box.contains(e.target)) pop.hidden = true; });
+})();
+"""
+
+
+def search_widget(index_href, root):
+    return (f'<div class="search" role="search" data-index="{index_href}" data-root="{root}">'
+            '<input type="search" placeholder="搜索 skill …" aria-label="搜索站内内容" autocomplete="off" spellcheck="false">'
+            '<div class="search-pop" hidden></div></div>')
+
+
+def strip_md(md):
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", md)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"[#>|`*_]", " ", t)
+    t = re.sub(r"\s+", " ", t)
+    return t.strip()
+
+
+def build_search_index(skills):
+    items = []
+    for s in skills:
+        items.append({"s": s["name"], "t": "概览 · SKILL.md", "u": f"{s['slug']}/", "x": strip_md(split_front_matter(s["skill_md"]))})
+        for tp in s["topics"]:
+            items.append({"s": s["name"], "t": tp["short"], "u": f"{s['slug']}/{tp['stem']}.html", "x": strip_md(tp["text"])})
+        items.append({"s": s["name"], "t": "参考文献表", "u": f"{s['slug']}/references.html", "x": strip_md(s["references_md"])})
+        items.append({"s": s["name"], "t": "要点卡", "u": f"{s['slug']}/source-notes.html", "x": strip_md(s["source_notes_md"])})
+    (OUT / "search-index.json").write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
+    return len(items)
+
+
 def page(title, body, description="", body_class="", tone=None):
     style = f' style="--tone: var({tone})"' if tone else ""
     return f"""<!doctype html>
@@ -187,6 +273,7 @@ def page(title, body, description="", body_class="", tone=None):
 </head>
 <body class="{body_class}"{style}>
 {body}
+<script>{SEARCH_JS}</script>
 </body>
 </html>
 """
@@ -195,6 +282,7 @@ def page(title, body, description="", body_class="", tone=None):
 def land_header():
     return f"""<header class="site-header">
   <a class="brand" href="./">Think in <em>X</em></a>
+  {search_widget("search-index.json", "")}
   <nav class="site-nav">
     <a href="#skills">学科</a>
     <a href="#use">怎么用</a>
@@ -208,6 +296,7 @@ def land_header():
 def doc_header(meta, raw_href):
     return f"""<header class="site-header">
   <a class="brand" href="../">Think in <em>X</em></a>
+  {search_widget("../search-index.json", "../")}
   <nav class="site-nav">
     <a href="{raw_href}">纯文本 md ↗</a>
     <a href="{meta['repo']}">GitHub ↗</a>
@@ -470,8 +559,9 @@ def main():
     for s in skills:
         build_skill(s)
 
+    n_items = build_search_index(skills)
     n_files = sum(1 for _ in OUT.rglob("*") if _.is_file())
-    print(f"built {OUT} ({n_files} files, {len(skills)} skills: "
+    print(f"built {OUT} ({n_files} files, {len(skills)} skills, {n_items} search items: "
           + ", ".join(f"{s['slug']} {len(s['topics'])} topics / {s['ref_count']} refs" for s in skills) + ")")
 
 
