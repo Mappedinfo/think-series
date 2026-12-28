@@ -9,7 +9,7 @@
 |---|---|---|---|
 | `think-in-ai` | 8 | 103 | SKILL.md 225 行 + 8 个主题文件 |
 | `think-in-urban` | 11 | 107 | SKILL.md 287 行 + 11 个主题文件 |
-| `think-in-geoai` | 10 | 116 | SKILL.md 245 行 + 10 个主题文件 |
+| `think-in-geoai` | 10 | 119 | SKILL.md 249 行 + 10 个主题文件 |
 | `think-in-researcher` | 10 | 50 | SKILL.md 266 行 + 10 个主题文件（科研通用方法；来源是书/博客/演讲，口径较宽） |
 | `think-in-complexity` | 11 | 107 | SKILL.md 250 行 + 11 个主题文件 |
 | `think-differently` | 9 | 68 | SKILL.md 250 行 + 9 个主题文件（跨学科 · 跨领域 · 跨角色；来源是书/论文/随笔） |
