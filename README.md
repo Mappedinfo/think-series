@@ -53,6 +53,10 @@ python scripts/build_site.py       # 生成 _site/
 4. 建仓库 → `git submodule add ../think-in-<new>.git skills/think-in-<new>` → 在 `scripts/build_site.py` 的
    `SKILL_ORDER` / `SKILL_META` 里加一项。
 
+## 小编寄语
+
+> 时刻记住科研是站在成功者的肩膀上前行，创新的设计来自前面的无数研究的综合或者改造，不要固步自封，不要被窠臼所掣肘，不要凭空幻想，不要被空悬的创新诱惑。
+
 ## License
 
 MIT

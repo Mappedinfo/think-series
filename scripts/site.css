@@ -151,6 +151,17 @@ pre code { background: none; padding: 0; font-size: inherit; }
 .trust-list li:first-child { border-top: 0; padding-top: 0; }
 .trust-list strong { font-family: var(--font-display); font-size: 19px; font-weight: 600; color: var(--ink); }
 
+/* editor's note */
+.editor-note { margin: 26px 0 0; padding: 0; max-width: 42em; }
+.editor-note p {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.68;
+  color: var(--ink);
+}
+.editor-note p:last-child { margin-bottom: 0; }
+
 /* footer */
 .site-foot {
   max-width: var(--wide);

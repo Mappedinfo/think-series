@@ -334,6 +334,14 @@ def build_landing(skills):
     <li><strong>只转述，不放原文。</strong>没有原文全文，没有大段摘录——只留可以据以判断的要点与出处。</li>
   </ul>
 </section>
+
+<section class="section" id="note">
+  <header class="sec-head"><span class="sec-num">04</span><h2>小编寄语</h2></header>
+  <blockquote class="editor-note">
+    <p>时刻记住科研是站在成功者的肩膀上前行，创新的设计来自前面的无数研究的综合或者改造。</p>
+    <p>不要固步自封，不要被窠臼所掣肘，不要凭空幻想，不要被空悬的创新诱惑。</p>
+  </blockquote>
+</section>
 </main>
 
 <footer class="site-foot">
