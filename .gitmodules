@@ -10,3 +10,6 @@
 [submodule "skills/think-in-researcher"]
 	path = skills/think-in-researcher
 	url = ../think-in-researcher.git
+[submodule "skills/think-in-complexity"]
+	path = skills/think-in-complexity
+	url = ../think-in-complexity.git

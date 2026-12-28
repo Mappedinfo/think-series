@@ -35,7 +35,7 @@ CSS = (Path(__file__).resolve().parent / "site.css").read_text(encoding="utf-8")
 SITE = "https://mappedinfo.github.io/think-series/"
 ORG = "https://github.com/Mappedinfo"
 
-SKILL_ORDER = ["think-in-ai", "think-in-urban", "think-in-geoai", "think-in-researcher"]
+SKILL_ORDER = ["think-in-ai", "think-in-urban", "think-in-geoai", "think-in-researcher", "think-in-complexity"]
 SKILL_META = {
     "think-in-ai": {
         "name": "Think in AI",
@@ -60,6 +60,12 @@ SKILL_META = {
         "zh": "科研方法",
         "tone": "--tone-researcher",
         "desc": "读文献、选题、设计实验、写论文、作报告、投稿与回复审稿——通用的科研方法与习惯。",
+    },
+    "think-in-complexity": {
+        "name": "Think in Complexity",
+        "zh": "复杂科学",
+        "tone": "--tone-complexity",
+        "desc": "复杂网络、涌现与自组织、临界与幂律、网络动力学、集体行为、复杂适应系统。",
     },
 }
 
@@ -295,7 +301,7 @@ def build_landing(skills):
 <section class="hero">
   <p class="kicker">学科判断力 skill 系列 · ZCode / Claude</p>
   <h1>把一门学科的判断力<br>装进模型</h1>
-  <p class="lede">四个开源 skill：像 AI、城市科学、地理人工智能的研究者一样回答问题，外加一套通用的科研方法——
+  <p class="lede">五个开源 skill：像 AI、城市科学、地理人工智能、复杂科学的研究者一样回答问题，外加一套通用的科研方法——
   先给观点，再给依据；每条有依据的判断都带 APA 第 7 版引用。</p>
   <div class="hero-actions">
     <a class="btn btn-solid" href="#skills">看全部 skill</a>
@@ -304,7 +310,7 @@ def build_landing(skills):
 </section>
 
 <section class="section" id="skills">
-  <header class="sec-head"><span class="sec-num">01</span><h2>四个 skill</h2></header>
+  <header class="sec-head"><span class="sec-num">01</span><h2>五个 skill</h2></header>
   <ol class="skill-list">
 {skills_html}
   </ol>
@@ -325,7 +331,7 @@ def build_landing(skills):
     </div>
     <div class="use-col">
       <h3>给开发者</h3>
-      <p>四个 skill 是 <a href="{ORG}/think-series">think-series</a> 的子模块，一次拉全。</p>
+      <p>五个 skill 是 <a href="{ORG}/think-series">think-series</a> 的子模块，一次拉全。</p>
       <pre><code>git clone --recurse-submodules \\
   {ORG}/think-series</code></pre>
     </div>
@@ -356,7 +362,7 @@ def build_landing(skills):
 </footer>
 """
     return page("Think in X — 把一门学科的判断力装进模型", body,
-                "四个开源 skill：Think in AI、Think in Urban、Think in GeoAI、Think in Researcher——用学科的经典理论、共识与争议回答问题，带 APA 7 引用。",
+                "五个开源 skill：Think in AI、Think in Urban、Think in GeoAI、Think in Researcher、Think in Complexity——用学科的经典理论、共识与争议回答问题，带 APA 7 引用。",
                 "landing")
 
 
@@ -366,7 +372,7 @@ def build_llms_txt(skills):
     lines = [
         "# Think in X",
         "",
-        "> 四个开源 skill（Think in AI / Think in Urban / Think in GeoAI / Think in Researcher）：让模型像学科研究者一样回答问题——",
+        "> 五个开源 skill（Think in AI / Think in Urban / Think in GeoAI / Think in Researcher / Think in Complexity）：让模型像学科研究者一样回答问题——",
         "> 先给观点，再给依据；每条有文献依据的判断都带 APA 第 7 版引用。只转述文献，不放原文全文。",
         "",
         "## 怎么用（给模型）",
