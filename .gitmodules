@@ -7,3 +7,6 @@
 [submodule "skills/think-in-geoai"]
 	path = skills/think-in-geoai
 	url = ../think-in-geoai.git
+[submodule "skills/think-in-researcher"]
+	path = skills/think-in-researcher
+	url = ../think-in-researcher.git
