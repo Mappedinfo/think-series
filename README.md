@@ -8,8 +8,8 @@
 
 [![Pages](https://img.shields.io/badge/pages-mappedinfo.github.io%2Fthink--series-8c2f1b?style=flat-square)](https://mappedinfo.github.io/think-series/)
 [![llms.txt](https://img.shields.io/badge/llms.txt-for%20models-2e4d6b?style=flat-square)](https://mappedinfo.github.io/think-series/llms.txt)
-[![skills](https://img.shields.io/badge/skills-5%20live%20%C2%B7%201%20in%20the%20making-5a3b6e?style=flat-square)](https://mappedinfo.github.io/think-series/)
-![references](https://img.shields.io/badge/verified%20references-482-1a5a63?style=flat-square)
+[![skills](https://img.shields.io/badge/skills-6%20live-5a3b6e?style=flat-square)](https://mappedinfo.github.io/think-series/)
+![references](https://img.shields.io/badge/verified%20references-549-1a5a63?style=flat-square)
 [![license](https://img.shields.io/badge/license-MIT-2d5c44?style=flat-square)](LICENSE)
 
 </div>
@@ -37,9 +37,7 @@
 | 03 | **Think in GeoAI** | 空间思维 · 空间统计 · 空间机器学习 · 遥感基础模型 | 10 | 116 | [预览](https://mappedinfo.github.io/think-series/think-in-geoai/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-geoai/SKILL.md) |
 | 04 | **Think in Researcher** | 读文献 · 选题 · 设计实验 · 写论文 · 作报告 · 审稿 | 10 | 50 | [预览](https://mappedinfo.github.io/think-series/think-in-researcher/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-researcher/SKILL.md) |
 | 05 | **Think in Complexity** | 复杂网络 · 涌现 · 临界 · 网络动力学 · 集体行为 | 11 | 106 | [预览](https://mappedinfo.github.io/think-series/think-in-complexity/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-complexity/SKILL.md) |
-| 06 | **Think in Differently** | 跨学科类比 · 研究者 vs 工程师 · 板凳世界观 | 9 | 在建 | — |
-
-> 第 06 个 **Think in Differently**（跨学科 · 跨领域 · 跨角色）正在制作。
+| 06 | **Think Differently** | 跨学科类比 · 研究者 vs 工程师 · 板凳世界观 | 9 | 67 | [预览](https://mappedinfo.github.io/think-series/think-differently/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-differently/SKILL.md) |
 
 ## 🚀 怎么用
 
@@ -52,7 +50,7 @@ curl -s https://mappedinfo.github.io/think-series/llms.txt
 **给人** —— 打开 [站点首页](https://mappedinfo.github.io/think-series/)，点开任意一个 skill 就是三栏文档（左：目录，中：正文，右：本页目录）；
 想装进本机，把 `think-in-ai/` 这类目录放进 ZCode 的 skills 目录（如 `~/.zcode/skills/`）即可自动发现。
 
-**给开发者** —— 五个 skill 都是子模块，一次拉全：
+**给开发者** —— 六个 skill 都是子模块，一次拉全：
 
 ```bash
 git clone --recurse-submodules https://github.com/Mappedinfo/think-series

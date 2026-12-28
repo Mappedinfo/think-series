@@ -25,7 +25,7 @@
     <rect x="800" y="198" width="12" height="12" fill="#1a5a63"/>
     <text x="822" y="211">Think in Complexity</text>
     <rect x="800" y="232" width="12" height="12" fill="#6b5a1a"/>
-    <text x="822" y="245">Think in Differently</text>
+    <text x="822" y="245">Think Differently</text>
   </g>
 
   <line x1="64" y1="272" x2="1136" y2="272" stroke="#d6ceba" stroke-width="1"/>
