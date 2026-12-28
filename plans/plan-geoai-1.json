@@ -1,0 +1,147 @@
+[
+  {"doi": "10.1080/02693799208901893", "author": "Goodchild", "year": 1992, "expect": "Geographical information science", "theme": "GIScience 与空间思维",
+   "note": "地理信息科学（GIScience）是围绕地理信息的本质、而不只是GIS这个工具展开的科学领域：GIS的设计、开发与使用需要一套关于空间数据表达、获取、处理、显示与不确定性的基础理论。Goodchild把不确定性、尺度与聚合、场的表达、空间推理与认知等列为这一新学科的核心议题。",
+   "caveat": "纲领性文章，提出研究议程而非实证结论，不能用来支持任何具体技术优劣的判断。"},
+
+  {"doi": "10.1111/j.1467-8306.2004.00424.x", "author": "Goodchild", "year": 2004, "expect": "GIScience, geography, form, and process", "theme": "GIScience 与空间思维",
+   "note": "GIS及GIScience传统上擅长表达地理世界的“形式”（位置、几何、静态形态），而地理学的核心是“过程”；GIS要真正对地理学作出贡献，必须从描述形式走向表达与模拟过程。",
+   "caveat": "立场性评论，无实证；“形式/过程”的二分是作者的概念框架，不是已被检验的分类。"},
+
+  {"doi": "10.2307/143141", "author": "Tobler", "year": 1970, "expect": "computer movie simulating urban growth", "theme": "GIScience 与空间思维",
+   "note": "提出地理学第一定律——“任何事物都相关，但相近的事物更相关”；并以底特律地区为例，用基于邻域作用的简单规则在栅格上迭代模拟城市增长，是后来元胞自动机与空间自相关研究的思想源头。",
+   "caveat": "第一定律是经验通则而非严格定律，对远程相互作用（航空、网络流等）需要修正；模拟是概念性的，不构成因果证据。"},
+
+  {"doi": "10.1111/j.1467-8306.2004.09402003.x", "author": "Sui", "year": 2004, "expect": "Tobler's first law of geography big idea small world", "theme": "GIScience 与空间思维",
+   "note": "考察托伯勒第一定律的思想渊源及其在GIS与空间分析中的核心地位：空间插值、空间自相关统计等方法都以“近处更相似”为隐含前提；但在一个被远程互联缩小的“小世界”里，这一定律应被当作可修正的大理念而非教条。",
+   "caveat": "讨论性文章，无新实证；要点据摘要与通识，未核全文。"},
+
+  {"doi": "10.1111/j.1467-8306.2004.09402005.x", "author": "Miller", "year": 2004, "expect": "Tobler's first law and spatial analysis", "theme": "GIScience 与空间思维",
+   "note": "从空间分析的角度为第一定律辩护：它本质上是关于空间依赖（近处更相似）的工作原则，是空间统计、插值与空间回归的共同基础；同时它与空间异质性原则互为补充，应用时要明确其适用条件与尺度。",
+   "caveat": "讨论性文章；不能据此断言空间依赖在任何数据、任何尺度上都成立。"},
+
+  {"doi": "10.1007/3-540-55966-3_3", "author": "Couclelis", "year": 1992, "expect": "People manipulate objects cultivate fields", "theme": "GIScience 与空间思维",
+   "note": "地理现象有两类不可互相还原的基本本体——离散的、有边界的对象和连续变化的场；人的认知与日常语言天然偏对象视角，而许多地理现象本质上是场，这种错位是栅格/矢量之争及GIS表达困难的深层原因。",
+   "caveat": "概念性论述，不涉及具体数据模型的性能比较；此处为Springer LNCS会议版，同一论文更常被引用的IJGIS 6(2): 101–131版不在Crossref。"},
+
+  {"doi": "10.1080/02693799108927841", "author": "Egenhofer", "year": 1991, "expect": "Point-set topological spatial relations", "theme": "GIScience 与空间思维",
+   "note": "用点集拓扑的9交集模型形式化定义空间关系：两个区域各自的内部、边界、外部的两两交集是否为空，决定了它们之间的拓扑关系；对简单区域可区分出8种完备且互斥的拓扑关系，成为GIS空间关系查询与空间推理的标准框架。",
+   "caveat": "针对边界良好的简单区域；带洞多边形、线/点混合、模糊或不确定边界需要扩展模型。"},
+
+  {"manual": {"type": "proceedings-article", "authors": "Randell, David A. | Cui, Zhan | Cohn, Anthony G.", "year": 1992,
+              "title": "A spatial logic based on regions and connection",
+              "container": "Principles of Knowledge Representation and Reasoning: Proceedings of the Third International Conference (KR'92)",
+              "page": "165-176", "publisher": "Morgan Kaufmann", "url": "https://kr.org/KR2020/page/awards"},
+   "author": "Randell", "theme": "GIScience 与空间思维",
+   "note": "以单一原语“连接”（两个区域共享至少一个点）为基础构建基于区域的一阶空间逻辑（RCC），从中推导出部分、重叠、相离、内外等关系；其中8种互斥且联合完备的拓扑关系（RCC-8）成为定性空间推理的标准演算，与Egenhofer的9交集模型互为对照。",
+   "caveat": "只处理区域间的拓扑关系，不涉及方向、距离、大小与不确定边界；要点据通识，未核全文。"},
+
+  {"doi": "10.1080/13658816.2012.722637", "author": "Kuhn", "year": 2012, "expect": "Core concepts of spatial information", "theme": "GIScience 与空间思维",
+   "note": "主张把空间信息的核心概念（如位置、邻域、场、对象、网络、事件以及尺度、粒度、精度等）明确化、系统化，作为跨学科交流空间思维的共同词汇；这些概念比具体技术更稳定，GIS与GeoAI应用应围绕它们来组织。",
+   "caveat": "概念框架文章；概念清单仍在演进，不能当作已定论的本体。"},
+
+  {"doi": "10.1080/136588199241003", "author": "Mark", "year": 1999, "expect": "Cognitive models of geographical space", "theme": "GIScience 与空间思维",
+   "note": "综述认知科学对地理空间表征与推理的研究：人用多种方式表征空间（方位、路径、地标、分区与层次结构），且这些心理表征带有系统性偏差与扭曲；因此GIS与空间信息系统的设计如果忽视人的空间认知方式，会在可用性与推理上出问题。",
+   "caveat": "综述；以小尺度与城市尺度的空间认知为主，不能据此推出GeoAI模型应当模仿人类认知；要点据摘要与通识，未核全文。"},
+
+  {"manual": {"type": "book", "orgs": "National Research Council", "year": 2006,
+              "title": "Learning to think spatially: GIS as a support system in the K-12 curriculum",
+              "publisher": "National Academies Press", "isbn": "9780309092081", "url": "https://doi.org/10.17226/11019"},
+   "cite_as": "NRC", "theme": "GIScience 与空间思维",
+   "note": "美国国家研究委员会的报告，把“空间思维”视为一种基本思维方式——借助空间表征（地图、图表、图像）理解世界的结构与关系，并论证它是可以教、可以学的；GIS被视为支持空间思维教学的有力工具，但前提是课程与软件要为教学目标服务。",
+   "caveat": "面向K-12教育的报告；关于空间思维可教性的结论以教育研究为依据，不涉及GeoAI技术。"},
+
+  {"doi": "10.1093/biomet/37.1-2.17", "author": "Moran", "year": 1950, "expect": "Notes on continuous stochastic phenomena", "theme": "空间统计与不确定性",
+   "note": "引入Moran's I：把变量值与其空间加权邻居值的乘积标准化，得到对“相近取值是否相似”的整体度量，并给出零假设下的期望与方差，成为检验空间自相关的标准统计量。",
+   "caveat": "需要预先定义空间权重矩阵，结果对权重定义和尺度敏感；只是描述性/检验性统计量，不解释空间依赖的成因。"},
+
+  {"doi": "10.1111/j.1538-4632.1995.tb00338.x", "author": "Anselin", "year": 1995, "expect": "Local indicators of spatial association", "theme": "空间统计与不确定性",
+   "note": "提出局部空间关联指标（LISA）：每个位置的局部统计量衡量该单元与其邻居的关联程度，局部统计量之和与全局指标（如全局Moran's I）成比例；由此可以画出局部聚集图、识别热点/冷点与空间离群值，并给出条件随机化下的显著性检验。",
+   "caveat": "局部指标之间相互相关且涉及大量检验，显著性容易被高估，需要多重检验校正和谨慎解释；结果依赖空间权重与尺度（MAUP）。"},
+
+  {"doi": "10.1111/j.1538-4632.1996.tb00936.x", "author": "Brunsdon", "year": 1996, "expect": "Geographically weighted regression method exploring spatial nonstationarity", "theme": "空间统计与不确定性",
+   "note": "地理加权回归（GWR）允许回归系数随空间位置变化：在每个位置用按距离加权的局部样本单独估计参数，从而探测并建模空间非平稳性（变量间关系在空间上不一致），而不是假设一组全局系数处处成立。",
+   "caveat": "局部系数之间存在相关与多重检验问题，带宽选择影响结果；属于探索性方法，不提供因果解释，对共线性和外推敏感。"},
+
+  {"doi": "10.1068/a231025", "author": "Fotheringham", "year": 1991, "expect": "modifiable areal unit problem in multivariate statistical analysis", "theme": "空间统计与不确定性",
+   "note": "用模拟与真实数据展示可塑性面积单元问题（MAUP）在多变量分析中的表现：改变区域的划分方式（分区效应）或聚合的尺度（尺度效应），相关系数和回归参数等会大幅变动，甚至改变符号；相比之下，单变量的汇总统计量对聚合方式不那么敏感。",
+   "caveat": "基于特定数据与尺度组合的实证，不能用来量化某项具体研究的MAUP偏差大小。"},
+
+  {"manual": {"type": "book", "authors": "Openshaw, Stan", "year": 1984, "title": "The modifiable areal unit problem",
+              "number": "Concepts and Techniques in Modern Geography No. 38", "publisher": "Geo Books",
+              "isbn": "9780860941347", "url": "https://books.google.com/books?id=oETj0AEACAAJ"},
+   "author": "Openshaw", "theme": "空间统计与不确定性",
+   "note": "系统阐述可塑性面积单元问题：绝大多数地理统计单元（普查区、网格、行政区）并非“自然”单元，而是可任意划分的，因此基于聚合数据的分析结果同时依赖单元的大小（尺度效应）和划分方式（分区效应）；Openshaw主张分析者必须检验结论对聚合方式的敏感性，而不能把任一划分下的结果当作唯一答案。",
+   "caveat": "1984年专著，其建议偏重统计上的敏感性分析；对基于个体（非聚合）数据的分析不适用。出版记录标为1983，通行引用为1984。"},
+
+  {"doi": "10.2307/2087176", "author": "Robinson", "year": 1950, "expect": "Ecological correlations and the behavior of individuals", "theme": "空间统计与不确定性",
+   "note": "生态相关（基于群体聚合数据计算的相关，如各州的移民比例与文盲率）在数值上通常远高于基于个体数据的相关，因为聚合抹去了个体差异；因此不能把群体层面的相关当作个体层面关系的证据（生态学谬误）。",
+   "caveat": "讨论的是相关的量级差异；生态相关本身有其群体层面的意义，问题只在于跨层级推断。"},
+
+  {"doi": "10.2307/1941447", "author": "Levin", "year": 1992, "expect": "problem of pattern and scale in ecology", "theme": "空间统计与不确定性",
+   "note": "生态学的核心问题是格局与尺度：观察到的格局取决于观察尺度，没有一个“正确”的尺度，不同机制在不同尺度上起作用并向其他尺度传递；要实现预测与理解，关键在于显式地处理尺度与跨尺度转换。",
+   "caveat": "面向生态学的论述，结论是概念性的；不提供具体的尺度选择或升尺度方法。"},
+
+  {"doi": "10.1111/j.1435-5957.2010.00279.x", "author": "Anselin", "year": 2010, "expect": "Thirty years of spatial econometrics", "theme": "空间统计与不确定性",
+   "note": "以个人视角回顾空间计量经济学三十年：它已从边缘进入应用计量经济学与社会科学方法论的主流，经历前提条件、起飞与成熟三个阶段；其核心议题始终是在回归框架中处理空间依赖（如空间滞后与空间误差模型）和空间异质性，并发展相应的设定检验、空间权重矩阵与软件工具。",
+   "caveat": "学科史式的个人回顾，不是方法教程；不能用来引用具体估计量或检验的细节。"},
+
+  {"doi": "10.1002/9781119115151", "author": "Cressie", "year": 1993, "expect": "Statistics for spatial data", "theme": "空间统计与不确定性",
+   "note": "空间统计的权威教材：把空间数据分为三大类——连续空间上的点参考数据（地统计）、区域/格数据（lattice）和点模式，并分别为其建立基于随机过程/随机场的统计模型（变异函数与克里金、马尔可夫随机场与CAR/SAR模型、点过程），统一在“空间统计”的框架之下。",
+   "caveat": "教科书（1993年修订版）；不涉及机器学习与时空数据的后续发展。"},
+
+  {"doi": "10.4324/9780203016114", "author": "Heuvelink", "year": 1998, "expect": "Error propagation in environmental modelling with GIS", "theme": "空间统计与不确定性",
+   "note": "系统论述GIS与环境建模中的误差传播：输入数据的不确定性可以用（随机场形式的）误差模型刻画，经过空间操作和模型运算后传递到输出，可用泰勒级数近似或蒙特卡洛模拟来量化；结果对模型运算的非线性和输入误差的空间自相关结构高度敏感。",
+   "caveat": "1998年专著，侧重连续型数值误差与确定性环境模型；不涉及分类不确定性、深度学习模型或更新的时空误差方法。"},
+
+  {"doi": "10.1016/j.rse.2014.02.015", "author": "Olofsson", "year": 2014, "expect": "Good practices for estimating area and assessing accuracy of land change", "theme": "空间统计与不确定性",
+   "note": "给出土地变化面积估计与精度评估的“良好实践”：用概率抽样（推荐分层随机抽样）获取参考数据，以混淆矩阵为基础、按各层地图面积加权估计用户精度、生产者精度与总体精度，并用误差调整得到无偏的面积估计和置信区间；强调参考数据的时空一致性、类别定义和协方差处理。",
+   "caveat": "面向基于样本的精度评估与面积估计；不适用于没有良好抽样设计的便利样本；参考数据本身的质量是前提。"},
+
+  {"doi": "10.1016/j.rse.2019.05.018", "author": "Stehman", "year": 2019, "expect": "Key issues in rigorous accuracy assessment of land cover products", "theme": "空间统计与不确定性",
+   "note": "总结土地覆盖产品精度评估的现状与良好实践：精度评估由抽样设计、响应设计和分析三部分构成——参考数据必须高质量、抽样必须是概率抽样、混淆矩阵及其派生指标要正确估计并报告置信区间；要针对产品用途区分地图层面与局部层面的精度，并处理空间自相关、混合像元与类别不平衡等问题。",
+   "caveat": "综述性文章，不提供具体软件实现；许多“良好实践”在历史产品中并未被遵循。"},
+
+  {"doi": "10.1023/A:1010933404324", "author": "Breiman", "year": 2001, "expect": "Random forests", "theme": "空间机器学习",
+   "note": "随机森林通过对训练样本做bootstrap、并在每个节点只从随机子集中选特征来构建大量去相关的决策树再聚合，是一种稳定的非参数预测方法；Breiman同时给出袋外误差估计和变量重要性，并倡导以预测精度为目标的“算法建模”文化。",
+   "caveat": "面向独立同分布数据；没有考虑空间依赖、空间外推与空间交叉验证；变量重要性不能当作因果效应。"},
+
+  {"doi": "10.1016/j.ecolmodel.2005.03.026", "author": "Phillips", "year": 2006, "expect": "Maximum entropy modeling of species geographic distributions", "theme": "空间机器学习",
+   "note": "提出用最大熵模型做物种分布建模：只用物种出现点（presence-only）和环境变量，在满足环境特征期望约束的分布中选熵最大的一个作为物种适宜性的估计；Maxent能处理复杂响应与变量交互，并输出每个环境变量的贡献。",
+   "caveat": "估计的是相对适宜性而不是真实概率或丰度；对采样偏差、正则化设置和背景点选择敏感，需要独立的评估数据。"},
+
+  {"doi": "10.1111/ecog.02881", "author": "Roberts", "year": 2017, "expect": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure", "theme": "空间机器学习",
+   "note": "当数据有时间、空间、层级或系统发育结构时，普通随机交叉验证会因训练点与测试点过于相似而系统性高估预测能力；应使用保留结构的交叉验证（空间分块、按环境距离分块、留一站点、时间前推等），并让验证方案对应模型的实际用途（插值还是外推）。",
+   "caveat": "分块大小没有唯一标准，要依据自相关范围和预测目标确定；结构化CV与随机CV回答的是不同问题，两者的分数不能直接比较。"},
+
+  {"doi": "10.1038/s41467-020-18321-y", "author": "Ploton", "year": 2020, "expect": "Spatial validation reveals poor predictive performance of large-scale ecological mapping models", "theme": "空间机器学习",
+   "note": "用中非1180万棵树的森林清查数据训练随机森林并预测地上生物量：非空间的随机验证显示模型能解释一半以上的变异，而考虑空间自相关（在新位置验证）的方法显示预测能力几乎为零。这说明大规模制图研究中常见的随机验证会制造出虚假的高精度。",
+   "caveat": "单一案例（森林生物量）；性能下降的幅度不能直接外推到其他变量和区域。"},
+
+  {"doi": "10.1111/2041-210x.13650", "author": "Meyer", "year": 2021, "expect": "Predicting into unknown space estimating the area of applicability of spatial prediction models", "theme": "空间机器学习",
+   "note": "提出“适用区域”（AOA）：机器学习只能可靠地应用于与训练数据相似的预测变量组合，所以用预测变量空间中到训练数据的最小距离（按变量重要性加权）构造相异指数，超过交叉验证中训练点之间的阈值就视为外推。制图时应同时报告AOA，把不可信的外推区域从地图中区分出来。",
+   "caveat": "阈值基于预测变量空间，不能发现“变量相似但地理情境不同”导致的失效；结果依赖特征选择与重要性度量。"},
+
+  {"doi": "10.1038/s41467-022-29838-9", "author": "Meyer", "year": 2022, "expect": "Machine learning-based global maps of ecological variables and the challenge of assessing them", "theme": "空间机器学习",
+   "note": "针对机器学习生成的全球生态变量地图，检视其数据与方法并讨论预测值的质量能否在全球和局部尺度上被评估：训练与参考数据的地理偏差、随机交叉验证的高估和跨区域外推使这些地图的实际可靠性存疑；呼吁公开参考数据并用地统计/空间外推视角补充评估。",
+   "caveat": "评论性文章，针对全球制图；不针对单一研究区的小范围插值。要点据摘要与通识，未核全文。"},
+
+  {"doi": "10.1016/j.ecolmodel.2021.109692", "author": "Wadoux", "year": 2021, "expect": "Spatial cross-validation is not the right way to evaluate map accuracy", "theme": "空间机器学习",
+   "note": "反对把空间交叉验证当作地图精度评估工具：地图精度（地图上所有位置的预测与真值的接近程度）应该用基于概率样本的设计基准推断来估计，而空间CV估计的是模型对未采样位置的外推误差，其期望随样本的空间分布而变，用它替代概率抽样会得到有偏、不稳定的“精度”。空间CV只适用于模型的比较与选择。",
+   "caveat": "立场性/争论性文章；与Roberts、Ploton、Meyer等的观点构成一组对照，应并列引用，不能单独引用来否定空间CV。要点据摘要与通识，未核全文。"},
+
+  {"doi": "10.1016/j.patter.2023.100804", "author": "Kapoor", "year": 2023, "expect": "Leakage and the reproducibility crisis in machine-learning-based science", "theme": "空间机器学习",
+   "note": "对17个学科中由数据泄漏导致的可复现性问题做了系统调查：泄漏的形式包括在划分数据前对全部数据做预处理或特征选择、训练集与测试集没有干净分离、重复样本、时间与分组泄漏等；对相关案例的复现显示，修正泄漏后报告的性能普遍大幅下降。作者给出了识别泄漏的检查清单。",
+   "caveat": "元科学调查，以被举报的案例为主，不能据此估计所有文献中泄漏的比例。"},
+
+  {"doi": "10.48550/arXiv.1609.02907", "author": "Kipf", "year": 2016, "expect": "Semi-supervised classification with graph convolutional networks", "theme": "空间机器学习",
+   "note": "图卷积网络（GCN）用邻接矩阵的归一化形式对节点特征做逐层传播，得到一阶近似的谱图卷积，在图结构数据上做半监督节点分类：只标注少量节点就能利用整个图的结构；是后续时空图神经网络（如交通预测模型）的基础组件。",
+   "caveat": "原始模型是转导式的，依赖固定的图和节点集；本身不包含地理或空间概念，空间关系需要由使用者通过图的构造引入。"},
+
+  {"doi": "10.48550/arXiv.2402.01444", "author": "Rolf", "year": 2024, "expect": "Mission critical satellite data is a distinct modality", "theme": "空间机器学习",
+   "note": "立场论文：卫星数据是机器学习中一种独特的模态，而不是自然图像的一个应用领域——它多光谱、多时相、多传感器，标注昂贵且分布有偏，决策场景（农业、灾害、气候）风险高；直接套用为自然图像设计的模型、基准和评估方法会出问题，需要围绕卫星数据的特性建立专门的研究议程。",
+   "caveat": "立场论文，提出议程而非实证结论；论断限于卫星/地球观测数据，不适用于街景影像。"},
+
+  {"doi": "10.7717/peerj.5518", "author": "Hengl", "year": 2018, "expect": "Random forest as a generic framework for predictive modeling of spatial and spatio-temporal variables", "theme": "空间机器学习",
+   "note": "提出RFsp框架：用随机森林做空间预测时，把到观测点的缓冲距离作为解释变量，从而把地理邻近效应（空间自相关）显式纳入模型；在数值、二值、多类别和时空变量的示例中，RFsp的交叉验证精度与不同版本的克里金相当且无偏，并且更容易加入其他协变量。",
+   "caveat": "基于示例数据集的比较；缓冲距离变量在训练区之外会失效，仍有外推问题；若交叉验证残差仍有空间自相关，说明预测可能有偏。"}
+]

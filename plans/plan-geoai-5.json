@@ -1,0 +1,10 @@
+[
+  {"q": "Case Rosen Hines 1993 Budget spillovers and fiscal policy interdependence: Evidence from the states", "author": "Case", "year": 1993, "expect": "budget spillovers", "theme": "空间统计与不确定性",
+   "note": "用美国各州的数据发现一个州政府的支出会显著影响邻近州的支出，即使控制了收入、人口等共同因素；这是“结果相互依赖”（策略性交互）的经典经验证据，促使空间计量把邻居的结果直接放进模型。", "caveat": "以美国州级财政数据为例；作者用空间权重刻画“邻近”，权重的选择会影响估计。要点据通识，未核全文。"},
+  {"q": "Gibbons Overman 2012 Mostly pointless spatial econometrics", "author": "Gibbons", "year": 2012, "expect": "mostly pointless spatial econometrics", "theme": "空间统计与不确定性",
+   "note": "对空间计量提出尖锐批评：空间滞后模型里“邻居的结果影响自己”在多数应用中缺乏可信的识别策略，空间权重矩阵带有任意性，报告的间接效应往往没有政策含义；主张优先使用有明确识别策略的常规计量方法，把空间相关当作需要解释的模式而不是直接套模型。", "caveat": "立场性争论文章；针对的是应用微观计量中的空间滞后设定，不是否定对空间数据的描述性分析。要点据通识，未核全文。"},
+  {"q": "Andrienko Andrienko Bak Keim Wrobel 2012 A conceptual framework and taxonomy of techniques for analyzing movement", "author": "Andrienko", "year": 2012, "expect": "taxonomy of techniques for analyzing movement", "theme": "移动性与轨迹",
+   "note": "给出分析移动数据的通用框架和分类法：从分析问题（如典型模式、异常、相互作用、扩散）出发，而不是从技术出发，把现有方法归入不同的问题类别；提醒研究者先问要回答什么问题，再选聚类、分类或可视化方法。", "caveat": "框架性综述，不涉及深度学习方法。要点据通识，未核全文。"},
+  {"q": "Dodge Weibel Lautenschutz 2008 Towards a conceptual taxonomy of first principles for movement and transportation analysis", "author": "Dodge", "year": 2008, "expect": "first principles for movement", "theme": "移动性与轨迹",
+   "note": "主张从“第一性原理”出发建立移动分析的分类学：先弄清移动自身的性质（路径的几何、时空、动力属性），再据此对移动分析的问题和方法分类，而不是按应用或技术罗列。", "caveat": "概念性文章，发表在不经同行评审的研讨会论文集里；作为分析框架引用。要点据通识，未核全文。"}
+]

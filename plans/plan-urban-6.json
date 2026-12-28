@@ -1,0 +1,10 @@
+[
+  {"q": "Lindblom 1959 The science of muddling through", "author": "Lindblom", "year": 1959, "expect": "science of muddling through", "theme": "规划思想与历史",
+   "note": "提出“渐进主义”决策模型：在多元价值与不确定条件下，决策者不是做全面的理性综合规划，而是通过连续有限的比较，一步步调整现有政策；这既是对理性综合规划的经典批评，也是对多数实际决策方式的描述。", "caveat": "描述性/规范性混合的论文；后来有批评说它保守、忽视重大变革的可能。要点据通识，未核全文。"},
+  {"q": "Davidoff 1965 Advocacy and pluralism in planning", "author": "Davidoff", "year": 1965, "expect": "advocacy and pluralism in planning", "theme": "规划思想与历史",
+   "note": "主张规划师不应假装价值中立、只做“综合”规划，而应明确代表某个群体的利益做“倡导式规划”（advocacy planning）；规划应该是多元的、让不同社区都有规划师为其发声。", "caveat": "规范性主张；倡导式规划的实践效果有争议。要点据通识，未核全文。"},
+  {"q": "Arnstein 1969 A ladder of citizen participation", "author": "Arnstein", "year": 1969, "expect": "ladder of citizen participation", "theme": "规划思想与历史",
+   "note": "提出公民参与的“阶梯”：从操纵、治疗、告知、咨询、安抚，到合作、授权与公民控制——前几级是象征性参与，只有后面几级才是真正的权力分享；成为讨论参与式规划的经典框架。", "caveat": "规范性的分类框架，不是实证测量工具。要点据通识，未核全文。"},
+  {"q": "Peck 2005 Struggling with the creative class", "author": "Peck", "year": 2005, "expect": "struggling with the creative class", "theme": "城市社会、权力与公平",
+   "note": "对 Florida 创意阶层论的批判性分析：它把经济增长归因于“创意阶层”的城市吸引力，实为一种偏向地产与消费的政策叙事，回避了不平等与再分配问题；政策上往往变成吸引创意阶层的城市营销。", "caveat": "论战性文章，针对 Florida 的框架。要点据通识，未核全文。"}
+]

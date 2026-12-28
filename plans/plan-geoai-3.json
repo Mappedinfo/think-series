@@ -1,0 +1,125 @@
+[
+  {"doi": "10.1080/13658816.2019.1684500", "author": "Janowicz", "year": 2020, "expect": "GeoAI spatially explicit artificial intelligence techniques for geographic knowledge discovery", "theme": "地理大模型与推理",
+   "note": "把GeoAI定义为“空间显式”的人工智能技术：模型必须在问题定义和结构中显式体现空间依赖、空间异质性和尺度，而不是把空间数据当作普通表格喂给现成模型；文章讨论GeoAI在地理知识发现中的前景以及可解释性、数据偏差等挑战。",
+   "caveat": "期刊专栏的纲领性短文，提出研究议程而非实证结论。"},
+
+  {"doi": "10.5311/josis.2020.20.658", "author": "Li", "year": 2020, "expect": "GeoAI where machine learning and big data converge in GIScience", "theme": "地理大模型与推理",
+   "note": "把GeoAI定位为数据密集型GIScience的新兴空间分析框架：利用机器学习与高性能计算实现地理大数据的可扩展处理与智能分析；提出GeoAI的“三支柱”观点和两条方法论线索——数据驱动与知识驱动——并指出两者结合是发展方向。",
+   "caveat": "概述性文章，不提供具体方法细节；要点据摘要，未核全文。"},
+
+  {"doi": "10.1145/3653070", "author": "Mai", "year": 2024, "expect": "opportunities and challenges of foundation models for GeoAI", "theme": "地理大模型与推理",
+   "note": "愿景论文：评估现有基础模型在七个地理空间任务（地理语义、健康地理、城市地理、遥感等）上的表现，发现通用大模型在纯文本任务（地名识别、位置描述识别、时间序列预测等）上零/少样本就能超过专门训练的模型，但在涉及多种数据模态（如POI、栅格）的任务上明显不足；据此论证需要面向地理空间的多模态基础模型。",
+   "caveat": "愿景论文，评测任务有限；结论随基础模型快速迭代而变化。"},
+
+  {"doi": "10.48550/arXiv.2310.06213", "author": "Manvi", "year": 2023, "expect": "GeoLLM extracting geospatial knowledge from large language models", "theme": "地理大模型与推理",
+   "note": "GeoLLM表明大语言模型内部蕴含可用于地理预测的知识：只用经纬度直接提问效果很差，但把该点附近的OpenStreetMap兴趣点等辅助地理信息写进提示，让LLM生成描述再抽取特征，就能预测人口密度、经济生计等指标，相比最近邻和只用提示信息的基线提升约70%，并达到或超过基于卫星影像的方法。",
+   "caveat": "以arXiv版注册（ICLR 2024）；LLM可能“记得”训练数据中的统计值，评估并非完全独立；不能当作独立测量替代实地数据。"},
+
+  {"doi": "10.1109/cvpr52733.2024.02629", "author": "Kuckreja", "year": 2024, "expect": "GeoChat grounded large vision-language model for remote sensing", "theme": "地理大模型与推理",
+   "note": "GeoChat是面向遥感的视觉—语言大模型：通用VLM在遥感影像上会给出不准确或编造的回答，作者用自行生成的遥感多任务指令数据集微调，使模型能进行图像级和区域级的对话、场景理解和视觉问答，并能在回答中用空间坐标定位对象。",
+   "caveat": "基于LLaVA架构和有限的高分辨率光学影像数据；对多光谱、SAR和多时相数据不支持。"},
+
+  {"doi": "10.1145/3589132.3625625", "author": "Bhandari", "year": 2023, "expect": "Are large language models geospatially knowledgeable", "theme": "地理大模型与推理",
+   "note": "从三方面检验自回归大语言模型的地理能力：探测其记忆的地理坐标、用地理介词测试其地理感知、用多维尺度分析检验其根据城市间距离推断位置的空间推理；结果表明要把文本中的地理信息综合成可用的地理知识，不仅需要更大的模型，也需要更“聪明”的模型。",
+   "caveat": "短篇实验论文，评测基于提示；结论随模型更新而变化。"},
+
+  {"doi": "10.1080/13658816.2025.2511227", "author": "Ji", "year": 2025, "expect": "Foundation models for geospatial reasoning assessing capabilities large language models", "theme": "地理大模型与推理",
+   "note": "评估大语言模型（GPT-3.5、GPT-4、DeepSeek-R1等）对矢量几何及其拓扑空间关系的理解：以WKT表示把几何送入模型，比较几何嵌入、提示工程和日常语言三种方式；识别两个几何间拓扑关系的平均准确率刚超过0.6，GPT-4少样本提示最高约0.66——说明基础模型可以做部分空间推理，但远未达到可靠程度。",
+   "caveat": "限于拓扑关系识别任务和特定模型版本；不能推广为对所有空间推理能力的评估。"},
+
+  {"doi": "10.48550/arXiv.2402.02680", "author": "Manvi", "year": 2024, "expect": "Large language models are geographically biased", "theme": "地理大模型与推理",
+   "note": "把“地理偏差”定义为大语言模型在地理空间预测中的系统性误差：LLM能做出与真值强单调相关的零样本地理评分（Spearman相关最高约0.89），但在吸引力、道德、智力等主观话题上明显偏向社会经济条件较差的地区（如非洲大部分地区）；作者提出偏差分数来量化这一问题，不同模型之间偏差程度差异显著。",
+   "caveat": "评估基于模型的评分输出，反映的是训练语料的偏见；偏差分数的定义带有作者的规范性判断。"},
+
+  {"doi": "10.48550/arXiv.2310.02207", "author": "Gurnee", "year": 2023, "expect": "Language models represent space and time", "theme": "地理大模型与推理",
+   "note": "通过分析Llama-2系列模型的内部表征发现，大语言模型学到了关于真实世界空间和时间的线性表征：在世界、美国、纽约市三个空间尺度和三个时间数据集上都能线性解码出地点的经纬度和事件的时间，这种表征对提示变化稳健并在不同实体类型间统一，还存在单独编码空间坐标的“空间神经元”。",
+   "caveat": "以arXiv版注册；分析限于Llama-2系列和线性探针方法；存在线性表征不等于模型能可靠地做空间推理。"},
+
+  {"doi": "10.48550/arXiv.1706.03762", "author": "Vaswani", "year": 2017, "expect": "Attention is all you need", "theme": "地理大模型与推理",
+   "note": "提出Transformer：完全依靠缩放点积注意力和多头注意力建模序列中任意位置之间的依赖，抛弃循环与卷积，配合位置编码，可高度并行训练；在WMT 2014英德、英法翻译上达到当时最优且训练成本更低，成为此后几乎所有语言模型、视觉Transformer和遥感/地理基础模型的底层架构。",
+   "caveat": "面向机器翻译；没有针对空间数据的特殊结构（如球面几何、多尺度），地理应用需要专门的位置编码与多模态融合。"},
+
+  {"doi": "10.1287/opre.19.6.1363", "author": "Toregas", "year": 1971, "expect": "location of emergency service facilities", "theme": "应用与实务",
+   "note": "把应急设施（如消防站）的选址表述为等成本的集合覆盖问题：每个需求点必须被某个设施在规定时间或距离内“覆盖”，目标是设施数量最少；用线性规划求解，出现分数解时加入单一割约束，从而证明运筹学方法可以直接支撑公共服务设施的规划决策。",
+   "caveat": "假设覆盖半径固定、需求点与候选点已知、出行时间确定；不考虑排队、容量与随机需求，覆盖标准本身是政策选择。"},
+
+  {"doi": "10.1007/BF01942293", "author": "Church", "year": 1974, "expect": "maximal covering location problem", "theme": "应用与实务",
+   "note": "提出最大覆盖选址问题（MCLP）：在设施数量（预算）给定的前提下，选择设施位置使规定距离内被覆盖的需求最大化；当资源不足以覆盖全部需求时，这是比集合覆盖更现实的模型，并给出了线性规划松弛与启发式求解方法，成为医疗、应急与公共服务选址的标准工具。",
+   "caveat": "需求集中于点、服务距离固定、无容量约束；目标只计“被覆盖”而忽略覆盖内的服务质量差异。要点据通识，未核全文。"},
+
+  {"doi": "10.1016/S0377-2217(98)00186-6", "author": "Owen", "year": 1998, "expect": "Strategic facility location a review", "theme": "应用与实务",
+   "note": "系统综述战略层面的设施选址模型：按目标分为中位问题（最小化总/平均距离）、中心问题（最小化最大距离）和覆盖问题，再按是否有容量约束、是否考虑动态/随机/竞争环境分类，并讨论精确算法、启发式方法与实际问题之间的差距。",
+   "caveat": "1998年的综述，不涉及此后基于机器学习和大数据的选址方法。要点据通识，未核全文。"},
+
+  {"doi": "10.1080/13658810600661508", "author": "Malczewski", "year": 2006, "expect": "GIS-based multicriteria decision analysis survey of the literature", "theme": "应用与实务",
+   "note": "综述GIS与多准则决策分析（MCDA）结合的文献：GIS-MCDA把栅格/矢量图层转化为决策准则，经过标准化、加权（如用层次分析法确定权重）和叠加规则（加权线性叠加、有序加权平均、优势关系等）合成综合评价或适宜性地图，广泛用于土地适宜性评价、选址和规划；方法选择与权重设定带有主观性。",
+   "caveat": "综述；没有“正确”的权重和决策规则，结果必须做敏感性分析。"},
+
+  {"doi": "10.1016/j.rse.2017.06.031", "author": "Gorelick", "year": 2017, "expect": "Google Earth Engine planetary-scale geospatial analysis for everyone", "theme": "应用与实务",
+   "note": "介绍Google Earth Engine：把数PB的公开卫星影像和地理数据集与谷歌的并行计算能力结合，用户通过JavaScript/Python接口即可在浏览器里做全球尺度的时空分析（如森林变化、地表水动态、作物分类），大幅降低了行星尺度分析的门槛。",
+   "caveat": "平台论文，不涉及具体模型方法；依赖商业云平台生态与数据授权，长期可复现性需要注意。"},
+
+  {"doi": "10.1371/journal.pone.0107042", "author": "Stevens", "year": 2015, "expect": "Disaggregating census data for population mapping using random forests", "theme": "应用与实务",
+   "note": "提出用随机森林把人口普查单元的总人口拆分到约100米网格的方法：以普查单元为训练样本，用夜间灯光、土地覆盖、建筑物、水体等协变量估计每个像元的相对人口权重，再按普查总数约束分配；经留出普查单元检验，精度优于传统的面积加权和城市生长模型等分区方法，成为WorldPop全球人口格网的基础方法。",
+   "caveat": "精度受普查数据质量和协变量分辨率限制；结果是不确定性较大的估计值，不能当作计数。"},
+
+  {"doi": "10.1126/science.aaf7894", "author": "Jean", "year": 2016, "expect": "Combining satellite imagery and machine learning to predict poverty", "theme": "应用与实务",
+   "note": "展示如何用白天的高分辨率卫星影像加少量调查数据预测当地的经济消费与资产：先以夜间灯光作为中间标签训练卷积神经网络提取影像特征，再用调查数据训练回归，并在国家之间迁移；在非洲五个国家，该方法解释的消费变异远高于单独使用夜间灯光，接近昂贵的实地调查。",
+   "caveat": "预测的是调查年份的家庭消费/财富指标，不是GDP；精度受调查样本和影像分辨率限制；不能解释为因果。"},
+
+  {"doi": "10.1126/science.abe8628", "author": "Burke", "year": 2021, "expect": "Using satellite imagery to understand and promote sustainable development", "theme": "应用与实务",
+   "note": "综述卫星影像与机器学习结合在可持续发展中的应用与前景：从影像中学到的指标（作物产量、贫困、人口、环境质量）能以低成本、可复现、全球覆盖的方式补充稀缺的地面数据，用于研究和管理可持续发展目标；作者讨论了测量误差、标签稀缺、跨地区泛化和公平性等挑战，并呼吁审慎评估和公开数据。",
+   "caveat": "综述/展望；许多应用仍处于研究阶段，距离政策使用还有距离。"},
+
+  {"doi": "10.1073/pnas.1700035114", "author": "Gebru", "year": 2017, "expect": "Using deep learning and Google Street View to estimate the demographic makeup of neighborhoods", "theme": "应用与实务",
+   "note": "用深度学习从5000万张Google街景图像中检测汽车（车型、年份、品牌），再利用汽车分布与居民特征的关联推断社区的社会经济属性：例如一个城市轿车多于皮卡，则该城市在下次大选中投票给民主党的概率约88%；用这种方法可以准确估计社区的收入、种族、教育程度和投票模式。",
+   "caveat": "反映的是美国城市的关联模式，汽车—人群的关联不一定适用于其他国家和时期；属于生态相关，不能推到个体。"},
+
+  {"doi": "10.1073/pnas.1619003114", "author": "Naik", "year": 2017, "expect": "Computer vision uncovers predictors of physical urban change", "theme": "应用与实务",
+   "note": "开发计算机视觉方法，用深度学习按外观质量给街景图像打分，量化美国五个城市社区物理环境随时间的变化；发现教育水平和人口密度能预测社区的改善，初始外观较好的社区改善更多（符合“临界点”理论），靠近市中心和宜人社区的社区改善更多（符合“入侵”理论）。",
+   "caveat": "基于美国城市和特定时间窗的街景数据；打分模型反映的是外观印象，与真实投资和居住质量不完全一致。"},
+
+  {"doi": "10.1142/s0218488502001648", "author": "Sweeney", "year": 2002, "expect": "k-anonymity a model for protecting privacy", "theme": "伦理、隐私与批判 GIS",
+   "note": "提出k-匿名模型：通过泛化和抑制处理，使数据集中每条记录在准标识符（如邮编、生日、性别）上至少与另外k−1条记录相同，从而个体不能被唯一识别；论文给出了k-匿名表的形式化定义、实现算法以及判断泛化是否“最小”的标准。",
+   "caveat": "k-匿名不能防止同质攻击和背景知识攻击（后续有l-多样性、t-接近等扩展）；对高维、稀疏的轨迹数据基本不适用。"},
+
+  {"doi": "10.1038/srep01376", "author": "de Montjoye", "year": 2013, "expect": "Unique in the crowd privacy bounds of human mobility", "theme": "伦理、隐私与批判 GIS",
+   "note": "分析150万匿名手机用户的移动元数据，发现人类轨迹高度独特：只需要四个时空点（小时级精度）就能唯一刻画95%的个体；因为轨迹的规律性，对坐标做粗化或哈希等常规匿名化并不能有效降低重识别风险，所以移动数据集需要新的隐私框架而非简单去标识化。",
+   "caveat": "基于单一国家的手机数据；“四个点”的结论取决于数据集的时空分辨率。"},
+
+  {"doi": "10.1038/s41467-019-10933-3", "author": "Rocher", "year": 2019, "expect": "Estimating the success of re-identifications in incomplete datasets using generative models", "theme": "伦理、隐私与批判 GIS",
+   "note": "用生成模型估计在包含人口学属性的不完整数据集中对个体重识别的成功率：以美国人口数据为例，只需15个人口学属性就能唯一重识别99.98%的美国人；即使数据严重不完整（大量缺失），重识别风险依然很高，说明基于“数据已足够稀疏”的匿名化假设不成立。",
+   "caveat": "针对人口统计数据中的准标识符，不涉及轨迹和位置数据；结论依赖于属性在人群中的分布。"},
+
+  {"doi": "10.1145/2508859.2516735", "author": "Andrés", "year": 2013, "expect": "Geo-indistinguishability differential privacy for location-based systems", "theme": "伦理、隐私与批判 GIS",
+   "note": "提出地理不可区分性（geo-indistinguishability）：把差分隐私推广到度量空间，要求机制在任意两个位置上输出相同结果的概率之比随两地距离有界——一个地点附近的任何位置都不可区分，从而保护精确位置而不牺牲粗略区域信息；论文给出了满足该性质的位置扰动机制与在位置服务中的应用。",
+   "caveat": "保护的是位置本身的隐私，隐私参数与尺度选择需权衡效用；不处理时间维度和多次查询的组合泄漏。此处为ACM CCS 2013版本的注册记录。"},
+
+  {"doi": "10.1561/0400000042", "author": "Dwork", "year": 2014, "expect": "algorithmic foundations of differential privacy", "theme": "伦理、隐私与批判 GIS",
+   "note": "差分隐私的权威入门：通过在输出上加入与查询敏感性校准的随机噪声，使数据集中任何一个体的存在与否都几乎不改变输出分布，从而提供可证明、可组合的隐私保证（ε-与(ε, δ)-差分隐私）；系统介绍了Laplace机制、指数机制、组合定理以及差分隐私下的机器学习。",
+   "caveat": "理论教材；隐私预算ε的选择与实用性之间的权衡需要结合具体应用，不给出位置数据特有的处理方法。"},
+
+  {"doi": "10.1111/tgis.12305", "author": "Keßler", "year": 2018, "expect": "geoprivacy manifesto", "theme": "伦理、隐私与批判 GIS",
+   "note": "宣言式文章，主张地理隐私应成为GIScience的核心议题：位置数据高度敏感且难以真正匿名化，而法律保护和行业实践都跟不上；作者呼吁研究者重视位置数据的采集、共享和使用中的伦理，把隐私保护纳入GIS教育与系统设计。",
+   "caveat": "观点性文章，不提供具体的技术方案；要点据通识，未核全文。"},
+
+  {"manual": {"type": "web", "authors": "Crampton, Jeremy W. | Krygier, John", "year": 2006, "title": "An introduction to critical cartography",
+              "container": "ACME: An International Journal for Critical Geographies, 4(1), 32–44", "url": "https://acme-journal.org/index.php/acme/article/view/720"},
+   "author": "Crampton", "theme": "伦理、隐私与批判 GIS",
+   "note": "批判制图学导论：地图从来不是中性的工具，而是嵌入权力关系的社会产物，既反映又生产关于空间的知识；文章梳理了批判制图学的思想来源，主张研究谁在制图、为谁制图、地图如何被使用，以及GIS与制图同军事、监视和资本的关系。",
+   "caveat": "立场性综述，不涉及具体技术方案；要点据通识，未核全文。"},
+
+  {"manual": {"type": "edited-book", "editors": "Pickles, John", "year": 1995, "title": "Ground truth: The social implications of geographic information systems",
+              "publisher": "The Guilford Press", "isbn": "9780898622959"},
+   "author": "Pickles", "theme": "伦理、隐私与批判 GIS",
+   "note": "批判GIS的奠基性文集：从社会理论、伦理与认识论角度审视GIS，主张GIS并非中性工具，而是嵌入特定社会、政治与经济情境的技术；书中讨论GIS的对象化、边界与类别化如何塑造对世界的理解，以及GIS在军事、资本与治理中的角色。它为后来的批判GIS、参与式GIS与GIS伦理研究奠定了基础。",
+   "caveat": "1995年文集，针对的是当时的GIS技术；不能直接用来评价当代GeoAI模型，需要转译。"},
+
+  {"doi": "10.1111/1467-8306.00309", "author": "Kwan", "year": 2002, "expect": "Feminist visualization re-envisioning GIS as a method in feminist geographic research", "theme": "伦理、隐私与批判 GIS",
+   "note": "提出“女性主义可视化”：回应女性主义对GIS的批判，主张不必放弃GIS，而可以把它用于表达个体的、日常的、具身的空间经验；文章用三维GIS可视化个体活动空间（结合活动日志与情绪）的案例，说明GIS既能服务权力，也能成为呈现边缘群体经验的工具。",
+   "caveat": "方法论文章，案例规模有限；不能推广为对所有GIS实践的辩护。"},
+
+  {"doi": "10.1111/j.1467-8306.2006.00702.x", "author": "Sieber", "year": 2006, "expect": "Public participation geographic information systems literature review and framework", "theme": "伦理、隐私与批判 GIS",
+   "note": "综述公众参与GIS（PPGIS）的文献并提出分析框架：PPGIS试图把GIS从专家工具变为公众参与空间决策的工具；Sieber指出PPGIS既有政府主导的制度化参与，也有自下而上的草根实践，并梳理了其中的张力——参与由谁定义、谁被排除在外、技术与知识的不对等，以及参与是否真正影响决策。",
+   "caveat": "2006年的综述，早于众包与社交媒体时代的VGI；框架是描述性的，不提供参与效果评估的方法。"}
+]

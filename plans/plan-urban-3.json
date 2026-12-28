@@ -1,0 +1,144 @@
+[
+  {"doi": "10.1093/qje/qju022", "author": "Chetty", "year": 2014, "expect": "where is the land of opportunity", "theme": "邻里、健康与社会",
+   "note": "用 4000 多万儿童及其父母的税务记录描绘美国代际流动的地理：父母收入每高 10 个百分位，子女收入平均高 3.4 个百分位；跨地区差异巨大（底层家庭子女进入最高五分位的概率在 Charlotte 为 4.4%，在 San Jose 为 12.9%）；流动性与低隔离、低不平等、好学校、高社会资本和家庭稳定相关。",
+   "caveat": "描述性分析，作者明确说它不能识别因果机制；美国数据。"},
+
+  {"doi": "10.1257/aer.20150572", "author": "Chetty", "year": 2016, "expect": "exposure to better neighborhoods on children", "theme": "邻里、健康与社会",
+   "note": "用“搬向机会”（MTO）实验的税务数据表明，13 岁前搬到低贫困社区显著提高子女成年后的上大学率与收入、降低单亲率，青少年期搬迁则略有负面影响；收益随搬迁年龄下降，说明暴露于更好环境的时长是关键。",
+   "caveat": "随机的是住房券而不是邻里本身，实验组实际搬到的邻里差异很大；不能直接推出搬迁对成年人同样有效。"},
+
+  {"doi": "10.1146/annurev.soc.28.110601.141114", "author": "Sampson", "year": 2002, "expect": "assessing neighborhood effects", "theme": "邻里、健康与社会",
+   "note": "综述 1990 年代中期至 2001 年的邻里效应研究：除了集中贫困，邻里通过社会互动（邻里纽带、社会控制、互信）与制度资源影响青少年的问题行为与健康；选择偏误是该领域最棘手的方法问题，需要实验设计与系统观察。",
+   "caveat": "综述以美国为主；机制证据多为相关性。"},
+
+  {"manual": {"type": "book", "authors": "Sampson, Robert J.", "year": 2012, "title": "Great American city", "subtitle": "Chicago and the enduring neighborhood effect", "publisher": "University of Chicago Press", "isbn": "9780226734569", "url": "https://doi.org/10.7208/chicago/9780226733883.001.0001"},
+   "author": "Sampson", "year": 2012, "theme": "邻里、健康与社会",
+   "note": "基于芝加哥的长期研究提出“集体效能”——邻里之间的信任与在公共空间进行干预的意愿——是解释社区暴力与贫困差异的关键邻里机制；邻里不利条件具有持久性，邻里效应不是个体特征的简单投影。",
+   "caveat": "以芝加哥为基地的单城市研究，向其他国家推广需谨慎；出版社页面把序言作者 Wilson 列为作者，故本条按原书手工录入。要点据通识，未核全文。"},
+
+  {"manual": {"type": "book", "authors": "Wilson, William Julius", "year": 1987, "title": "The truly disadvantaged", "subtitle": "The inner city, the underclass, and public policy", "publisher": "University of Chicago Press", "isbn": "9780226901268", "url": "https://doi.org/10.7208/chicago/9780226924656.001.0001"},
+   "author": "Wilson", "year": 1987, "theme": "邻里、健康与社会",
+   "note": "论证 1970 年代以来美国内城的就业流失、中产黑人家庭外迁与集中贫困相互作用，形成与社会主流隔离的“底层阶级”；其根源是经济结构变迁而不是文化缺陷，政策应着眼于就业。",
+   "caveat": "1987 年的分析，“底层阶级”概念本身有争议；以美国为背景。链接为 2012 年第二版页面。要点据通识，未核全文。"},
+
+  {"doi": "10.1056/NEJMsa1103216", "author": "Ludwig", "year": 2011, "expect": "neighborhoods, obesity, and diabetes", "theme": "邻里、健康与社会",
+   "note": "MTO 实验的健康结果：随机获得住房券搬到低贫困社区的家庭，成年女性的肥胖与糖尿病显著减少，青少年的结果则按性别有正有负；邻里环境对健康有可测量的因果影响。",
+   "caveat": "随机的是住房券，样本为极端贫困的公房住户，外推有限；具体效应量请回原文核对。"},
+
+  {"doi": "10.1146/annurev.publhealth.26.021304.144708", "author": "Galea", "year": 2005, "expect": "urban health", "theme": "邻里、健康与社会",
+   "note": "把城市健康确立为独立研究领域：城市环境通过物理环境、社会环境以及卫生与社会服务的可及性三大类因素影响人口健康；现有研究面临复杂系统与因果推断的方法难题。",
+   "caveat": "综述，证据以美国为主。"},
+
+  {"doi": "10.1016/S0140-6736(15)01284-2", "author": "Sallis", "year": 2016, "expect": "physical activity in relation to urban environments", "theme": "邻里、健康与社会",
+   "note": "在 10 个国家的 14 个城市用加速度计测量成人体力活动，发现居住密度、交叉口密度、公交站点密度与公园数量等建成环境特征与中高强度体力活动正相关，活动友好度最高的城市与最低的城市之间居民活动量差距可观。",
+   "caveat": "横截面相关，不能排除自选择；要点据通识，未核摘要与全文，不要引用具体分钟数。"},
+
+  {"doi": "10.1146/annurev-publhealth-032013-182443", "author": "Hartig", "year": 2014, "expect": "nature and health", "theme": "邻里、健康与社会",
+   "note": "综述自然接触与健康的证据：自然体验通过减轻压力、恢复注意力与促进体力活动改善健康与福祉，证据支持在城市中提供可及的绿色空间。",
+   "caveat": "综述，证据多为横截面与短期实验，长期效果仍在研究中；要点据通识，未核全文。"},
+
+  {"manual": {"type": "book", "authors": "Jacobs, Jane", "year": 1961, "title": "The death and life of great American cities", "publisher": "Random House", "isbn": "9780679741954"},
+   "author": "Jacobs", "year": 1961, "theme": "城市设计与公共空间",
+   "note": "批判现代主义规划（巨型项目、功能分区、超级街区），主张街道活力来自四个多样性生成器——混合用途、小街区、不同年代的建筑与足够密度——以及“街道眼”对安全的作用；城市是有序复杂性问题，不能靠简化的规划图解决。",
+   "caveat": "基于纽约等地的观察与论说，不是系统实证；密度门槛等具体数字缺乏严格依据。ISBN 为 Vintage 版。"},
+
+  {"manual": {"type": "book", "authors": "Lynch, Kevin", "year": 1960, "title": "The image of the city", "publisher": "MIT Press", "isbn": "9780262620014"},
+   "author": "Lynch", "year": 1960, "theme": "城市设计与公共空间",
+   "note": "通过波士顿、泽西城与洛杉矶的认知地图研究，提出城市意象的五元素——路径、边界、区域、节点、地标——并把可读性（legibility）作为城市设计质量的核心标准。",
+   "caveat": "三个美国城市的小样本；关注视觉认知，未涉及社会与经济维度。"},
+
+  {"manual": {"type": "web", "authors": "Alexander, Christopher", "year": 1965, "title": "A city is not a tree", "container": "Architectural Forum", "url": "https://www.patternlanguage.com/archive/cityisnotatree.html"},
+   "author": "Alexander", "year": 1965, "theme": "城市设计与公共空间",
+   "note": "区分“树形”与“半格”结构：自然生长的城市是单元大量重叠的半格结构，而规划师设计的城市往往是单元互不重叠的树形；树形结构割裂了城市生活，规划师不应把心智中的简化分类强加于城市。",
+   "caveat": "1965 年的论说文；条目类型所限，参考文献未列原刊卷期（原载 Architectural Forum, 122(1), 58–62）。"},
+
+  {"manual": {"type": "book", "authors": "Whyte, William H.", "year": 1980, "title": "The social life of small urban spaces", "publisher": "Conservation Foundation", "isbn": "9780970632418"},
+   "author": "Whyte", "year": 1980, "theme": "城市设计与公共空间",
+   "note": "基于对纽约市小型广场与口袋公园的直接观察，发现成功的城市空间有共同要素——可坐性、阳光、树木、水、食物与“三角效应”——人们倾向于坐在人流与活动附近而不是空旷处；空间的使用可以通过系统观察来测量。",
+   "caveat": "以纽约为主的观察研究；具体设计要素的有效性因气候与文化而异。ISBN 为 2001 年 Project for Public Spaces 重印本。"},
+
+  {"manual": {"type": "book", "authors": "Gehl, Jan", "year": 2010, "title": "Cities for people", "publisher": "Island Press", "isbn": "9781597265737"},
+   "author": "Gehl", "year": 2010, "theme": "城市设计与公共空间",
+   "note": "以人的尺度（步行速度、视线高度、感官范围）为出发点，主张城市设计优先考虑步行、停留与交流；把户外活动分为必要、可选与社会活动三类，可选活动的多少是城市质量的最佳指标，好的城市让人“停留、坐下、观看、倾听、交谈”。",
+   "caveat": "以哥本哈根与欧洲经验为基础的倡导性著作，效果证据需参考其他实证。要点据通识，未核全文。"},
+
+  {"doi": "10.1017/CBO9780511597237", "author": "Hillier", "year": 1984, "expect": "social logic of space", "theme": "城市设计与公共空间",
+   "note": "提出空间句法理论：社会的空间形态由空间构形与人的运动、相遇模式之间的关系构成；空间构形本身携带社会信息，可以通过分析其构形逻辑来理解城市形态。",
+   "caveat": "理论与方法著作；空间句法指标与社会结果的关系在不同文化中强度不同。要点据通识，未核全文。"},
+
+  {"doi": "10.1068/b200029", "author": "Hillier", "year": 1993, "expect": "natural movement", "theme": "城市设计与公共空间",
+   "note": "以伦敦四个城区的观察数据表明，街道段的行人流量在很大程度上可以由它在街道网络中的构形（整合度、选择度）预测——“自然运动”理论：城市空间构形本身生成了行人流的分布，用地混合度在局部起调节作用。",
+   "caveat": "观察性研究，不是因果识别；伦敦案例。要点据通识，未核全文。"},
+
+  {"manual": {"type": "book", "authors": "Carmona, Matthew | Heath, Tim | Oc, Taner | Tiesdell, Steve", "year": 2010, "title": "Public places, urban spaces", "subtitle": "The dimensions of urban design", "publisher": "Architectural Press", "edition": 2, "isbn": "9781856178273"},
+   "author": "Carmona", "year": 2010, "theme": "城市设计与公共空间",
+   "note": "城市设计教科书：提出城市设计的维度（形态、认知、社会、视觉、功能、时间）以及从设计到开发、管理的过程，主张城市设计是介于规划与建筑之间、受公共政策塑造的公共领域活动。",
+   "caveat": "教科书式综述，以英国经验为主。要点据通识，未核全文。"},
+
+  {"manual": {"type": "book", "orgs": "World Commission on Environment and Development", "year": 1987, "title": "Our common future", "publisher": "Oxford University Press", "isbn": "9780192820808"},
+   "author": "WCED", "year": 1987, "theme": "环境、气候与可持续", "cite_as": "WCED",
+   "note": "布伦特兰报告提出可持续发展的经典定义——满足当代人的需求而不损害后代人满足其需求的能力——并把环境与发展视为同一个问题，认为贫困既是环境退化的原因也是其后果。",
+   "caveat": "政治共识文件，不是学术研究；其“增长与环境可以兼容”的立场有争议。"},
+
+  {"doi": "10.1016/s0195-9255(96)00022-4", "author": "Rees", "year": 1996, "expect": "urban ecological footprints", "theme": "环境、气候与可持续",
+   "note": "提出并应用“生态足迹”核算：城市需要远大于自身面积的陆地与水域来提供资源与吸纳废物，因此没有城市是可持续的；但城市正是降低人均足迹、实现可持续的关键场所。",
+   "caveat": "概念与核算方法文章；足迹核算存在争议（能源用地、贸易调整等）。要点据通识，未核摘要与全文。"},
+
+  {"doi": "10.1126/science.1150195", "author": "Grimm", "year": 2008, "expect": "global change and the ecology of cities", "theme": "环境、气候与可持续",
+   "note": "把城市定义为由人类主导的生态系统，提出城市生态学框架：城市既是全球变化的主要驱动者（土地转化、温室气体、生物多样性丧失），也受其影响；需要研究城市内与城市间的时空异质性，并把城市纳入生态学核心。",
+   "caveat": "框架性论文，非实证；要点据通识，未核摘要与全文。"},
+
+  {"doi": "10.1073/pnas.1211658109", "author": "Seto", "year": 2012, "expect": "global forecasts of urban expansion", "theme": "环境、气候与可持续",
+   "note": "空间显式的概率预测表明，若当前人口密度趋势持续，2000–2030 年全球城市土地将增加约 120 万平方公里，接近 2000 年的三倍，将给生物多样性热点地区（东非山地、西非几内亚森林、西高止斯与斯里兰卡）与热带植被碳储量带来重大损失。",
+   "caveat": "基于情景与模型的预测，数值有不确定性。"},
+
+  {"doi": "10.1002/qj.49710845502", "author": "Oke", "year": 1982, "expect": "energetic basis of the urban heat island", "theme": "环境、气候与可持续",
+   "note": "从城市能量平衡出发解释热岛的形成：城乡温差取决于城市地表能量收支中显热与储热分配的差异，并给出热岛强度与城市规模的对数关系；是城市气候学的奠基性文献。",
+   "caveat": "基于 1970 年代北美与欧洲城市的观测；人口—热岛关系后来被气候区、地表几何等变量修正。要点据通识，未核全文。"},
+
+  {"doi": "10.1175/BAMS-D-11-00019.1", "author": "Stewart", "year": 2012, "expect": "local climate zones", "theme": "环境、气候与可持续",
+   "note": "提出“局地气候区”（LCZ）分类：按地表覆盖、几何与人类活动强度把城市及周边分为 10 种建成类型与 7 种自然类型，为城市气温观测的分类、比较与城市热岛的标准化测量提供通用框架。",
+   "caveat": "分类框架；站点的归属仍需实地资料，各 LCZ 之间的温差因城市而异。要点据通识，未核摘要与全文。"},
+
+  {"doi": "10.1016/j.landurbplan.2010.05.006", "author": "Bowler", "year": 2010, "expect": "urban greening to cool towns and cities", "theme": "环境、气候与可持续",
+   "note": "系统综述城市绿化的降温实证：公园、城市森林、绿墙与屋顶绿化普遍带来可测量的白天降温，但效应随尺度、气候与时间变化，夜间效应与城市尺度的证据有限。",
+   "caveat": "综述；效应量的具体数值未核对，不要引用具体温度数字——本要点据通识，未核摘要与全文。"},
+
+  {"doi": "10.1016/j.jue.2009.11.006", "author": "Glaeser", "year": 2010, "expect": "greenness of cities", "theme": "环境、气候与可持续",
+   "note": "用美国家庭的驾车、取暖与用电数据估算各都市区的碳足迹：人口密度高、气候温和、依赖公共交通的地区人均碳排放显著更低，低密度郊区与依赖汽车的城市更高；因此从碳角度看，鼓励在高密度、气候温和的城市增加住房供给是更有效的减排政策。",
+   "caveat": "美国数据；只计家庭直接能耗，不含消费品中的隐含碳，也未处理自选择。要点据通识，未核摘要与全文。"},
+
+  {"manual": {"type": "book-chapter", "orgs": "Intergovernmental Panel on Climate Change", "editors": "Shukla, P. R. | Skea, J. | Slade, R. | Al Khourdajie, A. | van Diemen, R. | McCollum, D. | Pathak, M. | Some, S. | Vyas, P. | Fradera, R. | Belkacemi, M. | Hasija, A. | Lisboa, G. | Luz, S. | Malley, J.", "year": 2022, "title": "Urban systems and other settlements", "container": "Climate change 2022: Mitigation of climate change. Contribution of Working Group III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change", "page": "861-1112", "publisher": "Cambridge University Press", "url": "https://doi.org/10.1017/9781009157926.010"},
+   "author": "IPCC", "year": 2022, "theme": "环境、气候与可持续", "cite_as": "IPCC",
+   "note": "IPCC 第六次评估第三工作组第 8 章，系统评估城市系统的减缓：城市占全球最终能源相关 CO₂ 排放的很大份额，通过紧凑形态、公交导向开发、建筑节能、分布式可再生能源与废物管理等组合措施可以大幅减排；城市化带来的锁定效应既是风险也是机遇。",
+   "caveat": "政策评估报告，结论为全球层面的综合，具体措施的效果因城市而异；按 IPCC 官方引文以机构作者引用（2022 年版，pp. 861–1112）。要点据通识，未核全文。"},
+
+  {"doi": "10.1177/2043820613513388", "author": "Kitchin", "year": 2013, "expect": "big data and human geography", "theme": "城市数据、模型与智慧城市",
+   "note": "论述大数据给人文地理学带来的机遇、挑战与风险：大数据海量、实时、痕迹化，但并不“客观”，“原始数据”并不存在，还存在隐私、伦理与数据访问被少数企业垄断的问题，需要批判性的数据研究。",
+   "caveat": "短篇观点性文章。要点据通识，未核全文。"},
+
+  {"manual": {"type": "book", "authors": "Townsend, Anthony M.", "year": 2013, "title": "Smart cities", "subtitle": "Big data, civic hackers, and the quest for a new utopia", "publisher": "W. W. Norton", "isbn": "9780393082876"},
+   "author": "Townsend", "year": 2013, "theme": "城市数据、模型与智慧城市",
+   "note": "记述智慧城市的兴起：科技公司与政府推动以信息技术解决城市问题，但智慧城市可能带来公司主导、盲目乐观与市民缺位；主张以开放的、市民参与的“公民黑客”式路径取代自上而下的技术方案。",
+   "caveat": "面向大众的著作，案例多为 2010 年前后；对技术效果的判断需更新。要点据通识，未核全文。"},
+
+  {"doi": "10.1080/10630732.2011.601117", "author": "Caragliu", "year": 2011, "expect": "smart cities in Europe", "theme": "城市数据、模型与智慧城市",
+   "note": "给出“智慧城市”的操作性定义——城市在人力资本、社会资本、交通与 ICT 基础设施等方面投资，并通过参与式治理推动可持续增长与高质量生活——并用欧盟 27 国 Urban Audit 数据发现创意阶层、城市环境质量、教育水平与电子政务的使用与城市经济表现正相关。",
+   "caveat": "相关性分析，不能证明智慧城市投资导致增长；欧洲城市。"},
+
+  {"doi": "10.1080/13604810802479126", "author": "Hollands", "year": 2008, "expect": "will the real smart city please stand up", "theme": "城市数据、模型与智慧城市",
+   "note": "批判智慧城市话语：多数自称“智慧”的城市依赖 ICT 公司的营销与商业化信息包，真正的智慧城市应强调人的角色、集体学习与市民自决（“real smart city”），而不是技术决定论。",
+   "caveat": "观点性文章。要点据通识，未核摘要与全文。"},
+
+  {"doi": "10.1146/annurev.es.04.110173.000245", "author": "Holling", "year": 1973, "expect": "resilience and stability of ecological systems", "theme": "城市数据、模型与智慧城市",
+   "note": "区分生态系统的“稳定性”（种群波动小）与“韧性”（吸收扰动后仍维持结构与功能），主张自然资源管理不应只追求稳定的最大产量而应维护韧性；这一区分是韧性概念跨领域传播的源头。",
+   "caveat": "生态学理论文章；“韧性”被城市研究借用后含义有所演变。要点据通识，未核全文。"},
+
+  {"doi": "10.1016/j.landurbplan.2015.11.011", "author": "Meerow", "year": 2016, "expect": "defining urban resilience", "theme": "城市数据、模型与智慧城市",
+   "note": "综述城市韧性的定义并提出工作定义：城市系统及其社会—生态与社会—技术网络在面对扰动时维持或迅速恢复期望功能、适应变化并转型那些限制适应能力的系统的能力；并指出概念中的多种张力（为谁韧性、何种均衡、时间尺度等）。",
+   "caveat": "概念综述，不提供测量工具。要点据通识，未核摘要与全文。"},
+
+  {"doi": "10.1080/01944369408975547", "author": "Wegener", "year": 1994, "expect": "operational urban models", "theme": "城市数据、模型与智慧城市",
+   "note": "在 Lee 的“大城市模型安魂曲”二十年后综述操作性城市模型：十多个综合的土地利用—交通模型已实际应用于大都市区的政策分析，并提出按综合性、结构、理论基础、技术、动态、数据、校验、可操作性与应用的评估框架。",
+   "caveat": "1994 年的状态综述，之后模型继续演进；引用时注意时代。"}
+]

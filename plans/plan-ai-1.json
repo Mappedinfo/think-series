@@ -1,0 +1,343 @@
+[
+  {
+    "doi": "10.1093/mind/lix.236.433",
+    "author": "Turing",
+    "year": 1950,
+    "expect": "Computing machinery and intelligence",
+    "theme": "思想史与智能观",
+    "note": "提出“模仿游戏”（后称图灵测试），主张用可观测的对话行为表现替代无法精确定义的“机器能否思考”来讨论机器智能，并逐一反驳了神学、意识与数学局限等常见反对意见。",
+    "caveat": "行为等价不能证明内部理解、意识或真实世界接地，不能把通过文本对话测试等同于具备通用智能或具身能力。"
+  },
+  {
+    "doi": "10.1147/rd.33.0210",
+    "author": "Samuel",
+    "year": 1959,
+    "expect": "Some studies in machine learning using the game of checkers",
+    "theme": "思想史与智能观",
+    "note": "用西洋跳棋程序演示了计算机可以仅凭规则、胜负反馈和特征权重调整，通过自我对弈在较短时间内下出超越程序作者的水平，奠定了“机器学习”一词及强化/自博弈传统的早期范例。",
+    "caveat": "依赖人工设计特征与极小化的启发式搜索，属于规则完全、状态有限的棋类环境，不能直接外推到开放感知与物理世界任务；要点据摘要与通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Minsky, Marvin | Papert, Seymour A.",
+      "year": 1969,
+      "title": "Perceptrons: An introduction to computational geometry",
+      "publisher": "The MIT Press",
+      "isbn": "9780262630221"
+    },
+    "author": "Minsky",
+    "theme": "思想史与智能观",
+    "note": "从数学上证明单层感知机（线性阈值单元）无法计算奇偶性、连通性等非线性可分谓词（如 XOR），揭示了浅层神经表征的表达瓶颈，并在历史上直接促成了联结主义研究的第一次退潮。",
+    "caveat": "其不可能性证明针对单层（及受限局部）感知机，并不适用于多层非线性网络；后人常误引为“神经网络整体不行”，要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/360018.360022",
+    "author": "Newell",
+    "year": 1976,
+    "expect": "Computer science as empirical inquiry",
+    "theme": "思想史与智能观",
+    "note": "提出“物理符号系统假设”，主张具备充分一般智能行为的必要且充分条件是物理符号系统，并将启发式搜索确立为符号主义 AI 解决问题与实现智能的核心机制。",
+    "caveat": "该假设是可检验的科学假说而非已证定理，在感知、运动控制与模糊模式识别等领域后来受到联结主义与具身智能的强力挑战；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.1017/s0140525x00005756",
+    "author": "Searle",
+    "year": 1980,
+    "expect": "Minds, brains, and programs",
+    "theme": "思想史与智能观",
+    "note": "通过“中文房间”思想实验区分“强 AI”（运行恰当程序即拥有心智与理解）与“弱 AI”（程序仅作为研究心智的工具），主张纯符号句法操作本身不足以产生语义理解与意向性。",
+    "caveat": "论证核心针对纯符号程序能否产生“意向性/意识”，不应被简单用来否认 AI 在工程上达到或超越人类任务表现的可能性；要点据摘要与通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Moravec, Hans",
+      "year": 1988,
+      "title": "Mind children: The future of robot and human intelligence",
+      "publisher": "Harvard University Press",
+      "isbn": "9780674576162"
+    },
+    "author": "Moravec",
+    "theme": "思想史与智能观",
+    "note": "提出著名的“莫拉维克悖论”：对人类而言困难的高阶抽象推理（如下棋、逻辑演算）相对容易让计算机做到，而人类无需思考即可完成的低阶感知与运动技能反而极难让机器掌握，因为后者凝聚了漫长的生物演化。",
+    "caveat": "是对感知运动与抽象推理难度分布的经验性洞察而非数学定律，随大规模自监督视觉与多模态模型发展，部分感知子任务的难度正在变化；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1016/0004-3702(91)90053-m",
+    "author": "Brooks",
+    "year": 1991,
+    "expect": "Intelligence without representation",
+    "theme": "思想史与智能观",
+    "note": "批评传统符号主义 AI 依赖显式内部世界模型和中央推理，提出以“世界本身就是最好的模型”为核心的包容架构（subsumption architecture），主张智能应从感知与行动的实时具身耦合中自下而上涌现。",
+    "caveat": "纯反应式架构在动态避障与简单机器人控制上有效，但缺乏显式长期规划与抽象推理机制，不足以单独支撑复杂认知与语言任务；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1017/s0140525x16001837",
+    "author": "Lake",
+    "year": 2017,
+    "expect": "Building machines that learn and think like people",
+    "theme": "思想史与智能观",
+    "note": "对照认知科学指出，仅靠端到端模式识别的深度神经网络与人类智能存在本质差距，类人学习与思考系统需要具备构建因果世界模型、扎根于直觉物理与直觉心理学，以及利用组合性与学会学习进行快速泛化的能力。",
+    "caveat": "属于认知科学视角的路线图与综述性目标文章，所倡导的因果模型与直觉理论在工程规模化上仍面临挑战，并非证明纯深度学习无法取得实用突破。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Russell, Stuart J. | Norvig, Peter",
+      "year": 2020,
+      "title": "Artificial intelligence: A modern approach",
+      "edition": 4,
+      "publisher": "Pearson",
+      "isbn": "9780134610993"
+    },
+    "author": "Russell",
+    "theme": "思想史与智能观",
+    "note": "确立了以“理性智能体（rational agent）”为核心的现代人工智能统一框架，系统整合了搜索、知识表示、不确定性推理、机器学习、强化学习与伦理安全等全学科基础。",
+    "caveat": "作为综合教科书反映学科主干共识，对 2020 年之后大语言模型、对齐工程与前沿多模态架构的覆盖有限，需结合近年文献补充；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2108.07258",
+    "author": "Bommasani",
+    "year": 2021,
+    "expect": "On the opportunities and risks of foundation models",
+    "theme": "思想史与智能观",
+    "note": "将基于海量广谱数据自监督预训练、再适配到多种下游任务的大模型界定为“基础模型（foundation models）”新范式，系统分析其涌现与同质化特征以及随之集中的系统性风险。",
+    "caveat": "“涌现”与“同质化”既是范式优势也是单点失效源头；其中关于涌现能力必然带来质变的早期表述后来受到度量假象研究的修正，要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1613/jair.1.19087",
+    "author": "Grace",
+    "year": 2025,
+    "expect": "Thousands of AI authors on the future of AI",
+    "theme": "思想史与智能观",
+    "note": "对 2,778 名顶会 AI 研究者的问卷显示，受访者对 AI 进展速度与长期影响存在巨大分歧与高度不确定性：在预期高阶机器智能显著提前到来的同时，多数人对极端负面后果赋予不可忽视的概率并呼吁优先投入安全研究。",
+    "caveat": "反映的是研究者群体的主观概率估计而非技术可行性预测，易受当下技术热潮与样本构成影响，不能作为 AGI 必然在特定年份实现的证据。"
+  },
+  {
+    "doi": "10.1145/1968.1972",
+    "author": "Valiant",
+    "year": 1984,
+    "expect": "A theory of the learnable",
+    "theme": "学习与泛化",
+    "note": "提出概率近似正确（PAC）学习框架，以多项式样本复杂度与计算复杂度刻画“概念类何时可从随机样本中高效学习”，为机器学习泛化理论奠定了计算学习理论基础。",
+    "caveat": "经典 PAC 假设独立同分布（i.i.d.）数据与精确一致/有限假设空间，其最坏情况界往往过于宽松，且难以解释高度过参数化深度网络的实际泛化；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1162/neco.1992.4.1.1",
+    "author": "Geman",
+    "year": 1992,
+    "expect": "Neural networks and the bias variance dilemma",
+    "theme": "学习与泛化",
+    "note": "从非参数回归视角剖析神经网络的偏差-方差权衡：增加模型容量能降低偏差但会放大方差，且当维数升高时，缺乏足够先验偏置或海量样本的通用网络必然陷入维数灾难。",
+    "caveat": "经典 U 型偏差-方差曲线基于欠参数化非参数估计框架，不能直接套用来解释现代深度学习中插值点之后测试误差再度下降的双下降现象。"
+  },
+  {
+    "doi": "10.1162/neco.1996.8.7.1341",
+    "author": "Wolpert",
+    "year": 1996,
+    "expect": "The lack of a priori distinctions between learning algorithms",
+    "theme": "学习与泛化",
+    "note": "证明“没有免费的午餐（No Free Lunch）”定理：在所有可能的目标函数均匀分布的前提下，任何两个学习算法在训练集之外的期望泛化性能完全等价，脱离问题先验与数据结构就不存在普遍最优的算法。",
+    "caveat": "定理针对所有可能问题均匀分布的数学平均，不意味着在真实世界（具有低复杂度、平滑性与结构规律）的特定任务上所有算法表现相同；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1023/a:1010933404324",
+    "author": "Breiman",
+    "year": 2001,
+    "expect": "Random forests",
+    "theme": "学习与泛化",
+    "note": "提出随机森林，通过结合自助采样（bagging）与节点分裂时的随机特征子集选择来降低树模型间的相关性，从而在不增加偏差的前提下显著降低方差，成为结构化表格数据建模的长期强基线。",
+    "caveat": "树模型擅长捕捉表格数据的非线性交互，但外推能力弱，且在图像、文本、语音等具有强局部/序列结构的高维原始信号上通常不及深度神经网络；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1214/ss/1009213726",
+    "author": "Breiman",
+    "year": 2001,
+    "expect": "Statistical modeling the two cultures",
+    "theme": "学习与泛化",
+    "note": "区分了统计建模的两种文化：假定已知数据生成机制并估计参数的传统“数据建模文化”，与视数据机制未知而以预测准确率为核心的“算法建模文化”，指出复杂高维问题中算法模型往往更具预测力与信息量。",
+    "caveat": "强调预测准确率不应被误读为可以忽视因果识别与分布外机制，当部署环境发生干预或偏移时，纯预测型黑箱模型仍可能失效。"
+  },
+  {
+    "doi": "10.1007/978-0-387-84858-7",
+    "author": "Hastie",
+    "year": 2009,
+    "expect": "The Elements of Statistical Learning",
+    "theme": "学习与泛化",
+    "note": "系统阐述了线性方法、正则化、核方法、树与集成、 boosting、无监督学习及模型选择与交叉验证的统计学习原理，是连接统计理论与机器学习实践的核心教科书。",
+    "caveat": "第 2 版成书于深度学习全面兴起之前，重点在经典统计学习与浅层模型，不能直接作为现代深度神经网络与大模型实践指南；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1109/cvpr.2011.5995347",
+    "author": "Torralba",
+    "year": 2011,
+    "expect": "Unbiased look at dataset bias",
+    "theme": "学习与泛化",
+    "note": "通过跨 12 个视觉数据集的系统评测表明，每个视觉基准都带有强烈的选择偏置、拍摄偏置与类别偏置，在一个数据集上训练的分类器迁移到另一同类数据集时性能会大幅下滑，数据集往往成为封闭世界而非真实世界的无偏样本。",
+    "caveat": "实验对象是传统手工特征与早期视觉分类器，但所揭示的数据集偏置与跨分布退化规律在现代深度模型与大模型中依然普遍存在。"
+  },
+  {
+    "doi": "10.1145/2347736.2347755",
+    "author": "Domingos",
+    "year": 2012,
+    "expect": "A few useful things to know about machine learning",
+    "theme": "学习与泛化",
+    "note": "提炼了机器学习工程与理论中的关键常识：学习等于表示、评价与优化三要素的组合，泛化才是唯一目标，仅靠数据量不够且特征决定上限，更多数据常胜过更花哨的算法，集成、多模型与防过拟合需警惕多重检验带来的偏差。",
+    "caveat": "针对传统有监督学习场景总结，其中“模型过多必然过拟合”与“组合多个模型必然有效”等经验法则在过参数化深度网络时代需结合现代泛化研究辩证使用；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1073/pnas.1903070116",
+    "author": "Belkin",
+    "year": 2019,
+    "expect": "Reconciling modern machine-learning practice and the classical bias variance trade-off",
+    "theme": "学习与泛化",
+    "note": "提出统一的“双下降（double descent）”风险曲线，证明当模型容量跨越插值阈值（训练误差趋近于零）后，测试误差会先升高再随过参数化程度进一步提高而下降，从而将经典偏差-方差权衡与现代过参数化实践纳入同一曲线。",
+    "caveat": "插值阈值处的尖峰与二次下降依赖具体架构、隐式正则化（如 SGD 动力学）与噪声水平，不能据此得出“模型越大就一定泛化更好”的无条件结论。"
+  },
+  {
+    "doi": "10.1038/s42256-020-00257-z",
+    "author": "Geirhos",
+    "year": 2020,
+    "expect": "Shortcut learning in deep neural networks",
+    "theme": "学习与泛化",
+    "note": "指出深度神经网络在标准基准上取得高分往往依赖“捷径特征”（在训练集和同分布测试集上有效、但在轻微分布偏移或现实条件下失效的虚假相关性），只要简单线索能拟合训练目标，模型就会系统性地回避学习鲁棒的深层表征。",
+    "caveat": "不能仅凭同分布（i.i.d.）测试准确率区分模型学到的是捷径还是真实语义结构，必须通过分布外（o.o.d.）压力测试与反事实检验才能识别捷径；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/3446776",
+    "author": "Zhang",
+    "year": 2021,
+    "expect": "Understanding deep learning still requires rethinking generalization",
+    "theme": "学习与泛化",
+    "note": "通过系统实验证明标准深度卷积网络与随机梯度法可以轻易完全拟合随机标签或纯噪声图像，同时仍能在真实标签上保持低测试误差，表明仅靠有限样本表达力、VC 维或显式正则化不足以解释深度学习的实际泛化。",
+    "caveat": "揭示的是传统显式复杂度界的不足，并不意味着深度网络“永远不会过拟合”——过参数化网络在标签噪声大、分布偏移或缺乏隐式归纳偏置时依然会泛化失败。"
+  },
+  {
+    "doi": "10.1038/323533a0",
+    "author": "Rumelhart",
+    "year": 1986,
+    "expect": "Learning representations by back-propagating errors",
+    "theme": "深度学习与规模律",
+    "note": "系统阐述并展示了误差反向传播算法在多层神经网络中的实用价值，使网络能够自动学习内部隐藏层的分布式表征，为现代深度学习端到端训练奠定了算法基石。",
+    "caveat": "深层网络中的梯度消失/爆炸以及高度非凸优化地形使早期反向传播难以直接训练极深架构，直到初始化、激活函数、残差连接与归一化等配套技术成熟后才释放规模潜力；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1162/neco.1997.9.8.1735",
+    "author": "Hochreiter",
+    "year": 1997,
+    "expect": "Long short-term memory",
+    "theme": "深度学习与规模律",
+    "note": "针对循环神经网络反向传播中的梯度消失与爆炸问题，提出带恒定误差传送带（单元状态）及门控机制的长短期记忆网络（LSTM），使序列模型能够稳定学习跨越上千时间步的长程依赖。",
+    "caveat": "循环结构的串行依赖限制了大规模并行训练与极长上下文的直接访存效率，在现代大规模语言建模中已被 Transformer 架构取代；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1109/cvpr.2009.5206848",
+    "author": "Deng",
+    "year": 2009,
+    "expect": "ImageNet large-scale hierarchical image database",
+    "theme": "深度学习与规模律",
+    "note": "基于 WordNet 语义层级构建了包含数百万标注图像与上万类别的 ImageNet 数据集及年度挑战赛，用大规模、多样化且开放的真实图像基准直接催生了深度卷积网络的爆发。",
+    "caveat": "类别体系偏重物体名词与单标签分类，图像中存在标签噪声与地理文化偏差，在其上刷高准确率不代表视觉系统具备鲁棒的场景理解；要点据通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "proceedings-article",
+      "authors": "Krizhevsky, Alex | Sutskever, Ilya | Hinton, Geoffrey E.",
+      "year": 2012,
+      "title": "ImageNet classification with deep convolutional neural networks",
+      "container": "Advances in Neural Information Processing Systems",
+      "volume": "25",
+      "page": "1097-1105",
+      "publisher": "Curran Associates, Inc.",
+      "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    "author": "Krizhevsky",
+    "theme": "深度学习与规模律",
+    "note": "通过 GPU 训练的深度卷积神经网络（AlexNet）结合 ReLU、Dropout 与数据增强，在 ImageNet 竞赛中将 Top-5 错误率大幅拉低并远超手工特征方法，开启了深度学习主导计算机视觉与 AI 的时代。",
+    "caveat": "其突破依赖大规模标注数据与 GPU 算力的同步，属于特定封闭集有监督图像分类，且后续研究表明其表征仍高度脆弱于纹理偏置与对抗扰动；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.1312.6114",
+    "author": "Kingma",
+    "year": 2013,
+    "expect": "Auto-Encoding Variational Bayes",
+    "theme": "深度学习与规模律",
+    "note": "提出变分自编码器（VAE）及重参数化技巧，将连续潜变量的变分下界（ELBO）优化转化为可端到端反向传播的随机梯度训练，成为深度概率生成模型与表征学习的基础范式。",
+    "caveat": "像素级重构损失与各向同性高斯后验假设常导致生成样本偏模糊及后验坍塌问题，在高保真图像生成上通常弱于扩散模型；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.1406.2661",
+    "author": "Goodfellow",
+    "year": 2014,
+    "expect": "Generative adversarial networks",
+    "theme": "深度学习与规模律",
+    "note": "提出生成对抗网络（GAN），将生成建模表述为生成器与判别器之间的极小极大双人博弈：生成器学习把噪声映射到数据分布以欺骗判别器，从而无需显式似然即可产生逼真样本。",
+    "caveat": "极小极大博弈在实践中普遍面临训练不稳定、梯度消失与模式坍塌（mode collapse）问题，且缺乏显式密度估计，难以像自回归或扩散模型那样稳定扩展到超大规模多模态分布；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1109/cvpr.2016.90",
+    "author": "He",
+    "year": 2016,
+    "expect": "Deep residual learning for image recognition",
+    "theme": "深度学习与规模律",
+    "note": "发现极深网络存在“退化”现象（训练误差不降反升），提出带恒等跳跃连接的残差学习框架（ResNet），让网络层拟合残差函数，从而打破深度优化瓶颈并使百层以上神经网络的稳定训练成为常态。",
+    "caveat": "残差连接解决的是深度优化与梯度传播难题，但本身不保证测试泛化或抗分布偏移，仍需配合适当数据、正则化与归一化策略；要点据通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Goodfellow, Ian | Bengio, Yoshua | Courville, Aaron",
+      "year": 2016,
+      "title": "Deep learning",
+      "publisher": "The MIT Press",
+      "isbn": "9780262035613"
+    },
+    "author": "Goodfellow",
+    "theme": "深度学习与规模律",
+    "note": "系统构建了深度学习的数学基础、正则化、优化方法与经典网络架构（前馈、卷积、循环与自编码器/生成模型）知识体系，是深度学习领域的标准权威教科书。",
+    "caveat": "成书于 2016 年，尚未涵盖 Transformer、扩散模型、大规模自监督预训练与现代大语言模型工程，涉及当代架构与规模律需查阅更新文献；要点据通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "web",
+      "authors": "Sutton, Richard",
+      "year": 2019,
+      "date": "2019-03-13",
+      "title": "The bitter lesson",
+      "container": "Incomplete Ideas",
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+    },
+    "author": "Sutton",
+    "theme": "深度学习与规模律",
+    "note": "总结七十年 AI 研究的最大历史教训：试图把人类领域知识硬编码进算法的短期做法，长期总会败给依赖算力规模化扩展的通用搜索与学习方法，因此算法设计应着眼于构建能随算力增长持续获益的通用机制。",
+    "caveat": "是一篇方法学史观随笔而非定量实证研究，不能据此极端化为“数据质量、问题形式化、外部工具与安全约束毫无价值”——通用学习仍需要恰当的归纳偏置与可验证目标。"
+  },
+  {
+    "doi": "10.48550/arXiv.2001.08361",
+    "author": "Kaplan",
+    "year": 2020,
+    "expect": "Scaling Laws for Neural Language Models",
+    "theme": "深度学习与规模律",
+    "note": "实证发现自回归 Transformer 语言模型的交叉熵测试损失在极宽范围内与模型参数量、训练数据量及训练计算量呈平滑的幂律关系，且大模型具有更高的样本效率，为大规模预训练的资源规划提供了定量依据。",
+    "caveat": "该文在固定学习率调度与未充分调优超参下高估了参数规模相对数据量的权重（其最优配比结论随后被 Hoffmann 等人的 Chinchilla 研究修正），且下游任务指标并不总随损失平滑改善；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2006.11239",
+    "author": "Ho",
+    "year": 2020,
+    "expect": "Denoising Diffusion Probabilistic Models",
+    "theme": "深度学习与规模律",
+    "note": "建立了去噪扩散概率模型（DDPM）与变分推断及去噪分数匹配的等价联系，通过学习逐步预测并去除高斯噪声来生成样本，同时实现高保真合成与稳定训练，奠定了现代图像与视频生成的主流范式。",
+    "caveat": "多步迭代去噪带来较高的推理采样延迟（虽可经蒸馏与确定性采样器缓解），且连续扩散在离散文本生成上不如自回归架构直接；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.52202/068431-2176",
+    "author": "Hoffmann",
+    "year": 2022,
+    "expect": "Training Compute-Optimal Large Language Models",
+    "theme": "深度学习与规模律",
+    "note": "通过训练 400 余个语言模型发现，既有大模型普遍训练不足；在给定训练算力预算下，模型参数量与训练 token 数应以大致相等的比例同步扩展（Chinchilla 律），从而用更小的模型与更多数据同时超越更大模型并显著降低推理成本。",
+    "caveat": "Chinchilla 最优针对的是“最小化训练算力”而非“最小化部署推理成本”，实际工业界常有意“过训练（over-train）”较小模型以换取高并发低延迟的推理经济性。"
+  }
+]

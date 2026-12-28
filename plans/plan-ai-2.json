@@ -1,0 +1,248 @@
+[
+  {
+    "doi": "10.48550/arXiv.1706.03762",
+    "author": "Vaswani",
+    "year": 2017,
+    "expect": "Attention Is All You Need",
+    "theme": "大语言模型",
+    "note": "提出完全基于多头自注意力与前馈层的 Transformer 架构，摒弃循环与卷积结构，既实现了序列训练的高度并行化，又缩短了任意位置间长程依赖的建模路径，成为现代大语言模型的基础骨架。",
+    "caveat": "标准自注意力的计算与显存随序列长度呈二次增长，且缺乏天然位置顺序偏置，长上下文与位置外推仍需专门机制处理；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.18653/v1/n19-1423",
+    "author": "Devlin",
+    "year": 2019,
+    "expect": "BERT Pre-training of Deep Bidirectional Transformers",
+    "theme": "大语言模型",
+    "note": "通过掩码语言建模（MLM）与下一句预测在大规模无标注文本上预训练深层双向 Transformer（BERT），证明了“通用预训练 + 下游任务微调”在理解类 NLP 任务上的普遍有效性。",
+    "caveat": "双向编码器架构专为判别与抽取式理解任务设计，并不适合开放式自回归文本生成；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2005.14165",
+    "author": "Brown",
+    "year": 2020,
+    "expect": "Language Models are Few-Shot Learners",
+    "theme": "大语言模型",
+    "note": "展示 1750 亿参数的自回归语言模型（GPT-3）仅凭提示词中的任务描述与少量示例即可在多种下游任务上实现“上下文学习（in-context learning）”而无需更新参数梯度，标志着大规模预训练范式的成型。",
+    "caveat": "上下文学习对提示格式、示例选择与顺序高度敏感，且该模型在需要多步算术、事实核查与真实世界推理的任务上仍频繁出错；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2005.11401",
+    "author": "Lewis",
+    "year": 2020,
+    "expect": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "theme": "大语言模型",
+    "note": "提出检索增强生成（RAG），把预训练模型的参数化记忆与外部稠密向量索引的非参数化记忆端到端结合，在知识密集型生成任务中提升事实准确性并支持知识库的直接更新与溯源。",
+    "caveat": "RAG 效果高度受制于检索召回率、文档切分质量与上下文整合能力，当检索返回无关或冲突文档时模型仍可能忽视证据或产生幻觉；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2203.02155",
+    "author": "Ouyang",
+    "year": 2022,
+    "expect": "Training language models to follow instructions with human feedback",
+    "theme": "大语言模型",
+    "note": "展示仅靠扩大预训练规模并不能让语言模型自然对齐用户意图，通过监督微调（SFT）与基于人类反馈的强化学习（RLHF，训练奖励模型 + PPO），参数量小两个数量级的 InstructGPT 在人类偏好评估上超越了 175B 的 GPT-3。",
+    "caveat": "“对齐税（alignment tax）”可能使模型在某些公开 NLP 基准上分数下降，且基于标注员群体偏好的对齐受限于标注规范与群体代表性；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2201.11903",
+    "author": "Wei",
+    "year": 2022,
+    "expect": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "theme": "大语言模型",
+    "note": "证明在少样本提示中加入中间自然语言推理步骤（思维链，Chain-of-Thought）能显著提升足够大语言模型在算术、常识与符号推理上的表现，并指出该收益主要随模型规模增大而显现。",
+    "caveat": "思维链生成的自然语言推理文本并不保证与模型内部实际计算过程因果一致（忠实性问题），且在小模型上往往无效或反而降低准确率；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2206.07682",
+    "author": "Wei",
+    "year": 2022,
+    "expect": "Emergent Abilities of Large Language Models",
+    "theme": "大语言模型",
+    "note": "汇总多任务实证现象提出大语言模型的“涌现能力”概念：某些多步推理、代码执行或复杂理解能力在小模型上接近随机水平，却在模型规模跨越特定阈值后突然跃升，无法简单从小模型外推。",
+    "caveat": "论文所列多项“涌现”案例基于非线性或不连续评测指标，后续研究指出在改用连续指标后其中相当一部分会转化为平滑可预测的提升曲线；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2304.15004",
+    "author": "Schaeffer",
+    "year": 2023,
+    "expect": "Are Emergent Abilities of Large Language Models a Mirage",
+    "theme": "大语言模型",
+    "note": "提出数学模型并在多项基准上验证：大模型所谓的“能力突变/涌现”很大程度上是研究者选用非线性或不连续指标（如精确匹配、多选题全对率）造成的假象，换用线性或连续评分指标后性能提升通常平滑且可预测。",
+    "caveat": "驳斥的是由度量非线性制造出的“不可预测涌现”，并不否认从实用角度看存在“在某规模之前任务不可用、之后突然达到可用门槛”的工程相变；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2210.03629",
+    "author": "Yao",
+    "year": 2022,
+    "expect": "ReAct Synergizing Reasoning and Acting in Language Models",
+    "theme": "大语言模型",
+    "note": "提出将内部推理轨迹（Thought）与外部环境工具调用及观察反馈（Action–Observation）交错生成的 ReAct 范式，使大模型能动态获取外部事实、修正幻觉并分解执行多步交互任务。",
+    "caveat": "多轮智能体循环会放大错误累积、延迟与 token 成本，在缺乏可靠外部验证器或工具接口不稳健的环境中仍易陷入死循环或错误操作；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/3571730",
+    "author": "Ji",
+    "year": 2023,
+    "expect": "Survey of Hallucination in Natural Language Generation",
+    "theme": "大语言模型",
+    "note": "系统梳理自然语言生成中的幻觉问题，区分了与源内容矛盾的“内在幻觉”和无法由源内容验证的“外在幻觉”，并从数据噪声、最大似然训练目标与解码随机性等维度解释了幻觉的机制性成因及缓解路径。",
+    "caveat": "综述聚焦传统生成任务（摘要、对话、翻译、问答），同时指出当前缺乏统一可靠的自动幻觉检测指标，因此不应轻信单一检测器或宣称某方法已“消除幻觉”；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.1162/tacl_a_00638",
+    "author": "Liu",
+    "year": 2024,
+    "expect": "Lost in the Middle How Language Models Use Long Contexts",
+    "theme": "大语言模型",
+    "note": "在多文档问答与键值检索任务上实证发现，大语言模型对长上下文的利用呈明显的 U 型曲线：位于开头和结尾的信息准确率最高，位于上下文中部的关键信息性能显著退化，即便专门训练的长上下文模型亦然。",
+    "caveat": "上下文窗口的标称长度不等于有效注意力跨度，不能因为模型支持超长窗口就把未经筛选和排序的海量检索片段直接堆入提示词；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.18653/v1/2020.acl-main.463",
+    "author": "Bender",
+    "year": 2020,
+    "expect": "Climbing towards NLU On Meaning Form and Understanding",
+    "theme": "大语言模型",
+    "note": "通过“章鱼测试”思想实验区分语言形式（form）与交际意义（meaning），论证仅在文本形式上训练的语言模型无法习得真实交际意图与外部指称接地，提醒学界勿将流畅的表面形式拟合误认为自然语言理解。",
+    "caveat": "论证核心针对纯文本无接地训练与“真正人类级理解”之间的哲学和认知界限，不能据此否认纯文本模型在工程上作为实用语言接口的有效性；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1016/j.tics.2024.01.011",
+    "author": "Mahowald",
+    "year": 2024,
+    "expect": "Dissociating language and thought in large language models",
+    "theme": "大语言模型",
+    "note": "基于认知神经科学与实证评测区分大模型的“形式语言能力”（对语言规则与统计模式的掌握）与“功能语言能力”（在真实世界中运用语言进行推理、规划与社会理解），指出大模型在形式语言上表现优异并不代表其具备稳健的思维与推理能力。",
+    "caveat": "区分基于当前自回归文本模型的实证规律，未来结合工具调用、多模态接地与搜索验证的系统可能缩小两者差距，引用时应指明评测的是纯语言模型还是复合系统；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2402.01817",
+    "author": "Kambhampati",
+    "year": 2024,
+    "expect": "LLMs Can't Plan But Can Help Planning in LLM-Modulo Frameworks",
+    "theme": "大语言模型",
+    "note": "指出纯自回归大语言模型既无法在复杂约束下自主生成可靠可执行规划，也无法充当自身规划结果的可靠自验证器；正确用法是在“LLM-Modulo”框架中让大模型充当近似知识生成器与候选方案提出者，再交由外部符号验证器或规划器做严格检验与闭环反馈。",
+    "caveat": "结论针对自主模式与纯提示自检场景，且依赖外部验证器的正确性与完备性——在难以写出可靠外部验证器的开放软任务中，如何构建低成本可靠检验器仍是难点。"
+  },
+  {
+    "doi": "10.48550/arXiv.1804.07461",
+    "author": "Wang",
+    "year": 2018,
+    "expect": "GLUE A Multi-Task Benchmark and Analysis Platform",
+    "theme": "评估与可复现性",
+    "note": "构建多任务自然语言理解评测套件 GLUE 及公开排行榜，通过涵盖多样语言理解子任务并纳入人类基线，推动预训练语言模型的快速迭代，同时也暴露出单一汇总均分很快饱和并被模型利用统计捷径刷榜的评测局限。",
+    "caveat": "静态公开基准一旦被大量迭代优化就会迅速失去区分度（SuperGLUE 随后替代之），不能把单一榜单排名等同于模型的真实泛化能力；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/3317287.3328534",
+    "author": "Lipton",
+    "year": 2019,
+    "expect": "Troubling Trends in Machine Learning Scholarship",
+    "theme": "评估与可复现性",
+    "note": "系统批评机器学习论文中普遍存在的四类学术规范缺陷：未能区分猜想与实证解释、未查明性能增益的真实来源（如超参调优或算力而非核心创新）、滥用 suggestive 数学包装，以及概念术语混杂导致的误传。",
+    "caveat": "是对研究文化与写作规范的方法论反思，引用具体论文或结论时仍需结合具体实验证据而非一概否定方法创新；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.18653/v1/d19-1224",
+    "author": "Dodge",
+    "year": 2019,
+    "expect": "Show Your Work Improved Reporting of Experimental Results",
+    "theme": "评估与可复现性",
+    "note": "指出仅报告测试集上的单点最佳分数会严重误导模型比较结论，主张公开超参数搜索过程并报告随计算预算（搜索试验次数）变化的验证集期望最优性能曲线，以区分真实方法进步与更大算力投入。",
+    "caveat": "绘制完整预算-性能曲线需要系统记录全部调参实验，实际工程或受限算力下仍需至少说明搜索空间大小、调参预算及多次运行方差；要点据摘要与通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.1902.10811",
+    "author": "Recht",
+    "year": 2019,
+    "expect": "Do ImageNet Classifiers Generalize to ImageNet",
+    "theme": "评估与可复现性",
+    "note": "按原始 ImageNet 协议独立重采测试集后发现，所有主流新旧图像分类器在新测试集上准确率均大幅下降 11%–14%，且各模型在原集与新集上的相对排序保持一致，表明下降主要源于独立采样下的分布偏移而非简单的榜单过拟合。",
+    "caveat": "该结论主要在图像分类同构重采下成立，不能据此推断在时间演化、跨机构或恶意对抗的分布偏移下模型排名仍能稳定保持；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2003.08505",
+    "author": "Musgrave",
+    "year": 2020,
+    "expect": "A Metric Learning Reality Check",
+    "theme": "评估与可复现性",
+    "note": "通过统一超参调优与公平实现对比近年深度度量学习论文，发现许多宣称显著刷新 SOTA 的新损失函数实际上并未超越经过恰当调参的早期经典基线，暴露出基线调参不足与实验设置不一致造成的虚假进步。",
+    "caveat": "实证聚焦于深度度量学习子领域，但其核心警示（“新方法不与同等调参强度的强基线对比即宣称胜出不可信”）适用于几乎所有机器学习方向；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2103.03098",
+    "author": "Bouthillier",
+    "year": 2021,
+    "expect": "Accounting for Variance in Machine Learning Benchmarks",
+    "theme": "评估与可复现性",
+    "note": "实证表明在机器学习基准评测中，数据采样、权重初始化、数据顺序、数值精度等所有随机来源都会显著影响排名，因此只固定大部分随机源而仅换几个随机种子会严重低估真实方差，理想评测应尽可能随机化所有变异来源并做统计检验。",
+    "caveat": "在超大模型训练成本极高时，完全随机化数据抽样往往不现实，但此时至少应明确承认结论受单一数据划分限制，不夸大微小分数差异；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.2108.13264",
+    "author": "Agarwal",
+    "year": 2021,
+    "expect": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+    "theme": "评估与可复现性",
+    "note": "指出强化学习等高方差领域普遍存在少量随机种子导致的低统计功效问题，推荐采用四分位均值（IQM）、分层自助法置信区间与性能剖面图（performance profiles）替代单纯点估计均值，以减少离群运行对结论的扭曲。",
+    "caveat": "增加统计稳健性工具仍不能替代足够的独立运行次数，在方差极大或样本量极少时，分层自助法置信区间本身也可能覆盖不足；要点据通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "report",
+      "authors": "Pineau, Joelle | Vincent-Lamarre, Philippe | Sinha, Koustuv | Lariviere, Vincent | Beygelzimer, Alina | d'Alche-Buc, Florence | Fox, Emily | Larochelle, Hugo",
+      "year": 2021,
+      "title": "Improving reproducibility in machine learning research (a report from the NeurIPS 2019 reproducibility program)",
+      "number": "Journal of Machine Learning Research, Vol. 22, No. 164, pp. 1–20",
+      "publisher": "JMLR",
+      "url": "https://jmlr.org/papers/v22/20-303.html"
+    },
+    "author": "Pineau",
+    "theme": "评估与可复现性",
+    "note": "总结 NeurIPS 2019 可复现性挑战与代码审稿实践，提出广为采用的“机器学习可复现性检查清单（ML Reproducibility Checklist）”，涵盖模型算法描述、理论假设、数据集划分、超参范围、运行次数与计算资源披露。",
+    "caveat": "清单提交并不能自动保证结果真实可复现——代码共享、环境依赖锁定与独立复现验证仍是必要补充；要点据通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "report",
+      "authors": "D'Amour, Alexander | Heller, Katherine | Moldovan, Dan | Adlam, Ben | Alipanahi, Babak | Beutel, Alex | Chen, Christina | Deaton, Jonathan | Eisenstein, Jacob | Hoffman, Matthew D. | Hormozdiari, Farhad | Houlsby, Neil | Hou, Shaobo | Jerfel, Ghassen | Karthikesalingam, Alan | Lucic, Mario | Ma, Yian | McLean, Cory | Mincu, Diana | Sculley, D.",
+      "year": 2022,
+      "title": "Underspecification presents challenges for credibility in modern machine learning",
+      "number": "Journal of Machine Learning Research, Vol. 23, No. 226, pp. 1–61",
+      "publisher": "JMLR",
+      "url": "https://jmlr.org/papers/v23/20-1335.html"
+    },
+    "author": "D'Amour",
+    "theme": "评估与可复现性",
+    "note": "揭示现代机器学习中的“欠规定性（underspecification）”现象：同一架构与训练流程仅因随机初始化或批次顺序不同，就会得到在独立同分布测试集上表现等价、但在真实压力测试与临床等偏移场景下行为迥异的多个模型。",
+    "caveat": "由于 i.i.d. 留出集无法区分这些等价解，模型可信度验证必须引入针对具体部署场景的压力测试（stress tests）与领域不变性约束；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1016/j.patter.2023.100804",
+    "author": "Kapoor",
+    "year": 2023,
+    "expect": "Leakage and the reproducibility crisis in machine-learning-based science",
+    "theme": "评估与可复现性",
+    "note": "跨 17 个学科审查 294 篇采用机器学习的科学论文，发现因数据泄漏（如特征包含目标信息、切分前预处理、重复样本或非独立分组切分）导致的夸大性能是引发可复现性危机的核心原因，并提出“模型信息表”以规范预防与披露。",
+    "caveat": "所审查的 294 篇论文属于受泄漏问题吸引的样本而非全领域随机抽样，不能据此直接推断所有 ML 科学论文都存在泄漏，但所构建的泄漏分类法具有普遍诊断价值。"
+  },
+  {
+    "doi": "10.18653/v1/2023.findings-emnlp.722",
+    "author": "Sainz",
+    "year": 2023,
+    "expect": "NLP Evaluation in trouble On the Need to Measure LLM Data Contamination",
+    "theme": "评估与可复现性",
+    "note": "指出大语言模型在公开标注基准上的传统评测正面临严重危机：训练语料中普遍难以核查的测试集数据污染会系统性高估模型表现，呼吁建立可审计的污染度量、动态/私有测试集与污染声明规范。",
+    "caveat": "精确量化大模型预训练语料的污染程度往往受限于训练数据不透明与记忆-泛化的模糊边界，但“在公开基准上刷出高分不能排除背诵记忆”已是评测基本常识。"
+  },
+  {
+    "doi": "10.48550/arXiv.2306.05685",
+    "author": "Zheng",
+    "year": 2023,
+    "expect": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "theme": "评估与可复现性",
+    "note": "系统评估了以强 LLM 作为自动裁判（LLM-as-a-judge）在多轮问答（MT-Bench）和众包盲测对战平台（Chatbot Arena）上近似人类偏好的能力，同时揭示了其固有偏差：位置偏置、冗长偏置、自我偏好偏置以及有限的数学与推理评判力。",
+    "caveat": "LLM 裁判与人类偏好的一致度高度依赖任务类型与提示设计，在需要严格事实核验或复杂逻辑证明的任务中不可直接当作真值标准；要点据通识，未核全文。"
+  }
+]

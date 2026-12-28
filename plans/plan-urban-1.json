@@ -1,0 +1,117 @@
+[
+  {"doi": "10.1126/science.1151419", "author": "Batty", "year": 2008, "expect": "size, scale, and shape of cities", "theme": "城市作为复杂系统",
+   "note": "城市是多维标度体：人口、面积与内部密度之间遵循可预测的幂律关系，城市越大密度越高；城市形态是无数个体自下而上争夺空间的结果，而不是自上而下设计的产物。",
+   "caveat": "基于截面数据的空间标度关系，不是因果识别；具体指数对城市边界的定义敏感（见 Arcaute et al., 2015）。"},
+
+  {"doi": "10.7551/mitpress/9399.001.0001", "author": "Batty", "year": 2013, "expect": "new science of cities", "theme": "城市作为复杂系统",
+   "note": "把城市看作由网络、流与交互构成的复杂系统：理解城市要从个体之间的相互作用出发，用网络、标度与模拟（元胞自动机、多主体模型）解释涌现出的宏观形态与增长。",
+   "caveat": "范式性专著，多数模型是说明性的，不是经过计量检验的实证结论。"},
+
+  {"doi": "10.1073/pnas.0610172104", "author": "Bettencourt", "year": 2007, "expect": "growth, innovation, scaling, and the pace of life", "theme": "城市作为复杂系统",
+   "note": "全球城市数据显示许多指标随人口以幂律标度：专利、工资、GDP 等创新与财富指标超线性增长，道路、管线等基础设施亚线性增长，意味着大城市人均更有生产力、也更节省基础设施，但犯罪、疾病等负面指标同样超线性。",
+   "caveat": "相关性证据，个别指数的稳健性有争议；不能拿它证明城市越大越好。"},
+
+  {"doi": "10.1126/science.1235823", "author": "Bettencourt", "year": 2013, "expect": "origins of scaling in cities", "theme": "城市作为复杂系统",
+   "note": "提出城市标度的理论解释：城市是在空间中相互作用的社交网络，人口增长带来的交互收益与跨越距离的成本之间的平衡，推导出超线性的社会经济标度与亚线性的基础设施标度。",
+   "caveat": "理论模型有简化假设，其预测以理想化条件为前提，不是新的实证证据。"},
+
+  {"doi": "10.7551/mitpress/13909.001.0001", "author": "Bettencourt", "year": 2021, "expect": "introduction to urban science", "theme": "城市作为复杂系统",
+   "note": "系统综合城市标度理论、证据与方法：城市是复杂系统，规模、密度与相互作用网络共同决定其产出；并讨论标度偏离、边界定义、数据质量以及对城市规划的含义。",
+   "caveat": "教科书式综合，以标度范式为主线，对制度、历史等解释着墨较少；要点据通识与出版信息，未核全文。"},
+
+  {"doi": "10.1098/rsif.2014.0745", "author": "Arcaute", "year": 2015, "expect": "constructing cities, deconstructing scaling laws", "theme": "城市作为复杂系统",
+   "note": "以英国数据表明，城市标度指数的估计高度依赖城市边界的定义方式，不同的城市定义可使指数在亚线性与超线性之间变动；主张先把“城市”定义清楚再谈普适标度律。",
+   "caveat": "单一国别（英国）的案例；不能据此否定所有标度发现，但说明具体指数不宜直接引用。"},
+
+  {"doi": "10.1068/b32045", "author": "Porta", "year": 2006, "expect": "network analysis of urban streets", "theme": "城市作为复杂系统",
+   "note": "提出以街道段为节点、交叉口为边的“本体法”街道网络分析，用介数中心性等指标识别街道的层级结构，发现少数街道承担不成比例的中心性，为城市形态的量化比较提供了可复现的方法。",
+   "caveat": "方法性文章；中心性指标与实际交通流量的关系因城市而异。"},
+
+  {"doi": "10.1038/nature06958", "author": "González", "year": 2008, "expect": "individual human mobility patterns", "theme": "城市作为复杂系统",
+   "note": "基于匿名手机数据发现个体移动高度规律：每个人在时空上围绕少数几个常用地点活动，移动距离服从截尾的幂律分布，因此个体移动可以用随机的但可预测的过程来描述。",
+   "caveat": "单一国家、有限时间跨度的手机样本；结论是群体统计规律，不等于对个体位置的预测。"},
+
+  {"manual": {"type": "book", "authors": "Marshall, Alfred", "year": 1890, "title": "Principles of economics", "publisher": "Macmillan", "url": "https://www.econlib.org/library/Marshall/marP.html"},
+   "author": "Marshall", "year": 1890, "theme": "集聚经济与城市经济学",
+   "note": "提出产业地方化（产业区）的三大来源——劳动力市场共享、辅助产业的投入品共享与知识外溢，认为集聚是报酬递增的重要机制；行业的秘密“仿佛悬浮在空气中”。",
+   "caveat": "19 世纪末的论述，不是实证检验；链接为 1920 年第 8 版全文。"},
+
+  {"manual": {"type": "book", "authors": "Jacobs, Jane", "year": 1969, "title": "The economy of cities", "publisher": "Random House", "isbn": "9780394707488"},
+   "author": "Jacobs", "year": 1969, "theme": "集聚经济与城市经济学",
+   "note": "主张经济发展源于城市而不是乡村：城市通过在旧工作中生出新工作以及进口替代实现扩张，多样性的城市环境而不是专业化是创新与增长的引擎。",
+   "caveat": "基于历史叙事的论说，缺乏系统计量证据；其“城市先于农业”的说法有争议。"},
+
+  {"doi": "10.1086/261763", "author": "Krugman", "year": 1991, "expect": "increasing returns and economic geography", "theme": "集聚经济与城市经济学",
+   "note": "在报酬递增、运输成本与要素流动的框架下说明“中心—外围”结构如何自组织地涌现：前向与后向关联使微小的初始优势被放大，制造业在一个地区集聚；运输成本下降到一定程度后又会催生新的集聚中心。",
+   "caveat": "两区域的理论模型，不能直接当作对具体城市的实证结论。"},
+
+  {"doi": "10.1086/261856", "author": "Glaeser", "year": 1992, "expect": "growth in cities", "theme": "集聚经济与城市经济学",
+   "note": "用美国 1956–1987 年大城市产业增长数据检验城市增长，发现地方竞争而非垄断、城市产业的多样化（Jacobs 外部性）更有利于增长，知识外溢主要发生在城市内部而不是跨城市。",
+   "caveat": "以就业增长为指标，不能直接等同于生产率或福利；美国数据。"},
+
+  {"doi": "10.1093/jeg/1.1.27", "author": "Glaeser", "year": 2001, "expect": "consumer city", "theme": "集聚经济与城市经济学",
+   "note": "提出“消费城市”理论：城市的存在越来越依赖消费便利（娱乐、审美、消费服务）而不仅是生产，便利性高的城市增长更快，对高技能人口尤其如此，这解释了 20 世纪末美国一些城市的复兴。",
+   "caveat": "美国数据，便利性度量较粗；描述性证据多于因果识别。"},
+
+  {"doi": "10.1093/jnlecg/lbh027", "author": "Storper", "year": 2004, "expect": "buzz face-to-face contact and the urban economy", "theme": "集聚经济与城市经济学",
+   "note": "论证面对面接触在信息经济中依然不可替代：大量知识是难以编码的默会知识，需要高频、随机的人际接触来传递，由此产生的“buzz”是城市集聚、产业集群与中心区存在的核心经济逻辑。",
+   "caveat": "理论与综述性论证，不是量化估计；远程通信对面对面接触的替代程度会随技术变化而需重新评估。"},
+
+  {"doi": "10.1016/S1574-0080(04)80005-1", "author": "Duranton", "year": 2004, "expect": "micro-foundations of urban agglomeration economies", "theme": "集聚经济与城市经济学",
+   "note": "把集聚经济的微观基础归纳为三种机制——共享（基础设施、中间品与风险共担）、匹配（劳动力与岗位、买方与卖方的更好匹配）、学习（知识的产生、扩散与积累）；集聚收益随规模递增但受拥堵等不经济制约。",
+   "caveat": "综述性框架；三种机制的相对重要性缺乏公认的量化证据。"},
+
+  {"doi": "10.1016/S1574-0080(04)80006-3", "author": "Rosenthal", "year": 2004, "expect": "evidence on the nature and sources of agglomeration economies", "theme": "集聚经济与城市经济学",
+   "note": "综述集聚经济的证据：集聚经济的强度随地理尺度迅速衰减，在小空间尺度（几英里内）最强；知识外溢、劳动力市场池、投入共享与自然优势都在起作用，但相对贡献难以分离。",
+   "caveat": "证据以美国为主，各种机制难以识别；要点据通识与出版信息，未核全文。"},
+
+  {"doi": "10.1257/jel.47.4.983", "author": "Glaeser", "year": 2009, "expect": "wealth of cities", "theme": "集聚经济与城市经济学",
+   "note": "城市经济学从空间均衡出发——工人与企业在不同地点之间无差异，因此研究城市必须同时看人口、收入与房价；住房供给弹性决定城市成功表现为人口增加还是收入上升；现代城市更依赖密度加快思想流动，而不是降低运输成本。",
+   "caveat": "以美国为主；空间均衡假设在短期或管制强的地方不成立。"},
+
+  {"doi": "10.7208/chicago/9780226297927.003.0002", "author": "Combes", "year": 2010, "expect": "estimating agglomeration economies with history, geology, and worker effects", "theme": "集聚经济与城市经济学",
+   "note": "用法国工资数据、工人固定效应以及历史与地质工具变量处理集聚经济的内生性：就业密度与工资之间的双向因果问题相对较小，但高技能工人向高生产率地区分类（sorting）是更大的偏误来源——估计集聚效应必须处理工人的空间分类。",
+   "caveat": "法国数据；方法论导向的章节，具体弹性数值随设定而异。"},
+
+  {"manual": {"type": "book", "authors": "Howard, Ebenezer", "year": 1902, "title": "Garden cities of to-morrow", "publisher": "Swan Sonnenschein", "isbn": "9780262580021"},
+   "author": "Howard", "year": 1902, "theme": "规划思想与历史",
+   "note": "提出“田园城市”：用“三磁铁”图式说明要把城市与乡村的优点结合，以约 3 万人、四周环绕农业绿带的小规模新建城镇组成“社会城市”群，土地增值收益归社区所有；是现代规划的思想源头之一。",
+   "caveat": "1902 年版的乌托邦式方案，很多细节（规模、绿带、土地公有）在后来的实践中被改写；ISBN 为 1965 年 MIT Press 重印本。"},
+
+  {"manual": {"type": "book", "authors": "Le Corbusier", "year": 1973, "title": "The Athens Charter", "publisher": "Grossman", "isbn": "9780670139705"},
+   "author": "Le Corbusier", "year": 1973, "theme": "规划思想与历史",
+   "note": "以“功能城市”为核心，把城市划分为居住、工作、游憩与交通四大功能，主张高层高密度住宅、大片绿地、功能分区与以汽车为中心的道路分级，成为二战后现代主义规划的纲领。",
+   "caveat": "实为 Le Corbusier 对 1933 年 CIAM 会议成果的个人阐释与改写，不是会议的集体共识；其功能分区思想后来被广泛批评。引用的是 1973 年英译本。"},
+
+  {"manual": {"type": "book", "authors": "Mumford, Lewis", "year": 1938, "title": "The culture of cities", "publisher": "Harcourt, Brace", "isbn": "9780151232550"},
+   "author": "Mumford", "year": 1938, "theme": "规划思想与历史",
+   "note": "从文化与历史角度叙述城市的起源与演变，批判工业时代大城市的无序扩张与“特大城市”的病态，主张以区域为单位、有机地重新安置人口与产业，重建人与自然的关系。",
+   "caveat": "历史叙述带有作者的文化批判立场，不是系统实证研究；ISBN 为 1970 年平装重印本。"},
+
+  {"manual": {"type": "book", "authors": "Hall, Peter", "year": 2014, "title": "Cities of tomorrow", "subtitle": "An intellectual history of urban planning and design since 1880", "publisher": "Wiley-Blackwell", "edition": 4, "isbn": "9781118456477"},
+   "author": "Hall", "year": 2014, "theme": "规划思想与历史",
+   "note": "规划思想史的标准读本，按流派梳理自 1880 年以来的规划思想（田园城市、区域主义、纪念性城市、现代主义、城市愿景等）及其实践，是查“某种规划思想从哪来”的首选。",
+   "caveat": "思想史综述，以英美经验为主；引用具体主张时应回到原始文献。"},
+
+  {"doi": "10.1515/9780691214009", "author": "Friedmann", "year": 1987, "expect": "planning in the public domain", "theme": "规划思想与历史",
+   "note": "把 20 世纪规划思想归为四大传统——社会改革、政策分析、社会学习与社会动员——并主张规划的核心是把知识转化为公共领域中的行动，规划理论不能脱离实践与历史。",
+   "caveat": "思想史式的归纳，四大传统的划分是作者的个人框架；以英美经验为主。"},
+
+  {"manual": {"type": "book", "authors": "Healey, Patsy", "year": 1997, "title": "Collaborative planning", "subtitle": "Shaping places in fragmented societies", "publisher": "UBC Press", "isbn": "9780774805971"},
+   "author": "Healey", "year": 1997, "theme": "规划思想与历史",
+   "note": "提出协作式规划理论：在社会日益碎片化、多元的条件下，规划应通过利益相关者的对话与协商形成对地方的共同理解与“地方管理”策略，强调制度、话语与权力对规划的影响。",
+   "caveat": "理论性著作；协作过程面对权力不对等、“共识”可能排除弱势群体的问题，书中讨论有限。"},
+
+  {"doi": "10.1080/01944369608975696", "author": "Campbell", "year": 1996, "expect": "green cities, growing cities, just cities", "theme": "规划思想与历史",
+   "note": "提出“规划师三角”：经济（增长）、社会（公正）与环境（绿色）三大目标相互冲突，规划的核心是在三者之间做取舍而不是宣称“双赢”；“可持续城市”是试图调和三者的理想。",
+   "caveat": "概念性论文，不提供具体政策工具；“冲突优先”是一种规范性立场。"},
+
+  {"manual": {"type": "book", "authors": "Scott, James C.", "year": 1998, "title": "Seeing like a state", "subtitle": "How certain schemes to improve the human condition have failed", "publisher": "Yale University Press", "isbn": "9780300078152"},
+   "author": "Scott", "year": 1998, "theme": "规划思想与历史",
+   "note": "论证国家为了让社会“清晰可辨”而进行的简化（标准度量、地籍、功能分区）为什么会失败：当这种简化与“高度现代主义”意识形态结合并压制地方性实践知识时，就会造成灾难——Brasília 是其中的城市规划案例。",
+   "caveat": "历史与比较案例的论说，批评者认为证据选择有偏；作者并非反对国家本身。"},
+
+  {"doi": "10.1002/pmj.21409", "author": "Flyvbjerg", "year": 2014, "expect": "what you should know about megaprojects", "theme": "规划思想与历史",
+   "note": "总结大型项目的规律性经验（“铁律”）：成本超支、工期延误与收益高估普遍存在，交通基础设施项目尤甚；主张用参照类别预测与从下而上的“逆向”规划来纠正系统性乐观偏差。",
+   "caveat": "主要证据来自交通与大型基础设施项目，不适用于所有小型项目。"}
+]

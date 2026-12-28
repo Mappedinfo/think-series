@@ -1,0 +1,11 @@
+[
+  {
+    "q": "Brown Mann Ryder Subbiah 2020 Language models are few-shot learners",
+    "author": "Brown",
+    "year": 2020,
+    "expect": "language models are few-shot learners",
+    "theme": "地理大模型与推理",
+    "note": "展示超大规模语言模型无需微调即可通过上下文学习完成翻译、问答、填空等任务，性能随规模持续提升，部分任务上接近微调模型；确立了“规模带来通用少样本能力”的范式。",
+    "caveat": "复杂推理任务上仍然较弱；模型未开源，结果难以独立复现。要点据通识，未核全文。"
+  }
+]

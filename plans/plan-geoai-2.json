@@ -1,0 +1,137 @@
+[
+  {"doi": "10.1109/MGRS.2017.2762307", "author": "Zhu", "year": 2017, "expect": "Deep learning in remote sensing comprehensive review and list of resources", "theme": "遥感与地理基础模型",
+   "note": "系统综述截至2017年深度学习在遥感中的应用与资源：按数据类型（高光谱、多光谱、SAR、LiDAR）和任务（场景分类、目标检测、像素级分类与变化检测等）整理数据集、网络与方法；结论是有足够标注数据时深度学习方法优势明显，而标注不足、多传感器多尺度、类内差异大等遥感特有问题仍未解决。",
+   "caveat": "综述止于2017年，不包含Transformer与基础模型；各方法的数据集与评价口径不同，不能据此比较具体方法的优劣。"},
+
+  {"doi": "10.1007/978-3-319-24574-4_28", "author": "Ronneberger", "year": 2015, "expect": "U-Net convolutional networks for biomedical image segmentation", "theme": "遥感与地理基础模型",
+   "note": "U-Net由收缩路径与对称的扩张路径组成，通过跳跃连接把低层定位特征与上采样的高层语义特征拼接，在全卷积网络里同时获得上下文和精确的像素级定位；依靠数据增强，只用极少量标注图像就能完成端到端训练，是遥感语义分割最常借用的基础架构。",
+   "caveat": "原始工作是针对二维生物医学图像（细胞分割）；直接用于遥感需要处理多波段、多尺度与大尺寸影像，且不建模多时相信息。"},
+
+  {"doi": "10.1109/CVPR.2009.5206848", "author": "Deng", "year": 2009, "expect": "ImageNet large-scale hierarchical image database", "theme": "遥感与地理基础模型",
+   "note": "构建了基于WordNet名词层级组织、覆盖数千个类别、含数百万张标注图像的大规模图像数据库ImageNet，用众包平台完成标注；它及其衍生的识别竞赛确立了“大规模标注数据+统一基准竞赛”驱动进展的范式，也是遥感基础模型最常用的预训练与对照来源。",
+   "caveat": "数据库论文而非方法论文；内容是日常照片而非遥感影像，其类别分布与地理偏差不适用于遥感。"},
+
+  {"doi": "10.52202/068431-0015", "author": "Cong", "year": 2022, "expect": "SatMAE pre-training transformers temporal multi-spectral satellite imagery", "theme": "遥感与地理基础模型",
+   "note": "SatMAE把掩码自编码器预训练扩展到多光谱、多时相卫星影像：对不同光谱组和时间戳分别做嵌入，用更大的patch，并在预训练中加入时间顺序预测作为辅助任务；在fMoW等遥感基准上，微调后的表现优于ImageNet预训练和此前的遥感自监督方法。",
+   "caveat": "预训练以fMoW（中分辨率多光谱）为主；优势大小随下游任务和标注量而变化。要点据摘要与通识，未核全文。"},
+
+  {"doi": "10.1109/tpami.2024.3362475", "author": "Hong", "year": 2024, "expect": "SpectralGPT spectral remote sensing foundation model", "theme": "遥感与地理基础模型",
+   "note": "SpectralGPT是面向光谱遥感影像的基础模型：用3D生成式Transformer做自监督预训练，以3D分词耦合空间与光谱、多目标重建捕捉光谱序列模式，并在约一百万幅光谱影像上渐进式训练（模型超过6亿参数）；微调后在多项下游任务上显著优于从头训练和非光谱预训练模型。",
+   "caveat": "以光学光谱数据为主；下游评估限于作者选定的任务，不等于在任意地区和传感器上可用。"},
+
+  {"doi": "10.48550/arXiv.2403.15356", "author": "Xiong", "year": 2024, "expect": "Neural plasticity-inspired multimodal foundation model for earth observation", "theme": "遥感与地理基础模型",
+   "note": "DOFA受神经可塑性启发，用波长条件化的动态超网络让同一模型处理五种不同卫星传感器（不同空间分辨率、光谱范围与波段数）的输入；在多种模态上持续预训练后，在多项下游任务上达到当时最优，并能泛化到训练中未见过的模态。",
+   "caveat": "以arXiv预印本注册；实验规模与任务由作者选定，跨传感器的实际泛化仍需更多验证。要点据摘要，未核全文。"},
+
+  {"doi": "10.48550/arXiv.2310.18660", "author": "Jakubik", "year": 2023, "expect": "Foundation models for generalist geospatial artificial intelligence", "theme": "遥感与地理基础模型",
+   "note": "介绍IBM与NASA合作的Prithvi：在超过1TB的HLS（Harmonized Landsat Sentinel-2）多光谱影像上预训练的Transformer基础模型，并提出高效的预训练—微调框架；微调后用于多时相云缺口填补、洪水制图、火烧迹地分割和作物分割等任务，相比随机初始化能加快收敛，并与当时最优方法相当。",
+   "caveat": "预印本；数据为30米级HLS中分辨率影像；下游任务有限，基础模型在小样本任务上的优势并不总是成立。要点据摘要，未核全文。"},
+
+  {"doi": "10.52202/075280-2223", "author": "Lacoste", "year": 2023, "expect": "GEO-Bench toward foundation models for earth monitoring", "theme": "遥感与地理基础模型",
+   "note": "GEO-Bench是为地球监测基础模型建立的标准化基准：从众多公开数据集中精选并统一为六个分类任务和六个分割任务，配有严谨的评测方法与汇总报告方式，并给出20个基线模型的结果，使不同遥感基础模型可以被可靠、可复现地比较。",
+   "caveat": "基准只覆盖分类与分割；在基准上的排名不等于在特定地区、特定产品上的实际可用性。"},
+
+  {"doi": "10.1080/13658816.2021.2004602", "author": "Mai", "year": 2022, "expect": "review of location encoding for GeoAI methods and applications", "theme": "遥感与地理基础模型",
+   "note": "系统综述位置编码（location encoding）——把一个点位置映射为机器学习模型可用向量的过程：按输入和编码方式分类，从是否参数化、多尺度、保距、感知方向四个维度比较，并证明现有位置编码器可以统一在一个形式化框架下；位置编码是GeoAI中处理点、折线、多边形等空间数据的基础步骤。",
+   "caveat": "综述止于2021年前后，未覆盖之后基于卫星影像学习位置嵌入的方法；不涉及位置编码的地理可解释性。"},
+
+  {"doi": "10.48550/arXiv.2003.00824", "author": "Mai", "year": 2020, "expect": "Multi-scale representation learning for spatial feature distributions using grid cells", "theme": "遥感与地理基础模型",
+   "note": "Space2Vec受哺乳动物网格细胞的多尺度周期性位置表征启发，用多尺度位置编码器同时编码地点的绝对位置和空间上下文；在POI类型预测和借助地理位置的图像分类两项任务上，多尺度表征优于单尺度的网格编码和简单坐标特征。",
+   "caveat": "评估限于其两项下游任务与数据；要点据摘要，未核全文。"},
+
+  {"doi": "10.1145/2629592", "author": "Zheng", "year": 2014, "expect": "Urban computing", "theme": "时空预测与城市计算",
+   "note": "城市计算的奠基性综述：把城市计算定义为用城市中无处不在的感知数据（交通流、手机、环境监测等）解决交通、环境、能耗和城市规划等城市问题的过程，提出由城市感知、数据管理、分析和服务构成的四层框架，并强调跨领域的数据融合是难点。",
+   "caveat": "框架性综述，不涉及具体预测模型的性能；要点据通识，未核全文。"},
+
+  {"doi": "10.1145/2743025", "author": "Zheng", "year": 2015, "expect": "Trajectory data mining", "theme": "时空预测与城市计算",
+   "note": "综述轨迹数据挖掘的整体框架：从GPS轨迹中先推断停留点/停留区域，再围绕轨迹做模式挖掘（聚类、同行、频繁路径）、分类、异常检测和序列模式挖掘，最终服务于基于位置的社会网络、智能交通和城市规划等应用。",
+   "caveat": "综述止于2015年，对深度序列模型覆盖有限；要点据通识，未核全文。"},
+
+  {"doi": "10.1609/aaai.v31i1.10735", "author": "Zhang", "year": 2017, "expect": "Deep spatio-temporal residual networks for citywide crowd flows prediction", "theme": "时空预测与城市计算",
+   "note": "ST-ResNet用残差卷积网络端到端预测城市每个区域下一时段的进出人流：分别用级联卷积建模时间上的邻近性、周期性和趋势性依赖，动态聚合三者的结果，并融合天气、节假日等外部因素；在北京出租车和自行车两种真实数据上优于当时的方法。",
+   "caveat": "预测的是按区域聚合的流量，不是个体轨迹；依赖大量历史数据，对突发事件和极端情况的建模有限。"},
+
+  {"doi": "10.48550/arXiv.1707.01926", "author": "Li", "year": 2017, "expect": "Diffusion convolutional recurrent neural network data-driven traffic forecasting", "theme": "时空预测与城市计算",
+   "note": "DCRNN把交通预测建模为有向图上的扩散过程：用双向随机游走定义的扩散图卷积捕捉空间依赖，用带计划采样的序列到序列编码器—解码器捕捉时间依赖；在洛杉矶公路和湾区高速公路两个真实数据集上优于多种基线。",
+   "caveat": "需要预定义的路网图，长期预测精度会衰减，对事件等外生因素建模有限；以arXiv版注册（ICLR 2018）。"},
+
+  {"doi": "10.24963/ijcai.2018/505", "author": "Yu", "year": 2018, "expect": "Spatio-temporal graph convolutional networks deep learning framework for traffic forecasting", "theme": "时空预测与城市计算",
+   "note": "STGCN完全由时空卷积块构成——交替的图卷积捕捉空间依赖、门控时间卷积捕捉时间依赖——不使用循环单元，因此参数更少、训练更快；在多个真实交通数据集上持续优于当时的基线。",
+   "caveat": "需要给定的图结构；对长时依赖和突发事件的处理有限。"},
+
+  {"doi": "10.1109/tkde.2023.3333824", "author": "Jin", "year": 2024, "expect": "Spatio-temporal graph neural networks for predictive learning in urban computing survey", "theme": "时空预测与城市计算",
+   "note": "综述面向城市计算预测任务的时空图神经网络（STGNN）：梳理时空图数据的构造方法和主流架构（图神经网络与各种时间学习模块的组合），按交通、环境、气候、公共安全、医疗等应用领域整理具体预测任务，并讨论可解释性、可扩展性、不确定性等挑战。",
+   "caveat": "综述，不提供统一基准；不同论文的数据集划分和预处理不一致，所引性能数字不可直接比较。"},
+
+  {"doi": "10.1145/2339530.2339561", "author": "Yuan", "year": 2012, "expect": "Discovering regions of different functions in a city using human mobility and POIs", "theme": "时空预测与城市计算",
+   "note": "提出从人的移动和POI中自动发现城市中功能不同的区域：把城市划分为区域后，同时利用区域内的POI分布和区域之间的人流（出租车轨迹），把区域嵌入到一个低维“功能空间”并聚类，从而给区域赋予住宅、商业、教育等功能标签；在北京的数据上得到验证。",
+   "caveat": "基于单一城市（北京）的出租车与POI数据；功能划分依赖预设的区域粒度。"},
+
+  {"doi": "10.7551/mitpress/9399.001.0001", "author": "Batty", "year": 2013, "expect": "The new science of cities", "theme": "时空预测与城市计算",
+   "note": "主张城市科学要以网络和流而不是位置为中心：城市是由人的相互作用构成的系统，形态、规模与标度都源于这些相互作用，距离、密度和通达性等测度必须围绕流与连接来定义；为城市计算提供了“关系比位置更根本”的理论视角。",
+   "caveat": "理论性专著，不涉及具体预测模型；案例多来自西方城市。"},
+
+  {"doi": "10.1007/bf01936872", "author": "Hägerstrand", "year": 1970, "expect": "What about people in regional science", "theme": "移动性与轨迹",
+   "note": "时间地理学的奠基文献：批评区域科学只见群体不见个人，主张追踪个体在时间与空间中的路径；人的活动受三类约束——能力约束（能做什么）、组合约束（必须与谁、什么资源在时空上结合才能活动）和权威约束（制度与规范的限制），个体一天中可行的活动路径因此非常有限。",
+   "caveat": "概念框架而非定量模型；当时未考虑信息通信技术带来的“虚拟共存”，对远程活动的适用性需要扩展。要点据通识，未核全文。"},
+
+  {"doi": "10.1080/02693799108927856", "author": "Miller", "year": 1991, "expect": "Modelling accessibility using space-time prism concepts within geographical information systems", "theme": "移动性与轨迹",
+   "note": "把时间地理学的时空棱镜引入GIS以测量可达性：个体在给定起点、终点和时间预算下所能到达的机会集合（可行机会集）才是其真实的可达性，Miller给出了在网络中以棱镜约束计算这一集合的方法，使个体层面的可达性可以被操作化。",
+   "caveat": "假设旅行时间固定、网络已知；不涉及实时交通与个体偏好。"},
+
+  {"doi": "10.1111/0033-0124.00158", "author": "Kwan", "year": 1999, "expect": "Gender and individual access to urban opportunities", "theme": "移动性与轨迹",
+   "note": "用个体活动日志和GIS中的时空测度研究性别与城市机会可达性的关系：基于美国哥伦布市的数据发现，女性因家庭责任在时间上受更多约束，日常活动空间更小、可达机会更少；并论证基于个体时空约束的可达性度量能揭示传统的基于分区的度量所看不到的差异。",
+   "caveat": "单一城市、特定年份的样本；结论不能直接外推到其他文化和交通环境。要点据通识，未核全文。"},
+
+  {"doi": "10.1016/j.jtrangeo.2003.10.005", "author": "Geurs", "year": 2004, "expect": "Accessibility evaluation of land-use and transport strategies review and research directions", "theme": "移动性与轨迹",
+   "note": "综述可达性的概念与测度：可达性由土地利用（机会的空间分布）、交通（出行时间/成本）、时间（机会的开放时间和个人时间预算）和个人（能力、需求）四个部分决定；现有的基础设施、区位、个人和效用四类测度各只强调其中一部分，评估土地使用与交通战略时应根据目的选择测度并说明其局限。",
+   "caveat": "综述；没有唯一“正确”的可达性指标，选择取决于评估目的。"},
+
+  {"doi": "10.1080/01944365908978307", "author": "Hansen", "year": 1959, "expect": "How accessibility shapes land use", "theme": "移动性与轨迹",
+   "note": "提出把可达性作为土地利用模型的核心变量：一个区位被开发的程度取决于它相对于城市其他部分的可达性，而可达性可以用各区位的机会规模按出行时间衰减加权来度量（即重力模型的形式）；用都市区的数据说明可达性如何塑造居住与商业分布。",
+   "caveat": "概念与实证都较粗略；后续的城市经济学与交通模型对其作了大量修正。要点据通识，未核全文。"},
+
+  {"doi": "10.1126/science.1177170", "author": "Song", "year": 2010, "expect": "Limits of predictability in human mobility", "theme": "移动性与轨迹",
+   "note": "分析1000万匿名手机用户的长时段记录，发现个体移动高度规律：用户大部分时间在少数几个常去地点之间往返，用信息论度量出的移动可预测性上限平均约93%，且与出行距离、人口密度、性别、年龄等基本无关。",
+   "caveat": "可预测性是群体层面的统计上限，不等于能准确预测每个人的具体位置；数据为基站级的手机用户记录，对其他人群和传感器不一定适用。"},
+
+  {"doi": "10.1038/nature10856", "author": "Simini", "year": 2012, "expect": "universal model for mobility and migration patterns", "theme": "移动性与轨迹",
+   "note": "提出辐射模型预测地点间的人口流动：只输入各地人口分布，不需要拟合参数——从某地出发的人会被离它最近、且比它“更有吸引力”的机会截留，因此两地间的流量取决于两地之间的人口分布；在美国的通勤和迁移数据上，它与观测的吻合度优于需要拟合的重力模型，并能再现长距离流动。",
+   "caveat": "模型不含距离衰减、收入差异和交通成本等显式因素，后续有大量扩展；验证基于美国数据。"},
+
+  {"doi": "10.1016/j.physrep.2018.01.001", "author": "Barbosa", "year": 2018, "expect": "Human mobility models and applications", "theme": "移动性与轨迹",
+   "note": "综述人类移动的统计规律与模型：个体移动呈现高度规律性（探索与回归两种模式、反复回访常去地点），行程距离具有重尾分布且存在个体间差异；文章梳理了重力模型、辐射模型、探索—优先访问模型等，并讨论这些规律在交通、流行病传播和城市规划中的应用。",
+   "caveat": "综述；所依据的数据多来自手机和GPS记录，存在采样与测量偏差。"},
+
+  {"doi": "10.1007/s10708-007-9111-y", "author": "Goodchild", "year": 2007, "expect": "Citizens as sensors the world of volunteered geography", "theme": "众源地理数据与知识",
+   "note": "提出“公民作为传感器”的视角：普通人借助带GPS和联网的设备，能够自发地创建、汇编和分发地理信息（志愿地理信息，VGI），这是对由权威机构垄断的地理信息生产方式的重大转变；VGI既有独特的价值（局部知识、现势性、覆盖广），也带来质量、覆盖不均和制度上的挑战。",
+   "caveat": "评论性/纲领性文章，不含质量评估的实证。"},
+
+  {"doi": "10.1016/j.spasta.2012.03.002", "author": "Goodchild", "year": 2012, "expect": "Assuring the quality of volunteered geographic information", "theme": "众源地理数据与知识",
+   "note": "讨论VGI的质量保证问题：沿袭官方地理信息的质量维度（位置精度、属性精度、完整性、逻辑一致性、现势性等），提出三条路径——与权威数据对比、依靠贡献者社群的同行评审与声誉机制、以及从贡献者的行为模式推断数据质量。",
+   "caveat": "概念性讨论；要点据摘要与通识，未核全文。"},
+
+  {"doi": "10.1068/b35097", "author": "Haklay", "year": 2010, "expect": "How good is volunteered geographical information comparative study OpenStreetMap Ordnance Survey", "theme": "众源地理数据与知识",
+   "note": "第一份对VGI质量的系统实证：以英格兰为例把OpenStreetMap与英国地形测量局（OS）的数据集比较，发现OSM的位置精度较高（平均与OS记录相差约6米），机动车道对象约80%重合，但完整性差异很大——四年内仅覆盖英格兰约29%，城市远好于乡村。",
+   "caveat": "基于2008年前后的英格兰数据，OSM此后已大幅完善；结论只针对被比较的道路等要素。"},
+
+  {"doi": "10.1111/tgis.12073", "author": "Barron", "year": 2014, "expect": "comprehensive framework for intrinsic OpenStreetMap quality analysis", "theme": "众源地理数据与知识",
+   "note": "提出不依赖参考数据集的“内在质量”评估框架：只用OSM数据自身的历史（版本数、编辑次数、贡献者数量、标签完整性等）构造25个以上的方法和指标，从而在没有权威数据可比的情况下也能对任意地区的OSM质量做出近似判断。",
+   "caveat": "内在指标只是质量的间接代理，与真实精度的关系需要校验；框架针对OSM的数据模型。"},
+
+  {"doi": "10.1016/j.compenvurbsys.2017.05.004", "author": "Boeing", "year": 2017, "expect": "OSMnx new methods acquiring constructing analyzing visualizing complex street networks", "theme": "众源地理数据与知识",
+   "note": "OSMnx是一个Python库：从OpenStreetMap下载任意地区的街道网络（以及建筑、兴趣点等其他要素），投影并拓扑校正为图模型，简化路网，计算路口密度、街区长度、方向熵等形态指标并可视化；使大规模、可复现的街道网络研究变得简单。",
+   "caveat": "工具论文；结果依赖OSM数据质量和网络简化的设定，简化会改变部分统计量。"},
+
+  {"doi": "10.1006/knac.1993.1008", "author": "Gruber", "year": 1993, "expect": "translation approach to portable ontology specifications", "theme": "众源地理数据与知识",
+   "note": "本体工程的早期方法论文献：提出“本体是对概念化的明确规格说明”这一定义，并主张用与具体表示语言无关的方式设计本体，再翻译到Ontolingua、一阶逻辑等实现语言，以保证本体可以复用和移植。这是后来地理本体与地理语义研究的基础。",
+   "caveat": "面向知识工程的一般方法论，不涉及地理信息的特殊性问题。"},
+
+  {"doi": "10.1007/11496168_1", "author": "Kuhn", "year": 2005, "expect": "Geospatial semantics why of what and how", "theme": "众源地理数据与知识",
+   "note": "论述地理空间语义的三个基本问题：为什么需要（不同学科和社群对同一地理概念的理解不同，需要语义互操作）、关于什么（语义的对象是人头脑中的概念化，而非数据本身）、以及如何做（通过本体、概念体系和与自然语言的联系）；主张从日常语言和人类认知出发为地理信息建立语义。",
+   "caveat": "概念性综述，没有给出可操作的工程标准；要点据通识，未核全文。"},
+
+  {"doi": "10.1111/1467-9671.00109", "author": "Fonseca", "year": 2002, "expect": "Using ontologies for integrated geographic information systems", "theme": "众源地理数据与知识",
+   "note": "提出本体驱动的GIS架构（ODGIS）：把本体作为系统的组成部分（像数据库一样），不同层级和不同领域的本体各自描述一类信息社群的概念化，用户通过浏览本体了解系统中的知识，不同来源的地理信息（如遥感影像与矢量GIS数据）据此在语义层面上集成，而不依赖具体的表示形式。",
+   "caveat": "架构设想性的论文，实现案例有限；不涉及后续的机器学习方法。"}
+]

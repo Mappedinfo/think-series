@@ -1,0 +1,12 @@
+[
+  {"doi": "10.48550/arXiv.1502.03167", "author": "Ioffe", "year": 2015, "expect": "batch normalization: accelerating deep network training", "theme": "深度学习与规模律",
+   "note": "提出批归一化：在每个小批量上把每层的输入标准化为零均值单位方差，再做缩放平移，以缓解训练过程中层输入分布的漂移；由此可以用更大的学习率、降低对初始化的敏感性，并有一定的正则作用。", "caveat": "对“内部协变量偏移”的解释后来受到质疑（见 Santurkar et al., 2018）；小批量统计在训练与推理时的差异需要额外处理。要点据通识，未核全文。"},
+  {"doi": "10.48550/arXiv.1805.11604", "author": "Santurkar", "year": 2018, "expect": "how does batch normalization help optimization", "theme": "深度学习与规模律",
+   "note": "反驳批归一化靠缓解内部协变量偏移起作用的解释，提出它实际上让损失函数更平滑（梯度的 Lipschitz 性质更好），使梯度更可靠、可以用更大的学习率；并据此提出不需要批归一化的训练方案。", "caveat": "理论分析与实验基于特定的网络族；要点据通识，未核全文。"},
+  {"q": "Strathern 1997 Improving ratings: Audit in the British University system", "author": "Strathern", "year": 1997, "expect": "improving ratings", "theme": "评估与可复现性",
+   "note": "评论英国高校的审计制度：当一项度量被当作目标来考核，它就不再是一项好的度量；审计指标如何被应试化，是后来的“Goodhart 定律”最常见的出处之一。", "caveat": "关于高校审计的评论文章；Goodhart 的原始表述在 1975 年的会议论文集里，常被转引。要点据通识，未核全文。"},
+  {"doi": "10.48550/arXiv.1711.10337", "author": "Lucic", "year": 2017, "expect": "are gans created equal", "theme": "评估与可复现性",
+   "note": "在统一的计算预算和调参协议下大规模比较多种 GAN 变体：调参和算力给足时各变体表现相近，先前报告的差异多来自调参投入不同；主张用共享的预算与调参协议来比较生成模型。", "caveat": "限于当时的数据集与评测指标（如 FID）；要点据通识，未核全文。"},
+  {"doi": "10.48550/arXiv.2106.09685", "author": "Hu", "year": 2021, "expect": "lora: low-rank adaptation of large language models", "theme": "大语言模型",
+   "note": "提出低秩适配（LoRA）：冻结预训练权重，把权重更新约束为两个低秩矩阵的乘积，只训练这部分参数，大幅降低大模型微调的显存与存储开销，推理时不增加延迟。", "caveat": "效果依赖目标任务与数据量，秩很低时能力有限；要点据通识，未核全文。"}
+]

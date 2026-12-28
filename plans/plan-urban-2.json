@@ -1,0 +1,115 @@
+[
+  {"manual": {"type": "book-chapter", "authors": "Simmel, Georg", "editors": "Levine, Donald N.", "year": 1971, "title": "The metropolis and mental life", "container": "Georg Simmel on individuality and social forms: Selected writings", "page": "324-339", "publisher": "University of Chicago Press", "isbn": "9780226757766", "url": "https://doi.org/10.7208/chicago/9780226924694.001.0001"},
+   "author": "Simmel", "year": 1971, "theme": "城市社会、权力与公平",
+   "note": "大都市生活以密集的感官刺激与货币经济为特征，催生了个体保持距离、理性算计与“厌倦”（blasé）的态度，同时也带来一种独特的个人自由；城市生活的关键是在心理层面应对外部环境。",
+   "caveat": "1903 年的论说文，非经验研究；此处按 1971 年 Levine 编英译本引用，原作为 1903 年德文。"},
+
+  {"manual": {"type": "book", "authors": "Park, Robert E. | Burgess, Ernest W. | McKenzie, Roderick D.", "year": 1925, "title": "The city", "subtitle": "Suggestions for investigation of human behavior in the city environment", "publisher": "University of Chicago Press", "isbn": "9780226646114", "url": "https://doi.org/10.7208/chicago/9780226148199.001.0001"},
+   "author": "Park", "year": 1925, "theme": "城市社会、权力与公平",
+   "note": "芝加哥学派奠基文集：把城市看作由“自然区域”镶嵌而成的人类生态学系统，用竞争、入侵、演替等过程解释城市空间与社会组织的形成；Burgess 的同心圆模型即出自本书。",
+   "caveat": "1925 年的论集，同心圆模型是对芝加哥的理想化概括，后被多中心等模型修正；DOI 链接为 1984 年重印本。"},
+
+  {"doi": "10.1086/217913", "author": "Wirth", "year": 1938, "expect": "urbanism as a way of life", "theme": "城市社会、权力与公平",
+   "note": "提出城市主义的三个构成要素——规模、密度与人口异质性——决定了城市生活方式：初级关系弱化、工具性的次级关系主导、社会异质性与个体化增强；城市不仅是一种物理实体，更是一种生活方式。",
+   "caveat": "理论论说，后被甘斯等批评忽略了阶层与生活方式的差异；不能拿它证明城市生活必然疏离。"},
+
+  {"doi": "10.1086/226311", "author": "Molotch", "year": 1976, "expect": "city as a growth machine", "theme": "城市社会、权力与公平",
+   "note": "把城市视为“增长机器”：地方精英（地主、开发商、银行、媒体、政客）围绕土地的交换价值形成联盟，推动持续增长是城市政治的主导逻辑；对地方精英而言“增长”是阶层利益而不是公共利益。",
+   "caveat": "1976 年的美国案例；增长联盟的普遍性有争议，后续有城市政权（urban regime）等修正理论。"},
+
+  {"manual": {"type": "book", "authors": "Logan, John R. | Molotch, Harvey L.", "year": 1987, "title": "Urban fortunes", "subtitle": "The political economy of place", "publisher": "University of California Press", "url": "https://doi.org/10.1525/9780520934573"},
+   "author": "Logan", "year": 1987, "theme": "城市社会、权力与公平",
+   "note": "系统阐述城市政治经济学：城市是财富积累的场所，地方精英围绕“增长”组织起来，而居民与邻里则以住房的“使用价值”抵抗增长；城市间的差异源于它们在国民经济中的位置。",
+   "caveat": "以美国城市为基础，对国家角色的分析相对薄弱；链接为 2007 年二十周年纪念版。要点据通识，未核全文。"},
+
+  {"manual": {"type": "book", "authors": "Lefebvre, Henri", "year": 1991, "title": "The production of space", "publisher": "Blackwell", "isbn": "9780631181774"},
+   "author": "Lefebvre", "year": 1991, "theme": "城市社会、权力与公平",
+   "note": "提出“空间的生产”：空间不是中立的容器，而是社会关系的产物与再生产工具，每一种生产方式都生产出自己的空间；并以“空间实践—空间的表征—表征性空间”三元框架分析空间的社会生产。",
+   "caveat": "哲学性论述，概念抽象、经验应用需谨慎；引用的是 1991 年英译本，原作为 1974 年法文。"},
+
+  {"doi": "10.64590/fmh", "author": "Harvey", "year": 2008, "expect": "right to the city", "theme": "城市社会、权力与公平",
+   "note": "把“城市权利”定义为通过改变城市来改变我们自己的集体权利，而不仅是个人进入城市资源的自由；在金融化与城市财产权面前这一权利被系统性忽视，城市问题因此不能与“我们想成为什么样的人”分开讨论。",
+   "caveat": "评论性文章，非经验研究；概念源自 Lefebvre 1968 年的同名著作。"},
+
+  {"doi": "10.1111/j.1467-7660.1986.tb00231.x", "author": "Friedmann", "year": 1986, "expect": "world city hypothesis", "theme": "城市社会、权力与公平",
+   "note": "提出“世界城市假设”：在经济全球化与信息化中，少数“世界城市”成为全球资本的控制与指挥中心；用七条假设概括其形成机制与动态，包括全球资本基地、世界城市层级、生产者服务业集中、国际移民流入与尖锐的社会极化。",
+   "caveat": "假设性框架，后被 Sassen、Taylor 等检验与修正；城市层级的度量存在方法争议。要点据通识，未核摘要与全文。"},
+
+  {"doi": "10.1515/9781400847488", "author": "Sassen", "year": 2001, "expect": "global city", "theme": "城市社会、权力与公平",
+   "note": "以纽约、伦敦、东京为例论证“全球城市”：经济全球化与信息化使生产者服务（金融、会计、法律、咨询）高度集中于少数城市，它们是全球资本运作的指挥与服务中心，同时产生高度的不平等与新的内部分化。",
+   "caveat": "三城市案例研究；“全球城市”概念在后续文献中被泛化使用，不要拿它证明所有大城市都是全球城市。要点据通识，未核全文。"},
+
+  {"doi": "10.1080/01944365908978307", "author": "Hansen", "year": 1959, "expect": "accessibility shapes land use", "theme": "土地利用与交通",
+   "note": "提出“可达性”（accessibility）——一个地点与其他地点发生相互作用的潜力——并论证可达性决定土地用途与土地价值：可达性高的地点被开发为更高强度的用途；这是土地利用—交通模型的核心机制。",
+   "caveat": "概念性文章加单一案例（旧金山湾区），不是因果识别；可达性的度量后来有多种发展。"},
+
+  {"doi": "10.4159/harvard.9780674730854", "author": "Alonso", "year": 1964, "expect": "location and land use", "theme": "土地利用与交通",
+   "note": "建立新古典单中心城市模型：家庭在土地面积、通勤成本与其他商品之间权衡，形成均衡的竞租曲线，地价由中心向外递减，土地用途由竞租能力决定。",
+   "caveat": "单中心、无外部性等强假设；用于说明机制而非预测现实城市。"},
+
+  {"doi": "10.1068/a291175", "author": "Handy", "year": 1997, "expect": "measuring accessibility", "theme": "土地利用与交通",
+   "note": "系统讨论可达性的度量：可达性取决于机会的空间分布以及人的需求与活动模式，个人可达性需结合出行行为来测；不同指标反映不同概念，不存在唯一正确的度量。",
+   "caveat": "方法性文章；可达性指标与实际行为之间的联系因情境而异。要点据通识，未核全文。"},
+
+  {"doi": "10.1016/s1361-9209(97)00009-6", "author": "Cervero", "year": 1997, "expect": "travel demand and the 3Ds", "theme": "土地利用与交通",
+   "note": "提出“3D”框架——密度（density）、多样性（diversity）、设计（design）——并用旧金山湾区数据表明三者对机动车出行需求有显著但弹性很小的影响。",
+   "caveat": "单一区域（旧金山湾区）的截面分析；弹性小，不能单靠建成环境改变出行。"},
+
+  {"doi": "10.1080/01944361003766766", "author": "Ewing", "year": 2010, "expect": "travel and the built environment", "theme": "土地利用与交通",
+   "note": "对 200 多项研究做元分析：建成环境（密度、多样性、设计、目的地可达性、到公交的距离）与出行的关系普遍显著，但弹性都很小；目的地可达性是车英里数最强的预测因素，步行与公交使用则对设计和距离更敏感。",
+   "caveat": "多数为横截面相关，未解决自选择（喜欢步行的人选择适步社区）问题，不能推断因果。"},
+
+  {"doi": "10.1257/aer.101.6.2616", "author": "Duranton", "year": 2011, "expect": "fundamental law of road congestion", "theme": "土地利用与交通",
+   "note": "“道路拥堵的基本定律”：用美国都市区数据的工具变量估计表明，新增道路通行能力带来几乎等比例的车辆行驶里程增加（弹性约为 1），公交运力对拥堵没有显著缓解；扩路在长期并不能缓解拥堵。",
+   "caveat": "美国都市区面板数据，关注约十年的长期效应；不适用于短期或特定走廊。"},
+
+  {"doi": "10.1016/j.jue.2019.04.006", "author": "Ahlfeldt", "year": 2019, "expect": "economic effects of density", "theme": "土地利用与交通",
+   "note": "综合密度的经济效应文献：密度对生产率、创新与便利性有稳定的小幅正效应（集聚经济），同时抬高房价并带来拥堵、污染等不经济；控制工人与企业的分类以及不经济之后净效应仍为正，但量级远小于简单相关所暗示的水平。",
+   "caveat": "综述性综合，原始研究的识别策略差异很大；具体弹性数值需回原文核对——本要点据通识，未核摘要与全文。"},
+
+  {"manual": {"type": "book", "authors": "Calthorpe, Peter", "year": 1993, "title": "The next American metropolis", "subtitle": "Ecology, community, and the American dream", "publisher": "Princeton Architectural Press", "isbn": "9781878271686"},
+   "author": "Calthorpe", "year": 1993, "theme": "土地利用与交通",
+   "note": "提出“公交导向开发”（TOD）与区域城市愿景：以步行为尺度的混合用途、中等密度、紧邻公交站点的社区为基本单元，用公交走廊串联，保护绿带与开放空间；是新城市主义在区域尺度上的纲领。",
+   "caveat": "设计倡导性著作，案例以美国西部为主，效果评估需另找实证文献。"},
+
+  {"doi": "10.3141/1623-01", "author": "Ceder", "year": 1998, "expect": "user and operator perspectives in transit network design", "theme": "土地利用与交通",
+   "note": "从用户与运营者两个角度给出公交线网设计的基本框架：线路、频率与网络结构的优化要同时兼顾乘客的换乘、等待与车内时间以及运营者的成本与效益。",
+   "caveat": "方法性短文（5 页），概述性的；不是实证评估。要点据摘要与通识，未核全文。"},
+
+  {"doi": "10.1093/sf/67.2.281", "author": "Massey", "year": 1988, "expect": "dimensions of residential segregation", "theme": "住房、隔离与绅士化",
+   "note": "把住宅隔离分解为五个维度——均衡、接触、集中、中心化与聚集——比较 20 个指标并用美国都市区数据做因子分析，证明它们测量的是不同的维度、不能互相替代，并为每个维度推荐了一个标准指标。",
+   "caveat": "方法学文章，不涉及隔离的成因或后果。"},
+
+  {"doi": "10.1086/250069", "author": "Cutler", "year": 1999, "expect": "rise and decline of the American ghetto", "theme": "住房、隔离与绅士化",
+   "note": "用 1890–1990 年美国数据表明，黑人—白人住宅隔离在 1890–1940 年随黑人迁入城市而形成隔离区（ghetto），1940–1970 年继续扩张，1970 年后有所下降；20 世纪中叶的隔离主要源于白人排除黑人的集体行动，到 1990 年则表现为白人愿为住在白人社区支付更高的房价。",
+   "caveat": "美国普查数据，描述性强于因果。"},
+
+  {"doi": "10.2307/1885893", "author": "Kain", "year": 1968, "expect": "housing segregation, Negro employment, and metropolitan decentralization", "theme": "住房、隔离与绅士化",
+   "note": "提出“空间错配”假说：住宅隔离把黑人限制在市中心，而就业岗位（尤其是制造业）向郊区扩散，导致黑人失业率更高、通勤更长；以芝加哥与底特律的数据支持。",
+   "caveat": "1968 年的数据与度量；后来对空间错配的解释力有大量争论（雇主歧视、技能、交通等）。"},
+
+  {"doi": "10.1080/0022250X.1971.9989794", "author": "Schelling", "year": 1971, "expect": "dynamic models of segregation", "theme": "住房、隔离与绅士化",
+   "note": "用简单模型表明，即使个体只有温和的同类偏好，自发的搬迁与选择过程也会产生高度隔离的宏观格局；微观上没有恶意的偏好可以导致意外的极端结果，而且不能从总体格局反推个体动机。",
+   "caveat": "抽象模型，不是对现实城市的经验描述；用于说明机制而非预测具体城市。"},
+
+  {"doi": "10.1257/mac.20170388", "author": "Hsieh", "year": 2019, "expect": "housing constraints and spatial misallocation", "theme": "住房、隔离与绅士化",
+   "note": "用空间均衡模型与美国 220 个都市区的数据表明，纽约、旧金山湾区等高生产率城市的新房供给限制使工人无法流向这些城市，造成劳动力空间错配，使 1964–2009 年美国总产出增长降低了 36%。",
+   "caveat": "依赖空间均衡模型与供给弹性的估计；36% 这一量级在后续研究中有讨论与下调。"},
+
+  {"doi": "10.1257/jep.32.1.3", "author": "Glaeser", "year": 2018, "expect": "economic implications of housing supply", "theme": "住房、隔离与绅士化",
+   "note": "综述住房供给的经济逻辑：供给弹性高的城市房价接近建筑成本，高房价主要源于土地使用管制等供给约束；高房价抑制劳动力流向高生产率城市，住房建设不足是美国经济疲软的原因之一。",
+   "caveat": "以美国为主，强调供给侧；对需求侧（便利性、金融）讨论较少。要点据通识，未核全文。"},
+
+  {"doi": "10.1080/01944367908977002", "author": "Smith", "year": 1979, "expect": "theory of gentrification", "theme": "住房、隔离与绅士化",
+   "note": "提出“地租差”理论解释绅士化：老城区资本贬值而潜在地租上升，两者差距足够大时资本回流再开发就有利可图；绅士化是土地与住房市场运行的产物、是资本的回流，而不是消费者偏好（郊区居民回城）的结果。",
+   "caveat": "基于地租理论的文章，“地租差”的操作化测量在后续研究中有争议。"},
+
+  {"manual": {"type": "book", "authors": "Lees, Loretta | Slater, Tom | Wyly, Elvin", "year": 2008, "title": "Gentrification", "publisher": "Routledge", "url": "https://doi.org/10.4324/9780203940877"},
+   "author": "Lees", "year": 2008, "theme": "住房、隔离与绅士化",
+   "note": "系统综述绅士化研究的理论、证据与争议（超级绅士化、新建绅士化、乡村绅士化与绅士化的全球扩散等），把绅士化界定为中产阶级对工人阶级街区的改造，并讨论其政策与社会公正含义。",
+   "caveat": "以英美为主的综述；“绅士化”的定义与测量在文献中并不统一。要点据通识，未核全文；链接为 Routledge 电子版。"},
+
+  {"doi": "10.1177/1078087404273341", "author": "Freeman", "year": 2005, "expect": "displacement or succession", "theme": "住房、隔离与绅士化",
+   "note": "用美国全国数据比较绅士化街区与相似的非绅士化街区，发现绅士化并未显著提高搬迁率或直接驱逐，人口结构的变化更多来自街区内部搬迁率下降以及迁入者更富裕。",
+   "caveat": "对直接驱逐的测量有限，间接的排斥（原居民无法再迁入）不在分析内。"}
+]

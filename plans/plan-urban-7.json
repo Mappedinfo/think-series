@@ -1,0 +1,8 @@
+[
+  {"manual": {"type": "book", "authors": "Florida, Richard", "year": 2002, "title": "The rise of the creative class: And how it's transforming work, leisure, community and everyday life", "publisher": "Basic Books", "isbn": "9780465024766"}, "author": "Florida", "theme": "城市社会、权力与公平",
+   "note": "提出“创意阶层”论：经济增长越来越依赖创意阶层（科研、设计、艺术、媒体等）的集聚，城市要吸引他们就要提供宽容、多元、便利的文化与生活方式；“创意资本”代替传统生产要素成为城市竞争力的来源。", "caveat": "政策叙事与相关性描述多于因果检验；被批评忽视不平等与住房成本（见 Peck, 2005）。要点据通识，未核全文。"},
+  {"manual": {"type": "book", "authors": "Alexander, Christopher | Ishikawa, Sara | Silverstein, Murray", "year": 1977, "title": "A pattern language: Towns, buildings, construction", "publisher": "Oxford University Press", "isbn": "9780195019193"}, "author": "Alexander", "theme": "城市设计、公共空间",
+   "note": "把城市、建筑与构造拆成 253 个可复用的“模式”，每个模式描述一个反复出现的环境问题及其解决方式（如“窗边座位”“有阳光的广场”），并把模式连成层级网络；主张使用者用共同的语言参与设计，是后来“模式语言”与参与式设计的经典。", "caveat": "基于经验观察与设计判断的规范体系，不是实证评价。要点据通识，未核全文。"},
+  {"manual": {"type": "book", "authors": "Gans, Herbert J.", "year": 1962, "title": "The urban villagers: Group and class in the life of Italian-Americans", "publisher": "Free Press", "isbn": "9780029112403"}, "author": "Gans", "theme": "城市社会、权力与公平",
+   "note": "对波士顿西区（West End）的社区研究：这个被规划者视为贫民窟的意大利裔工人社区其实有紧密的同乡网络、互助与街头生活；城市更新把这种“都市村民”的社会世界摧毁了——是“邻里社会网络”与反城市更新论述的经典民族志。", "caveat": "单一社区的定性研究，不能推广；写于城市更新年代。要点据通识，未核全文。"}
+]

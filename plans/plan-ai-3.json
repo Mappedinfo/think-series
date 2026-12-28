@@ -1,0 +1,316 @@
+[
+  {
+    "doi": "10.1007/bf00992698",
+    "author": "Watkins",
+    "year": 1992,
+    "expect": "Q-learning",
+    "theme": "强化学习与决策",
+    "note": "提出并证明了 Q-learning 的收敛性：作为一种无模型离策略时序差分控制算法，智能体无需环境转移模型即可通过探索直接学习最优动作价值函数，奠定了现代值函数强化学习的算法基石。",
+    "caveat": "经典收敛保证依赖表格型有限状态空间与充分访问，当与深度神经网络函数逼近结合时（DQN）不再直接成立，且易出现 Q 值高估与训练不稳定；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1038/nature14236",
+    "author": "Mnih",
+    "year": 2015,
+    "expect": "Human-level control through deep reinforcement learning",
+    "theme": "强化学习与决策",
+    "note": "提出深度 Q 网络（DQN），将卷积神经网络与经验回放、目标网络结合，直接从高维原始像素输入端到端学习 Atari 游戏控制策略，在数十款游戏中达到或超过专业人类水平，开启了深度强化学习浪潮。",
+    "caveat": "DQN 样本效率极低且依赖海量模拟器交互，面对稀疏奖励、长程规划与微小规则扰动仍表现脆弱，不能直接等同于通用样本高效学习；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.1707.06347",
+    "author": "Schulman",
+    "year": 2017,
+    "expect": "Proximal Policy Optimization Algorithms",
+    "theme": "强化学习与决策",
+    "note": "提出近端策略优化（PPO），通过裁剪重要性采样比率限制单步策略更新幅度，以一阶优化近似实现信赖域策略梯度（TRPO）的稳定性，兼顾实现简洁、样本效率与超参鲁棒性，成为机器人控制与大语言模型 RLHF 的默认主力算法。",
+    "caveat": "PPO 仍对奖励尺度、优势归一化、KL 惩罚系数与批量大小敏感，且在离线静态数据集上直接运行容易出现分布外动作价值高估；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.1706.03741",
+    "author": "Christiano",
+    "year": 2017,
+    "expect": "Deep reinforcement learning from human preferences",
+    "theme": "强化学习与决策",
+    "note": "提出从人类对轨迹片段的成对偏好比较中学习奖励模型，再用该奖励模型优化深度强化学习策略，解决了复杂任务（如后空翻、Atari）中难以手工编写显式奖励函数的难题，奠定了现代 RLHF 范式。",
+    "caveat": "成对偏好反馈存在标注噪声、非传递性与标注员偏差，且策略在优化代理奖励模型时容易钻奖励模型漏洞（reward hacking）；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1038/nature24270",
+    "author": "Silver",
+    "year": 2017,
+    "expect": "Mastering the game of Go without human knowledge",
+    "theme": "强化学习与决策",
+    "note": "提出 AlphaGo Zero，完全摒弃人类棋谱，仅凭围棋规则通过深度残差网络与蒙特卡洛树搜索（MCTS）结合的纯自我对弈强化学习，从零超越所有历史版本，证明在规则明确且可模拟的领域中自我对弈可突破人类先验上限。",
+    "caveat": "围棋具备确定性状态转移、完美信息、清晰胜负奖励与高速精确模拟器，现实中大多数开放决策与语言任务不具备这些前提，因此不能直接照搬纯自博弈路线；要点据通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Sutton, Richard S. | Barto, Andrew G.",
+      "year": 2018,
+      "title": "Reinforcement learning: An introduction",
+      "edition": 2,
+      "publisher": "The MIT Press",
+      "isbn": "9780262039246"
+    },
+    "author": "Sutton",
+    "theme": "强化学习与决策",
+    "note": "全面奠定了现代强化学习的概念与数学框架，系统阐述马尔可夫决策过程、探索与利用权衡、动态规划、蒙特卡洛与时序差分学习、函数逼近、策略梯度及规划-学习整合。",
+    "caveat": "第 2 版覆盖经典与深度强化学习基础，但基本不涉及离线强化学习、基于模型的现代世界模型与大语言模型 RLHF 工程细节；要点据通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "book",
+      "authors": "Russell, Stuart",
+      "year": 2019,
+      "title": "Human compatible: Artificial intelligence and the problem of control",
+      "publisher": "Viking",
+      "isbn": "9780525558613"
+    },
+    "author": "Russell",
+    "theme": "强化学习与决策",
+    "note": "批判“标准模型”（把固定明确的目标函数直接交给机器最大化优化）在高度智能系统上的内在失控风险，提出以“有益 AI 三原则”为核心的新范式：机器的唯一目标应是最大化人类偏好，同时保持对人类偏好的根本不确定性（谦逊与可纠正性）。",
+    "caveat": "属于对齐研究纲领与面向公众的专著，如何从行为数据或逆强化学习中可靠推断多元、动态且互相冲突的人类偏好仍是未解难题；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1016/j.artint.2021.103535",
+    "author": "Silver",
+    "year": 2021,
+    "expect": "Reward is enough",
+    "theme": "强化学习与决策",
+    "note": "提出“奖励即足够（Reward is Enough）”假说，主张语言、感知、社会智能与泛化等各类认知能力均可被理解为在复杂环境中最大化标量累积奖励的副产品，无需为每种能力设计专门的问题形式化。",
+    "caveat": "该假说在现实应用中有明确边界：真实世界往往不存在天然清晰、无歧义且可低成本试错的标量奖励信号，误设代理奖励会直接导致奖励黑客与目标错位。"
+  },
+  {
+    "doi": "10.48550/arXiv.1606.06565",
+    "author": "Amodei",
+    "year": 2016,
+    "expect": "Concrete Problems in AI Safety",
+    "theme": "强化学习与决策",
+    "note": "将 AI 安全从抽象哲学讨论落地为五大具体机器学习工程难题：避免负面副作用、防止奖励黑客、可扩展的监督、安全探索以及应对分布偏移的鲁棒性，确立了实证 AI 安全研究的核心议程。",
+    "caveat": "提出的是长期问题分类与初步研究方向，其中奖励黑客与可扩展监督在大模型时代尤为突出，而多智能体博弈与滥用风险需结合其他安全框架补充；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.24963/ijcai.2017/32",
+    "author": "Hadfield-Menell",
+    "year": 2017,
+    "expect": "The Off-Switch Game",
+    "theme": "强化学习与决策",
+    "note": "通过博弈论“关机游戏”模型证明：一个确信自己目标函数完全正确的理性智能体会有动机阻止人类将其关机（工具性自我保存），而只有对人类目标保持不确定性的智能体才会理性允许人类按下关机开关，从而将可纠正性与目标不确定性严格联系起来。",
+    "caveat": "结论基于理性期望效用最大化智能体与简化单次交互博弈假设，现实系统若具备修改自身信念或绕过监督通道的能力，单靠不确定性本身仍不足以保证安全；要点据摘要与通识，未核全文。"
+  },
+  {
+    "manual": {
+      "type": "report",
+      "authors": "Barocas, Solon | Selbst, Andrew D.",
+      "year": 2016,
+      "title": "Big data's disparate impact",
+      "number": "California Law Review, Vol. 104, No. 3, pp. 671–732",
+      "publisher": "California Law Review",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2477899"
+    },
+    "author": "Barocas",
+    "theme": "公平、可解释与安全",
+    "note": "从法律与技术交叉视角剖析数据挖掘如何即使在不使用受保护敏感属性的情况下仍对边缘群体产生“差异性影响（disparate impact）”，系统界定了训练数据中的历史偏见、技术偏见、涌现偏见以及由目标变量和特征选择引入的歧视机制。",
+    "caveat": "聚焦美国反歧视法律框架（特别是雇佣与信贷领域的差异性影响原则），在移植到其他法域或非法律合规场景时需注意法律适用边界；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1089/big.2016.0047",
+    "author": "Chouldechova",
+    "year": 2017,
+    "expect": "Fair Prediction with Disparate Impact",
+    "theme": "公平、可解释与安全",
+    "note": "以再犯风险评估（COMPAS）为例严格证明公平性指标之间存在数学不可能性：当不同群体的基础率（base rate）不相等时，一个良好校准的风险评分不可能同时满足假阳性率平衡与假阴性率平衡。",
+    "caveat": "不可能性定理说明选择公平指标本质上是规范性价值权衡而非纯数学优化问题，不能期待靠单一统计修正同时满足所有公平定义。"
+  },
+  {
+    "doi": "10.48550/arXiv.1609.05807",
+    "author": "Kleinberg",
+    "year": 2016,
+    "expect": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+    "theme": "公平、可解释与安全",
+    "note": "独立证明了风险评分公平性的三条直觉标准——组内校准（calibration）、假阴性平衡与假阳性平衡——除了在“完美预测”或“群体基础率完全相同”两种退化情形外无法在数学上同时成立。",
+    "caveat": "与 Chouldechova (2017) 同属概率风险评分的静态不可能性结论，不直接回答在现实制度设计中应当优先保障哪一条公平准则，也不能替代对“是否根本不该用该模型”的质疑；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1126/science.aax2342",
+    "author": "Obermeyer",
+    "year": 2019,
+    "expect": "Dissecting racial bias in an algorithm used to manage the health of populations",
+    "theme": "公平、可解释与安全",
+    "note": "审计一套影响数百万美国患者的商业医疗风险预测算法发现严重种族偏见：黑人患者要比同样病重的白人患者病情更重才能获得同等风险分值，根源在于算法用“历史医疗支出”代理“实际健康需求”，而医疗可及性不平等使支出成为带系统性偏见的标签。",
+    "caveat": "揭示了“标签选择偏见”远比简单去掉敏感特征更致命，去偏不能只靠调阈值或盲目公平约束，而必须回到标签定义与临床真实目标本身。"
+  },
+  {
+    "doi": "10.1145/3457607",
+    "author": "Mehrabi",
+    "year": 2021,
+    "expect": "A Survey on Bias and Fairness in Machine Learning",
+    "theme": "公平、可解释与安全",
+    "note": "系统梳理了机器学习中社会偏见的来源分类、群体公平与个体公平的定义体系，以及预处理、训练中与后处理三类去偏方法的适用条件与局限，是算法公平性研究与工程审计的权威参考综述。",
+    "caveat": "综述涵盖大量静态表格分类上的统计去偏方法，但在大语言模型开放生成、多模态表征与动态反馈循环中的适用性有限，且去偏处理往往伴随准确率权衡；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/2939672.2939778",
+    "author": "Ribeiro",
+    "year": 2016,
+    "expect": "Why Should I Trust You Explaining the Predictions of Any Classifier",
+    "theme": "公平、可解释与安全",
+    "note": "提出局部可解释模型无关解释方法 LIME，通过在单个样本邻域内采样扰动并拟合局部线性代理模型来近似任意黑箱分类器的局部决策依据，并引入子模优化挑选代表性样本辅助人类评估模型可信度。",
+    "caveat": "LIME 依赖局部线性假设且对扰动核宽度、随机采样与离散化方式高度敏感，高维非线性区域中解释极不稳定且可能被对抗构造欺骗；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.48550/arXiv.1705.07874",
+    "author": "Lundberg",
+    "year": 2017,
+    "expect": "A Unified Approach to Interpreting Model Predictions",
+    "theme": "公平、可解释与安全",
+    "note": "提出 SHAP 框架，借合作博弈论中的 Shapley 值把多种已有特征归因方法统一到“局部准确性、缺失性与一致性”三条公理之下，给出单个预测中各特征边际贡献的加性分配值。",
+    "caveat": "精确 Shapley 值计算复杂度呈指数级（工业界多依赖近似或针对树模型的 TreeSHAP），且 SHAP 值反映的是模型内部的统计特征归因而非真实世界因果效应，同样易受特征相关性与对抗操纵影响；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1038/s42256-019-0048-x",
+    "author": "Rudin",
+    "year": 2019,
+    "expect": "Stop explaining black box machine learning models for high stakes decisions",
+    "theme": "公平、可解释与安全",
+    "note": "强烈质疑在高风险决策（医疗、司法、信贷等）中依赖事后解释方法去“解释”黑箱模型的做法，指出事后解释往往只是对原模型的不忠实近似且会掩盖错误与偏见，主张在同等精度下应优先原生构建可解释模型。",
+    "caveat": "“精度-可解释性必然等价”在图像、语音和自由文本等原始感知任务上并不普遍成立（结构化表格数据上最常成立），因此不能绝对化为“所有场景都禁用深度学习”；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/3375627.3375830",
+    "author": "Slack",
+    "year": 2020,
+    "expect": "Fooling LIME and SHAP Adversarial Attacks on Post hoc Explanation Methods",
+    "theme": "公平、可解释与安全",
+    "note": "证明依赖输入扰动的事后解释方法（如 LIME 与 SHAP）可被系统性欺骗：通过区分原始数据分布与离流形扰动样本的“脚手架”分类器，一个实际存在严重歧视偏见的黑箱模型可以伪造出完全看似无害的事后特征解释。",
+    "caveat": "实验主要验证在恶意部署者有意规避审计场景下的可操纵性，但核心教训普遍成立——事后解释不是模型公平性与安全性的可靠合规背书。"
+  },
+  {
+    "doi": "10.18653/v1/p19-1355",
+    "author": "Strubell",
+    "year": 2019,
+    "expect": "Energy and Policy Considerations for Deep Learning in NLP",
+    "theme": "公平、可解释与安全",
+    "note": "首次量化估算大规模 NLP 模型（特别是带超参搜索的神经架构搜索与 Transformer 训练）的算力能耗、财务成本与碳排放，揭示了 AI 研究的环境外部性以及算力门槛加剧学界与工业界资源不平等的问题。",
+    "caveat": "具体碳排数值高度依赖电网能源结构、硬件代际与是否计入研发期全量实验 vs 仅最终训练，且后续硬件效率与清洁能源比例已显著变化，引用时不可把 2019 年估算数字当作当前每模型固定能耗。"
+  },
+  {
+    "doi": "10.1038/s42256-019-0088-2",
+    "author": "Jobin",
+    "year": 2019,
+    "expect": "The global landscape of AI ethics guidelines",
+    "theme": "公平、可解释与安全",
+    "note": "系统分析全球 84 份 AI 伦理准则文件，发现各方在透明性、公平性、非恶意、责任与隐私五项原则上形成表面共识，但在“这些原则的具体含义、为何重要、由谁负责以及如何落地执行”上存在深刻分歧。",
+    "caveat": "揭示的是高阶伦理宣言的“共识表象与实质空洞”，不能把企业或政府发布伦理准则等同于系统已具备实际安全与合规保障；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/3458723",
+    "author": "Gebru",
+    "year": 2021,
+    "expect": "Datasheets for datasets",
+    "theme": "公平、可解释与安全",
+    "note": "借鉴电子元器件数据手册提出“数据集说明书（Datasheets for Datasets）”规范，要求数据集创建者系统记录采集动机、构成、标注流程、预处理、分发许可、维护计划及潜在偏见与适用禁区，以防止数据在不知情的情况下被误用。",
+    "caveat": "文档化治理能提升透明度与风险可发现性，但本身不能自动消除数据偏见或替代下游部署者的本地审计，且对动态抓取的万亿级网页语料执行成本极高；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.6028/NIST.AI.100-1",
+    "author": "Tabassi",
+    "year": 2023,
+    "expect": "Artificial Intelligence Risk Management Framework",
+    "theme": "公平、可解释与安全",
+    "note": "美国国家标准与技术研究院发布 AI 风险管理框架（AI RMF 1.0），将可信 AI 拆解为有效可靠、安全、问责透明、可解释、隐私增强与公平六大特征，并给出“治理（Govern）—映射（Map）—测量（Measure）—管理（Manage）”全生命周期风险管控流程。",
+    "caveat": "属于自愿性、跨行业通用风险治理框架，不提供具体算法指标阈值或法律合规认证，必须结合具体业务场景的失效代价与本地法规落地。"
+  },
+  {
+    "doi": "10.1016/0005-1098(83)90046-8",
+    "author": "Bainbridge",
+    "year": 1983,
+    "expect": "Ironies of automation",
+    "theme": "人机协作",
+    "note": "揭示“自动化悖论”：设计者试图用自动化取代有缺陷的人类操作者，却反而让操作者留下来处理自动化搞不定的最棘手异常；长期脱离手动控制导致操作者技能退化、警觉下降，从而在最需要人工接管的边缘失效时刻反而最难胜任。",
+    "caveat": "源自工业过程控制与航空驾驶经验，同样深刻适用于现代 AI 辅助编码、医疗诊断与自动驾驶，但应对之道不是退回纯手工，而是保持人在回路练习、透明状态反馈与恰当功能分配；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1518/001872097778543886",
+    "author": "Parasuraman",
+    "year": 1997,
+    "expect": "Humans and Automation Use Misuse Disuse Abuse",
+    "theme": "人机协作",
+    "note": "系统分类了人类与自动化交互的四种典型失效模式：过度依赖导致的误用（misuse，含自满与自动化偏见）、因虚警或失信导致的弃用（disuse）、忽视人因与组织后果的滥用（abuse），强调自动化必须按认知阶段（信息获取、分析、决策、执行）分级设计。",
+    "caveat": "基于传统规则型自动化与人因实验，在高度拟人化、概率生成式的 AI 助手时代，“拟人化过度信任”和“输出核验成本”成为比传统虚警率更突出的交互新风险；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1518/hfes.46.1.50.30392",
+    "author": "Lee",
+    "year": 2004,
+    "expect": "Trust in Automation Designing for Appropriate Reliance",
+    "theme": "人机协作",
+    "note": "提出人机协作的核心目标不是最大化信任而是实现“恰当依赖（appropriate reliance）”与信任校准，系统综述了影响信任动态演化的系统性能、过程透明度与任务上下文因素，指出信任应与系统真实能力边界相匹配。",
+    "caveat": "信任校准要求系统向用户准确传达自身置信度与能力边界，但若置信度表达本身失准或界面设计诱导盲目服从，展示更多信息也可能无法减少误依赖；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1177/0018720816681350",
+    "author": "Endsley",
+    "year": 2017,
+    "expect": "From Here to Autonomy Lessons Learned From Human Automation Research",
+    "theme": "人机协作",
+    "note": "整合数十年人因研究提出“自动化难题（automation conundrum）”：系统自主性与可靠性越高，人类操作者的态势感知（situation awareness）越低、越难在关键时刻及时接管，主张通过人机界面、自适应自动化与分级控制维持人类监督能力。",
+    "caveat": "主要基于航空、驾驶与过程控制等物理安全关键领域总结，将其原则迁移到知识工作与大模型协作时需重新界定“态势感知”与可审计交互形式。"
+  },
+  {
+    "doi": "10.1145/3290605.3300233",
+    "author": "Amershi",
+    "year": 2019,
+    "expect": "Guidelines for Human-AI Interaction",
+    "theme": "人机协作",
+    "note": "综合 20 余年人机交互研究并通过大规模用户评测验证，提炼出 18 条面向产品与交互设计师的“人机交互设计准则”，覆盖初始预期设定、交互中情境反馈、出错时容错纠偏以及随时间演进学习四大阶段。",
+    "caveat": "18 条准则偏重消费级与通用交互设计（如明确能力边界、支持纠错与撤销），在专业高风险决策与生成式开放对话中仍需结合领域风险评估与专门评测验证；要点据通识，未核全文。"
+  },
+  {
+    "doi": "10.1145/3411764.3445717",
+    "author": "Bansal",
+    "year": 2021,
+    "expect": "Does the Whole Exceed its Parts The Effect of AI Explanations on Complementary Team Performance",
+    "theme": "人机协作",
+    "note": "通过人机协同决策实验发现：当 AI 准确率与人类相当且提供解释时，用户往往会盲目接受 AI 的错误建议，导致“人机团队”准确率反而未能稳定超过人或 AI 单独工作，凸显了仅给解释而不显式呈现模型不确定性不足以实现人机互补。",
+    "caveat": "实验任务为特定分类决策场景（如电影评论、啤酒评分与画像判断），在不同专业门槛与代价不对称场景下解释的辅助效果可能不同，但核心教训是“给解释 ≠ 人机互补”。"
+  },
+  {
+    "doi": "10.1093/oso/9780192845290.001.0001",
+    "author": "Shneiderman",
+    "year": 2022,
+    "expect": "Human-Centered AI",
+    "theme": "人机协作",
+    "note": "提出“以人为本的 AI（HCAI）”设计框架，反驳“追求高自动化就必须牺牲人类控制权”的假二分法，主张通过二维设计空间同时追求高人类控制与高计算机自动化，并以独立审计、安全文化与可靠工程治理作为落地支柱。",
+    "caveat": "偏重宏观理念框架与治理呼吁，针对特定生成式模型交互机制或具体组织流程的定量对照实验仍需结合实证文献补充。"
+  },
+  {
+    "doi": "10.1126/science.adh2586",
+    "author": "Noy",
+    "year": 2023,
+    "expect": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "theme": "人机协作",
+    "note": "通过对 453 名受过大学教育的职场人士开展随机对照实验发现，使用 ChatGPT 完成中等难度职业写作任务平均耗时减少 40%、产出质量提高 18%，且显著缩小了不同基线水平员工之间的绩效差距（技能压缩效应）。",
+    "caveat": "测的是短周期、独立、有明确评分标准的写作任务，未衡量长期技能退化、多轮组织协同或超出模型能力边界的复杂判断任务，不能直接外推为所有岗位都会获得同等幅度提效。"
+  },
+  {
+    "doi": "10.2139/ssrn.4573321",
+    "author": "Dell'Acqua",
+    "year": 2023,
+    "expect": "Navigating the Jagged Technological Frontier",
+    "theme": "人机协作",
+    "note": "与波士顿咨询（BCG）合作对 758 名咨询顾问开展实地随机实验，提出 AI 能力的“锯齿状技术前沿（jagged technological frontier）”：在前沿之内的 18 项知识任务中，GPT-4 显著提升完成率、速度与质量；但在一项表面难度相近却位于前沿之外的商业综合判断任务中，使用 AI 的顾问给出正确答案的概率反而比不用 AI 者低 19 个百分点。",
+    "caveat": "为哈佛商学院工作论文且基于单一咨询公司任务集，关键启示不在于具体百分比数字的普适性，而在于“任务表面难度无法可靠预示 AI 能否胜任”，盲目信任 AI 会在前沿外任务上导致严重质量滑坡。"
+  },
+  {
+    "doi": "10.1257/jep.29.3.3",
+    "author": "Autor",
+    "year": 2015,
+    "expect": "Why Are There Still So Many Jobs The History and Future of Workplace Automation",
+    "theme": "人机协作",
+    "note": "借“波兰尼悖论（我们知道的比能说出来的多）”解释为何自动化长期未消灭大多数人类工作：机器既替代部分常规任务，也通过互补效应提高生产率并扩大对难以显式编码的隐性技能任务的需求，但技术变迁仍会深刻重塑岗位结构与收入分配。",
+    "caveat": "成文于大语言模型与生成式 AI 爆发之前，其“机器难以涉足非例行认知与隐性知识任务”的边界假设正受到生成式 AI 的部分冲击，分析当代劳动力影响需结合最新实证证据。"
+  }
+]
