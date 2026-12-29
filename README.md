@@ -9,7 +9,7 @@
 [![Pages](https://img.shields.io/badge/pages-mappedinfo.github.io%2Fthink--series-8c2f1b?style=flat-square)](https://mappedinfo.github.io/think-series/)
 [![llms.txt](https://img.shields.io/badge/llms.txt-for%20models-2e4d6b?style=flat-square)](https://mappedinfo.github.io/think-series/llms.txt)
 [![skills](https://img.shields.io/badge/skills-7%20live-5a3b6e?style=flat-square)](https://mappedinfo.github.io/think-series/)
-![references](https://img.shields.io/badge/verified%20references-694-1a5a63?style=flat-square)
+![references](https://img.shields.io/badge/verified%20references-707-1a5a63?style=flat-square)
 [![license](https://img.shields.io/badge/license-MIT-2d5c44?style=flat-square)](LICENSE)
 
 </div>
@@ -32,13 +32,15 @@
 
 | # | Skill | 它是什么 | 主题 | 文献 | 入口 |
 |---|---|:---|---:|---:|:---|
-| 01 | **Think in AI** | 机器学习 · 深度学习 · 大模型 · 强化学习 | 8 | 103 | [预览](https://mappedinfo.github.io/think-series/think-in-ai/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-ai/SKILL.md) |
-| 02 | **Think in Urban** | 城市经济学 · 规划理论 · 交通与土地 · 住房与绅士化 | 11 | 107 | [预览](https://mappedinfo.github.io/think-series/think-in-urban/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-urban/SKILL.md) |
-| 03 | **Think in GeoAI** | 空间思维 · 空间统计 · 空间机器学习 · 遥感基础模型 | 10 | 119 | [预览](https://mappedinfo.github.io/think-series/think-in-geoai/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-geoai/SKILL.md) |
-| 04 | **Think in Researcher** | 读文献 · 选题 · 设计实验 · 写论文 · 作报告 · 审稿 · 术语/对话/方法必要性/第一性原理 | 11 | 68 | [预览](https://mappedinfo.github.io/think-series/think-in-researcher/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-researcher/SKILL.md) |
-| 05 | **Think in Complexity** | 复杂网络 · 涌现 · 临界 · 网络动力学 · 集体行为 | 11 | 107 | [预览](https://mappedinfo.github.io/think-series/think-in-complexity/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-complexity/SKILL.md) |
-| 06 | **Think Differently** | 跨学科类比 · 研究者 vs 工程师 · 板凳世界观 | 9 | 68 | [预览](https://mappedinfo.github.io/think-series/think-differently/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-differently/SKILL.md) |
-| 07 | **Think in Data** | 数据集构建 · 评价 · 使用 · 数据越多越好吗 · 数据保护与使用规则 | 12 | 122 | [预览](https://mappedinfo.github.io/think-series/think-in-data/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-data/SKILL.md) |
+| 01 | **Think in AI** | 机器学习 · 深度学习 · 大模型 · 强化学习 | 9 | 105 | [预览](https://mappedinfo.github.io/think-series/think-in-ai/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-ai/SKILL.md) |
+| 02 | **Think in Urban** | 城市经济学 · 规划理论 · 交通与土地 · 住房与绅士化 | 12 | 108 | [预览](https://mappedinfo.github.io/think-series/think-in-urban/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-urban/SKILL.md) |
+| 03 | **Think in GeoAI** | 空间思维 · 空间统计 · 空间机器学习 · 遥感基础模型 | 11 | 121 | [预览](https://mappedinfo.github.io/think-series/think-in-geoai/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-geoai/SKILL.md) |
+| 04 | **Think in Researcher** | 读文献 · 选题 · 设计实验 · 写论文 · 作报告 · 审稿 · 术语/对话/方法必要性/第一性原理 | 12 | 70 | [预览](https://mappedinfo.github.io/think-series/think-in-researcher/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-researcher/SKILL.md) |
+| 05 | **Think in Complexity** | 复杂网络 · 涌现 · 临界 · 网络动力学 · 集体行为 | 12 | 109 | [预览](https://mappedinfo.github.io/think-series/think-in-complexity/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-complexity/SKILL.md) |
+| 06 | **Think Differently** | 跨学科类比 · 研究者 vs 工程师 · 板凳世界观 | 10 | 70 | [预览](https://mappedinfo.github.io/think-series/think-differently/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-differently/SKILL.md) |
+| 07 | **Think in Data** | 数据集构建 · 评价 · 使用 · 数据越多越好吗 · 数据保护与使用规则 | 13 | 124 | [预览](https://mappedinfo.github.io/think-series/think-in-data/) · [SKILL.md](https://mappedinfo.github.io/think-series/think-in-data/SKILL.md) |
+
+> **研究范式与学科地图**：每个 skill 都带 `references/research-paradigms.md`（SKILL.md 里有一屏速览）：主导范式、研究框架、典型流程、常用数据、常用方法、数据处理与评价指标；详细解析在 GIStudioNote 的 7 篇 `research-map-*` 笔记。
 
 ## 🚀 怎么用
 
