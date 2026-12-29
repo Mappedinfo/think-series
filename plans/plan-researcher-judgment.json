@@ -1,0 +1,180 @@
+[
+ {
+  "doi": "10.2307/1958356",
+  "author": "Sartori",
+  "year": 1970,
+  "expect": "concept misformation in comparative politics",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "提出“概念拉伸”（conceptual stretching）：把源自某一语境的概念不加限定地推广到别的语境，会让概念外延扩张、内涵变空；比较研究要沿“抽象阶梯”明确概念层次与适用范围。支持：跨语言/跨语境直接搬运术语容易造成混淆。",
+  "caveat": "比较政治学的概念方法论论文，不是翻译研究；不提供具体术语的译法。"
+ },
+ {
+  "doi": "10.1016/j.esp.2007.06.001",
+  "author": "Hyland",
+  "year": 2008,
+  "expect": "as can be seen lexical bundles and disciplinary variation",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "用大型学术英语语料比较不同学科学术论文中四词词块（lexical bundles）的使用：不同学科有各自惯用的表达套路与功能分布；学术写作的“地道”是学科社群惯例，不只是通用语法。",
+  "caveat": "语料为英语学术论文，结论是语料统计规律而非写作规范；未核全文。"
+ },
+ {
+  "manual": {
+   "type": "book",
+   "authors": "Swales, John M.",
+   "year": 1990,
+   "title": "Genre analysis: English in academic and research settings",
+   "publisher": "Cambridge University Press",
+   "isbn": "9780521338134"
+  },
+  "author": "Swales",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "提出“话语社群”（discourse community）与体裁分析：学术论文是一种有规约的交际体裁，引言用 CARS 模型在既有文献的对话中给自己定位；阅读与写作学术文本先要识别“这是哪个社群的对话、它在回应谁”。",
+  "caveat": "应用语言学/体裁分析专著，不是实证研究；CARS 模型后来有修订与批评；未核全文。"
+ },
+ {
+  "doi": "10.4324/9781315619187",
+  "author": "Baker",
+  "year": 2018,
+  "expect": "in other words a coursebook on translation",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "系统讨论翻译中的“对等”问题：词层、语法层与语用层都存在非对等，直译或直接借用可能产生误导（如假朋友）；译者需识别语义场、搭配与语境差异后再选择。",
+  "caveat": "翻译教材（第 3 版），面向翻译实践而非学术术语规范；不提供具体术语的标准译法。"
+ },
+ {
+  "manual": {
+   "type": "book",
+   "authors": "Bazerman, Charles",
+   "year": 1988,
+   "title": "Shaping written knowledge: The genre and activity of the experimental article in science",
+   "publisher": "University of Wisconsin Press",
+   "isbn": "9780299116941"
+  },
+  "author": "Bazerman",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "用科学史材料说明实验论文这一体裁如何在社会活动系统中演化：论文不只是报告结果，而是在特定读者、机构与期刊惯例中建立事实、争取认同；写论文是参与一个持续的知识对话。",
+  "caveat": "科学史/修辞学专著（案例以物理学为主），非量化研究。"
+ },
+ {
+  "doi": "10.1177/030631289019003001",
+  "author": "Star",
+  "year": 1989,
+  "expect": "institutional ecology translations and boundary objects",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "提出“边界对象”（boundary object）：不同社群与行动者可以在同一对象上合作，却各自保留不同的解释与用途；共享术语或对象不等于共享同一套含义，跨圈沟通需要标准化方法与可翻译的边界对象。",
+  "caveat": "基于自然历史博物馆的个案研究；概念后来被管理学/STS 广泛借用，用法有差异。"
+ },
+ {
+  "doi": "10.7208/chicago/9780226458106.001.0001",
+  "author": "Kuhn",
+  "year": 1996,
+  "expect": "the structure of scientific revolutions",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "科学共同体在范式内共享范例、术语与实践；危机与革命改变的不只是理论，还有“什么问题算问题、什么词指什么”。不同圈子术语不一致，常是范式差异的表征。",
+  "caveat": "1962 年初版、1970 年第二版增补后记；此条按 1996 年芝加哥大学出版社版注册；“范式”用法有争议，不是精确操作定义。"
+ },
+ {
+  "doi": "10.1126/science.159.3810.56",
+  "author": "Merton",
+  "year": 1968,
+  "expect": "the matthew effect in science",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "科学奖励系统中的“马太效应”：已有声望的学者与机构获得与其贡献不成比例的可见度与资源，而不知名者的贡献更难被看见；学术影响力的分布不完全等同于贡献大小。",
+  "caveat": "1968 年的社会学分析，非当代实证；只说明声望与可见度存在累积优势，不否定所有引用指标。"
+ },
+ {
+  "doi": "10.1038/520429a",
+  "author": "Hicks",
+  "year": 2015,
+  "expect": "bibliometrics the leiden manifesto for research metrics",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "《莱顿宣言》提出十条科研评价原则：指标应支持而非替代专家判断，要考虑学科差异、任务性质与本地语境，避免把期刊影响因子误用于评价单篇论文或个人。",
+  "caveat": "立场性宣言，非实证研究；不反对量化，而是反对误用指标。"
+ },
+ {
+  "doi": "10.1016/j.respol.2017.06.006",
+  "author": "Wang",
+  "year": 2017,
+  "expect": "bias against novelty in science",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "用论文层面数据发现：高新颖性论文短期被引用更少、长期可能有更大影响；用短期引用指标评估研究会系统性低估新颖工作。",
+  "caveat": "基于特定文献计量数据与作者对“新颖性”的操作定义，不能直接外推到所有领域；提示的是指标时间窗偏差。"
+ },
+ {
+  "doi": "10.5465/amr.2007.26586086",
+  "author": "Edmondson",
+  "year": 2007,
+  "expect": "methodological fit in management field research",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "提出“方法学匹配”（methodological fit）：研究问题、已有研究、研究设计与理论贡献四者要保持内在一致；方法由问题与研究阶段决定，而不是反过来。",
+  "caveat": "面向管理学田野研究的框架，不是一刀切标准；未核全文。"
+ },
+ {
+  "doi": "10.2307/258554",
+  "author": "Whetten",
+  "year": 1989,
+  "expect": "what constitutes a theoretical contribution",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "理论贡献要看“变化”而非“种类”：相对已有理论，新在哪些因素（what）、为什么（why）、在什么条件下（when/where）与如何（how）；只换名词或场景而不回答“什么变了”，很难算贡献。",
+  "caveat": "编辑评论/方法论短文，非实证研究；贡献大小仍要领域判断。要点据摘要与通识，未核全文。"
+ },
+ {
+  "doi": "10.4324/9781315131467",
+  "author": "Kaplan",
+  "year": 1998,
+  "expect": "the conduct of inquiry methodology for behavioral science",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "方法论经典：科学方法不是固定规程，而是提出问题、选择工具与解释结果的整体探究；其中“工具定律”（law of the instrument）提醒：给小男孩一把锤子，他会觉得一切都需要敲打——工具会影响你看见什么问题。",
+  "caveat": "1964 年初版，此条按 1998 年 Routledge 重印版注册；工具定律是比喻，不是实证结论。"
+ },
+ {
+  "doi": "10.4324/9780203875858",
+  "author": "Ryle",
+  "year": 2009,
+  "expect": "the concept of mind",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "区分“知道怎么做”（knowing how）与“知道那个事实”（knowing that）：做某事的技能与能力不能被还原为一组命题知识；这一区分是后来 know-how / knowing-that 讨论的源头。",
+  "caveat": "1949 年初版；此条为 60 周年 Routledge 版（2009）；哲学论证，不涉及科研训练的实证。"
+ },
+ {
+  "manual": {
+   "type": "book",
+   "authors": "Polanyi, Michael",
+   "year": 2009,
+   "original": 1966,
+   "title": "The tacit dimension",
+   "publisher": "University of Chicago Press",
+   "isbn": "9780226672984"
+  },
+  "author": "Polanyi",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "提出“默会知识”（tacit knowledge）：我们知道的比能说出来的多，许多技能、判断与识别依赖长期实践中形成的、难以完全言传的知识。",
+  "caveat": "1966 年初版（Doubleday），此条为 2009 年芝加哥大学出版社重印本；哲学性论述，非实证研究；不能拿它替“说不清”辩护。"
+ },
+ {
+  "doi": "10.1287/orsc.5.1.14",
+  "author": "Nonaka",
+  "year": 1994,
+  "expect": "a dynamic theory of organizational knowledge creation",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "组织知识通过隐性与显性知识的持续互动（社会化、外化、组合、内化）被创造；隐性知识需要实践共同体中的互动与默会学习。",
+  "caveat": "组织管理领域的理论模型，非科研训练实证；SECI 模型存在批评，不能当普遍实证规律。"
+ },
+ {
+  "doi": "10.1086/392759",
+  "author": "Machamer",
+  "year": 2000,
+  "expect": "thinking about mechanisms",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "分析“机制”概念：由实体（entities）与活动（activities）组织起来、产生规律性变化；理解“为什么”在于给出机制说明，而不只是找相关或列定律。",
+  "caveat": "科学哲学论文，例子来自生物科学；不提供做实验的操作手册。"
+ },
+ {
+  "doi": "10.1111/1365-2664.12321",
+  "author": "Hulme",
+  "year": 2014,
+  "expect": "bridging the knowing-doing gap",
+  "theme": "科研判断（术语·对话·方法与第一性原理）",
+  "note": "把知识分成 know-who、know-what、know-why、know-how、know-when 等类型，指出知识向实践的转化需要不同知识配合；单有“为什么”或单有“怎么做”都不足以打通“知道—做到”的缺口。",
+  "caveat": "应用生态学的社论，非系统实证；分类是作者的综合，不是标准定义。"
+ }
+]

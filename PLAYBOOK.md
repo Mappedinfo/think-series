@@ -10,7 +10,7 @@
 | `think-in-ai` | 8 | 103 | SKILL.md 225 行 + 8 个主题文件 |
 | `think-in-urban` | 11 | 107 | SKILL.md 287 行 + 11 个主题文件 |
 | `think-in-geoai` | 10 | 119 | SKILL.md 249 行 + 10 个主题文件 |
-| `think-in-researcher` | 10 | 50 | SKILL.md 266 行 + 10 个主题文件（科研通用方法；来源是书/博客/演讲，口径较宽） |
+| `think-in-researcher` | 11 | 68 | SKILL.md 295 行 + 11 个主题文件（科研通用方法 + 术语/对话/方法必要性/第一性原理的可核验判断；来源是书/论文/博客/演讲，口径较宽） |
 | `think-in-complexity` | 11 | 107 | SKILL.md 250 行 + 11 个主题文件 |
 | `think-differently` | 9 | 68 | SKILL.md 250 行 + 9 个主题文件（跨学科 · 跨领域 · 跨角色；来源是书/论文/随笔） |
 | `think-in-data` | 12 | 122 | SKILL.md 308 行 + 12 个主题文件（数据思维/构建/评价/使用/局限；AI、城市、地理与中国数据规范；科研、网络、伦理；中国与英美日港数据保护与使用规则） |
