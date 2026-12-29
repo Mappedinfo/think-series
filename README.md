@@ -4,12 +4,14 @@
 
 **把一门学科的判断力装进模型。**
 
-三条入口：[**在线站点**](https://mappedinfo.github.io/think-series/) · [**给模型读的一页 `llms.txt`**](https://mappedinfo.github.io/think-series/llms.txt) · [**制作手册**](PLAYBOOK.md)
+三条入口：[**在线站点（English）**](https://mappedinfo.github.io/think-series/) · [**中文站**](https://mappedinfo.github.io/think-series/zh/) · [**给模型读的一页 `llms.txt`**](https://mappedinfo.github.io/think-series/llms.txt) · [**制作手册**](PLAYBOOK.md)
 
 [![Pages](https://img.shields.io/badge/pages-mappedinfo.github.io%2Fthink--series-8c2f1b?style=flat-square)](https://mappedinfo.github.io/think-series/)
 [![llms.txt](https://img.shields.io/badge/llms.txt-for%20models-2e4d6b?style=flat-square)](https://mappedinfo.github.io/think-series/llms.txt)
 [![skills](https://img.shields.io/badge/skills-7%20live-5a3b6e?style=flat-square)](https://mappedinfo.github.io/think-series/)
 ![references](https://img.shields.io/badge/verified%20references-707-1a5a63?style=flat-square)
+![i18n](https://img.shields.io/badge/i18n-English%20%7C%20%E4%B8%AD%E6%96%87-8a4a1c?style=flat-square)
+![theme](https://img.shields.io/badge/theme-light%20%7C%20dark-5a3b6e?style=flat-square)
 [![license](https://img.shields.io/badge/license-MIT-2d5c44?style=flat-square)](LICENSE)
 
 </div>
@@ -20,13 +22,15 @@
 它不给你科普，它给判断：先给观点（判断句），再给依据（经典理论 + 文献），再给可操作的建议，最后说边界。
 每条有依据的判断都带 **APA 第 7 版**引用；只转述文献，不放原文全文。
 
+> **English primary / 双语**：每个 skill 的根目录是**英文主版**（`SKILL.md`、`references/*.md`、`README.md`），完整中文版在 `zh/`；`build_references.py` 同时生成英文与中文的 `references.md` / `source-notes.md` 并分别核对引用。站点默认英文，右上角可切换 **English / 中文**，并可切换 **明 / 暗**主题。
+
 | 文件夹里的东西 | 给谁 |
 |---|---|
-| **`SKILL.md`** — 学科看世界的方式 · 核心概念 · 常见误区 · 常见做法 · 回答流程 · 引用规则 · 路由表 | 模型：先读这个 |
-| **`references/<主题>.md`** — 8–11 个主题文件：核心观点 / 给建议时怎么用 / 常见误区 / 争议与前沿 / 引用边界 | 模型：按路由表挑着读 |
+| **`SKILL.md`** — 学科看世界的方式 · 核心概念 · 常见误区 · 常见做法 · 回答流程 · 引用规则 · 路由表 | 模型：先读这个（English primary；中文在 `zh/SKILL.md`） |
+| **`references/<topic>.md`** — 9–13 个主题文件：核心观点 / 给建议时怎么用 / 常见误区 / 争议与前沿 / 引用边界 | 模型：按路由表挑着读（中文在 `zh/references/`） |
 | **`references/references.md`** — APA 第 7 版文献表，每条 DOI 可解析 | 模型：文末照原样抄 |
 | **`references/source-notes.md`** — 要点卡：短引用 → 主张转述 → 引用边界 | 引用之前先查这里 |
-| **`scripts/build_references.py`** — 文献入库、生成、核对 | 维护者 |
+| **`scripts/build_references.py`** — 文献入库、生成、双语核对（`check`） | 维护者 |
 
 ## 📚 Skill 全景
 

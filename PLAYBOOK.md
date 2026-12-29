@@ -7,13 +7,21 @@
 
 | skill | 主题数 | 文献 | 文件 |
 |---|---|---|---|
-| `think-in-ai` | 9 | 105 | SKILL.md 244 行 + 9 个主题文件（含研究范式与学科地图） |
-| `think-in-urban` | 12 | 108 | SKILL.md 306 行 + 12 个主题文件（含研究范式与学科地图） |
-| `think-in-geoai` | 11 | 121 | SKILL.md 266 行 + 11 个主题文件（含研究范式与学科地图） |
-| `think-in-researcher` | 12 | 70 | SKILL.md 312 行 + 12 个主题文件（科研通用方法 + 术语/对话/方法必要性/第一性原理的可核验判断 + 研究范式与学科地图；来源是书/论文/博客/演讲，口径较宽） |
-| `think-in-complexity` | 12 | 109 | SKILL.md 269 行 + 12 个主题文件（含研究范式与学科地图） |
-| `think-differently` | 10 | 70 | SKILL.md 269 行 + 10 个主题文件（跨学科 · 跨领域 · 跨角色 + 研究范式与学科地图；来源是书/论文/随笔） |
-| `think-in-data` | 13 | 124 | SKILL.md 320 行 + 13 个主题文件（数据思维/构建/评价/使用/局限 + 研究范式与学科地图；AI、城市、地理与中国数据规范；科研、网络、伦理；中国与英美日港数据保护与使用规则） |
+| `think-in-ai` | 9 | 105 | SKILL.md EN 200 / zh 244 行 + 9 个主题文件（含研究范式与学科地图） |
+| `think-in-urban` | 12 | 108 | SKILL.md EN 306 / zh 306 行 + 12 个主题文件（含研究范式与学科地图） |
+| `think-in-geoai` | 11 | 121 | SKILL.md EN 347 / zh 266 行 + 11 个主题文件（含研究范式与学科地图） |
+| `think-in-researcher` | 12 | 70 | SKILL.md EN 257 / zh 312 行 + 12 个主题文件（科研通用方法 + 术语/对话/方法必要性/第一性原理的可核验判断 + 研究范式与学科地图；来源是书/论文/博客/演讲，口径较宽） |
+| `think-in-complexity` | 12 | 109 | SKILL.md EN 213 / zh 269 行 + 12 个主题文件（含研究范式与学科地图） |
+| `think-differently` | 10 | 70 | SKILL.md EN 341 / zh 269 行 + 10 个主题文件（跨学科 · 跨领域 · 跨角色 + 研究范式与学科地图；来源是书/论文/随笔） |
+| `think-in-data` | 13 | 124 | SKILL.md EN 246 / zh 320 行 + 13 个主题文件（数据思维/构建/评价/使用/局限 + 研究范式与学科地图；AI、城市、地理与中国数据规范；科研、网络、伦理；中国与英美日港数据保护与使用规则） |
+
+## 双语（i18n）约定（English primary）
+
+- 每个 skill 的**根目录是英文主版**：`SKILL.md`、`README.md`、`references/<topic>.md`、`references/source-notes.md`、`references/references.md`。
+- 完整中文版在 `zh/`：`zh/SKILL.md`、`zh/README.md`、`zh/references/<topic>.md`，以及 build 生成的中文 `references.md` / `source-notes.md`。
+- `references/sources.json` 是唯一事实来源：每条含中文字段 `note` / `caveat`（以及主题）与英文字段 `note_en` / `caveat_en` / `theme_en` 等；`build` 同时生成两种语言的参考文献表与要点卡；`check` 分别扫描英文与中文正文，两边都要 0 未落实、0 警告、引用覆盖全部条目。
+- think-in-data 的中国官方文件有英文 `cite_as_en` / `title_en` / `authors_en` / `container_en`：`MNR (2023)`、`(State Council, 2015)`（仅括号形式）、`NPCSC (2017)`、`PIPL (2021)`、`DSL (2021)`。
+- 网站：英文在根路径 `/`，中文在 `/zh/`；页面右上角提供语言切换（`中文` / `English`）与明暗主题切换（localStorage 记忆，默认跟随系统 `prefers-color-scheme`）；搜索索引与 `llms.txt` 也按双语生成。
 
 ## 目录约定
 
